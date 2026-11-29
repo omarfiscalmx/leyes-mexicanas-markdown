@@ -23,6 +23,15 @@ Esta copia del repositorio alimenta la carpeta `14 Legislación` de la bóveda d
 
 La bóveda guarda en `.atlas/leyes.json` qué versión de cada ley tiene aplicada.
 
+## Si cambia render.py
+`render.py` decide cómo se escribe cada bloque y cómo se detecta un cambio. Si se modifica, sube `FORMATO` en `actualizar_boveda.py` y corre una vez, con el mismo corpus que la bóveda ya tiene aplicado:
+
+```bash
+python3 atlas/actualizar_boveda.py --boveda "/ruta/a/Arcane Atlas" --aplicar --migrar-formato
+```
+
+Reescribe los bloques que vienen del corpus y recalcula las huellas sin reportar reformas. Mientras la bóveda tenga otro formato, la actualización normal se detiene y lo avisa.
+
 ## Archivos
 - `atlas/render.py`: genera el texto de las notas igual que el armado original de la bóveda. Se genera desde los scripts de la bóveda; no se edita a mano.
 - `atlas/actualizar_boveda.py`: aplica los cambios a la bóveda. Solo usa la biblioteca estándar de Python.

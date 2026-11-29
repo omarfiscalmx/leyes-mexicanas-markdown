@@ -67,6 +67,13 @@ def table_md(p, src):
     """A table from the repository: a Markdown table with a reminder to check it against the official PDF."""
     def esc(x):
         return re.sub(r"\s+", " ", "" if x is None else str(x)).replace("|", "\\|").strip()
+    page = p.get("page") or p.get("source_page")
+    link = (f"[PDF oficial, página {page}]({src}#page={page})" if page else f"[PDF oficial]({src})") if src.startswith("http") else f"[[{src}]]"
+    if p.get("missing_table"):
+        return ["> [!warning] Tabla que no se pudo extraer", f"> Consúltala en el {link}.", ""]
+    if p.get("kind") == "ocr":
+        return ["> [!warning] Lectura automática de la tabla", f"> Trae errores: no uses estas cifras sin cotejarlas con el {link}.", ">",
+                "> " + esc(p.get("text")), ""]
     headers = [esc(h) for h in (p.get("headers") or [])]
     rows = [[esc(c) for c in r] for r in (p.get("rows") or [])]
     width = max([len(headers)] + [len(r) for r in rows] + [1])
@@ -100,7 +107,7 @@ def render_paras(acr, art, pdfname):
         lines += [f"*{epi}*", ""]
     for p in art["paras"]:
         k = p["kind"]
-        if k == "table":
+        if k in ("table", "ocr"):
             lines += table_md(p, pdfname)
             continue
         if k == "image":
@@ -259,6 +266,16 @@ ENDS_SUF_RX = re.compile(r"(?i)\b" + SUFW + r"$")
 IDENT_RX = re.compile(r"(\d+)(?:\s*o(?![a-záéíóúñ]))?\s*\.?\s*(?:[-\s]?\s*(LL|[A-ZÑa-zñ])(?![a-záéíóúñA-ZÁÉÍÓÚÑ]))?\s*(?:-\s*(\d{1,2})\b)?"
                       r"\s*(?:-?\s*(" + SUFW + r")\b)?\s*(?:-?\s*(\d{1,2})\b)?", re.I)
 SEQ_HEAD_RX = re.compile(r"^Art[íi]culo\s+\d+(?:\s*o(?![A-Za-záéíóúñ]))?\s*(?:-\s*[A-ZÑ])?(?:\s*(?i:" + SUFW + r"))?(?:\s*\d{1,2})?\s*(?:\.\s*-|\.\s+(?=[A-ZÁÉÍÓÚ(¿“\"]))")
+
+
+NO_TABLE_RX = re.compile(r"^>?\s*\*{0,2}\[Tabla no extra[íi]ble.*?p[áa]gina\s+(\d+)\]")
+
+
+def _ocr_like(text):
+    """Text that an OCR pass left where a table was: mostly figures."""
+    chars = re.sub(r"\s", "", text)
+    digits = sum(ch.isdigit() for ch in chars)
+    return len(chars) > 30 and digits / len(chars) > 0.28
 
 
 def ident_of(heading):
@@ -423,12 +440,24 @@ def parse_repo(slug, law_name):
             return
         if t == "table":
             if a:
-                a["paras"].append({"kind": "table", "label": "", "bold": None, "text": "", "notes": [], "page": None,
-                                   "headers": c.get("headers") or [], "rows": c.get("rows") or [], "title": c.get("title")})
+                a["paras"].append({"kind": "table", "label": "", "bold": None, "text": "", "notes": [], "page": c.get("source_page"),
+                                   "headers": c.get("headers") or [], "rows": c.get("rows") or [], "title": c.get("title"),
+                                   "source_method": c.get("source_method")})
             return
         txt = clean(c.get("text"), header_rx)
         if not txt:
             return
+        if t == "paragraph" and a is not None:
+            mt = NO_TABLE_RX.match(txt)
+            if mt:                       # the source could not extract this table
+                a["paras"].append({"kind": "table", "label": "", "bold": None, "text": "", "notes": [], "page": int(mt.group(1)),
+                                   "headers": [], "rows": [], "missing_table": True})
+                return
+            prev = a["paras"][-1] if a["paras"] else None
+            if prev is not None and prev["kind"] in ("table", "ocr") and (prev.get("missing_table") or prev.get("source_method") == "ocr"
+                                                                          or prev["kind"] == "ocr") and _ocr_like(txt):
+                a["paras"].append({"kind": "ocr", "label": "", "bold": None, "text": txt, "notes": [], "page": None})
+                return
         if t == "paragraph" and len(txt) < 300 and not state.get("restart"):
             heads = split_heads(txt) if txt[:3].isupper() else None
             if heads:
@@ -743,12 +772,25 @@ def article_note_text(law, acr, de, a, l, names, i, rtxt, subject_link, comments
 
 def article_fp(a):
     """Fingerprint of an article's official text, to tell later whether a reform changed it."""
-    parts = []
+    toks = []
     for p in a["paras"]:
-        parts.append(f"{p.get('label') or ''} {p.get('text') or ''}")
-        parts += p.get("notes") or []
-        for r in p.get("rows") or []:
-            parts.append(" ".join("" if c is None else str(c) for c in r))
+        if p["kind"] == "ocr" or p.get("missing_table") or p.get("source_method") == "ocr":
+            toks.append(None)            # OCR output changes from run to run: it must not look like a reform
+            continue
+        text = f"{p.get('label') or ''} {p.get('text') or ''}"
+        rows = [" ".join("" if c is None else str(c) for c in r) for r in p.get("rows") or []]
+        toks.append(" ".join([text] + (p.get("notes") or []) + rows))
+    parts = []
+    for i, t in enumerate(toks):
+        if t is None:
+            if not parts or parts[-1] != "[tabla]":
+                parts.append("[tabla]")
+            continue
+        near_table = (i > 0 and toks[i - 1] is None) or (i + 1 < len(toks) and toks[i + 1] is None)
+        bare = t.replace("*", "").strip()
+        if near_table and len(bare) < 80 and bare.upper() == bare:      # the table's own title, which OCR sometimes swallows
+            continue
+        parts.append(t)
     if a.get("epigraph"):
         parts.insert(0, a["epigraph"])
     t = re.sub(r"\s+", " ", " ".join(parts)).strip().lower()
@@ -811,7 +853,7 @@ def full_text_lines(l):
             if a.get("epigraph"):
                 out += [f"*{' '.join(a['epigraph'].split())}*", ""]
             for p in a["paras"]:
-                if p["kind"] == "table":
+                if p["kind"] in ("table", "ocr"):
                     out += el.table_md(p, url)
                 else:
                     out += para_lines(p["kind"], p.get("label") or "", p["text"].strip(), p["notes"])

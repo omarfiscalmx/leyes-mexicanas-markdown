@@ -35,6 +35,7 @@ CONTROL = "14 Legislación/Leyes con nota por artículo.md"
 V_START = "%% inicio de versiones anteriores: las agrega la actualización %%"
 V_END = "%% fin de versiones anteriores %%"
 PENDING = ".atlas/actualización en curso.json"
+FORMATO = 2          # sube cuando cambia la forma en que render.py escribe los bloques o calcula las huellas
 ANNUAL_RX = re.compile(r"_ejercicio_fiscal(?:_de)?_(\d{4})$")      # LIF and PEF: one law per year
 
 
@@ -505,6 +506,8 @@ class Updater:
         h, d = self.version or corpus_commit(self.C)
         self.ledger["fuente"].update(commit=h or self.ledger["fuente"].get("commit"), fecha=d or self.ledger["fuente"].get("fecha"))
         self.ledger["generado"] = self.fecha
+        self.ledger["fuente"]["corpus"] = self.corpus_key
+        self.ledger.setdefault("formato", FORMATO)
         if self.something():
             self.write_log(h, d)
             self.update_corpus_note(h, d)
@@ -512,6 +515,62 @@ class Updater:
             self.refresh_indexes()
         self.save_state(True)
         return self.r
+
+    def migrate(self, force=False):
+        """After render.py changes: write again the blocks that came from the corpus and recompute every fingerprint,
+        without reporting reforms. Only valid when the vault already holds this same version of the corpus."""
+        if not force and self.ledger.get("fuente", {}).get("corpus") != self.corpus_key:
+            return "La bóveda no tiene aplicada esta versión del corpus: corre primero la actualización normal."
+        n = 0
+        for law, info in self.ledger["leyes"].items():
+            slug = info.get("slug")
+            l = self.cat.get(slug) if slug else None
+            if not l:
+                continue
+            parsed = rn.parse_repo(slug, l["name"])
+            if info["modo"] == "artículos":
+                acr = info.get("prefijo") or law
+                folder = self.V / info["carpeta"]
+                arts = parsed["articles"]
+                names = [rn.note_name(acr, a["id"]) for a in arts]
+                rtxt = rn.reform_text(l)
+                fp = {"_ley": rn.law_fp(parsed)}
+                for i, a in enumerate(arts):
+                    fp[a["id"]] = rn.article_fp(a)
+                    p = folder / f"{names[i]}.md"
+                    if not p.exists():
+                        continue
+                    t = self.read(p)
+                    cur = get_block(t)
+                    if cur is None:
+                        continue
+                    from_corpus = info.get("origen") == "repositorio" or re.search(r"(?m)^texto_actualizado:", t[:2000])
+                    if not from_corpus or self.ledger["bloques"].get(self.rel(p)) not in (None, sha(cur)):
+                        continue
+                    new_inner = inner_of(rn.article_block(acr, a, l, names, i, rtxt))
+                    if cur != new_inner:
+                        t = put_block(t, new_inner)
+                        self.write(p, t)
+                        n += 1
+                    self.remember(p, t)
+                self.ledger["textos"][law] = fp
+            elif info.get("nota"):
+                p = self.V / info["nota"]
+                if p.exists():
+                    t = self.read(p)
+                    cur = get_block(t)
+                    if cur is not None and self.ledger["bloques"].get(self.rel(p)) in (None, sha(cur)):
+                        block, _ = rn.full_block(l)
+                        if cur != inner_of(block):
+                            t = put_block(t, inner_of(block))
+                            self.write(p, t)
+                            n += 1
+                        self.remember(p, t)
+                self.ledger["textos"][law] = {"_ley": rn.law_fp(parsed)}
+        self.ledger["formato"] = FORMATO
+        self.ledger.setdefault("fuente", {})["corpus"] = self.corpus_key
+        self.save_state(True)
+        return f"Formato {FORMATO}: {n} notas reescritas y huellas recalculadas."
 
     def refresh_indexes(self):
         """The lists of 14 Legislación and the figures of the corpus note, rebuilt from what the vault holds now."""
@@ -613,6 +672,9 @@ def main():
     ap.add_argument("--aplicar", action="store_true", help="escribe los cambios; sin esta opción solo simula")
     ap.add_argument("--fecha", default=datetime.date.today().isoformat())
     ap.add_argument("--version", default="", help="commit y fecha del corpus, como «abc1234|2026-12-07», cuando la copia no trae .git")
+    ap.add_argument("--migrar-formato", action="store_true",
+                    help="tras un cambio de render.py: reescribe los bloques que vienen del corpus y recalcula las huellas, sin reportar reformas")
+    ap.add_argument("--forzar", action="store_true", help="con --migrar-formato: no exige que la bóveda tenga registrada esta versión del corpus")
     ap.add_argument("--refrescar", action="store_true", help="rehace las listas de 14 Legislación y las cifras del corpus aunque nada haya cambiado")
     ap.add_argument("--max-segundos", type=int, default=0,
                     help="detente limpiamente al pasar este tiempo; vuelve a correr el mismo comando hasta que diga completo")
@@ -621,7 +683,14 @@ def main():
     if not (V / ".atlas/leyes.json").exists():
         sys.exit(f"No encontré {V / '.atlas/leyes.json'}: ¿es la bóveda correcta?")
     version = a.version.split("|")[:2] if a.version and "|" in a.version else None
-    r = Updater(V, C, a.aplicar, a.fecha, a.max_segundos, version, a.refrescar).run()
+    u = Updater(V, C, a.aplicar, a.fecha, a.max_segundos, version, a.refrescar)
+    if a.migrar_formato:
+        print(u.migrate(a.forzar))
+        return
+    if u.ledger.get("formato", 1) != FORMATO:
+        sys.exit(f"La bóveda tiene el formato {u.ledger.get('formato', 1)} y este actualizador escribe el {FORMATO}. "
+                 "Corre antes: actualizar_boveda.py --boveda … --aplicar --migrar-formato (con el corpus que la bóveda ya tiene aplicado).")
+    r = u.run()
     resumen = {k: (sum(len(x) for x in v.values()) if isinstance(v, dict) else (len(v) if isinstance(v, list) else v)) for k, v in r.items()}
     print(json.dumps({"modo": "aplicado" if a.aplicar else "simulación", "completo": r["completo"], "resumen": resumen, "detalle": r},
                      ensure_ascii=False, indent=1))
