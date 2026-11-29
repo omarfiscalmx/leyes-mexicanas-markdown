@@ -23,6 +23,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,6 +34,11 @@ REPEALED_GROUP = "10 Abrogadas"
 CONTROL = "14 Legislación/Leyes con nota por artículo.md"
 V_START = "%% inicio de versiones anteriores: las agrega la actualización %%"
 V_END = "%% fin de versiones anteriores %%"
+PENDING = ".atlas/actualización en curso.json"
+
+
+class Pausa(Exception):
+    """Time is up: the run stops cleanly and the next run continues where this one stopped."""
 
 
 def sha(text):
@@ -133,15 +139,49 @@ def corpus_commit(C):
 
 
 class Updater:
-    def __init__(self, V, C, apply, fecha):
+    def __init__(self, V, C, apply, fecha, max_seconds=0, version=None):
         self.V, self.C, self.apply, self.fecha = V, C, apply, fecha
+        self.version = version
+        self.t0, self.max_seconds = time.time(), max_seconds
         rn.set_corpus(C)
         self.cat = rn.catalog_cached()
         self.ledger = json.loads((V / ".atlas/leyes.json").read_text(encoding="utf-8"))
         self.ledger.setdefault("textos", {})
         self.ledger.setdefault("bloques", {})
         self.r = {"cambiados": {}, "nuevos": {}, "editados": [], "sin_marcas": [], "ya_no_aparecen": {}, "leyes_nuevas": [],
-                  "abrogadas": [], "promovidas": [], "texto_completo": [], "errores": [], "sin_cambio": 0}
+                  "abrogadas": [], "promovidas": [], "texto_completo": [], "errores": [], "sin_cambio": 0, "completo": True}
+        self.corpus_key = hashlib.sha256((C / "estado.json").read_bytes() + (C / "catalogo.json").read_bytes()).hexdigest()[:16]
+        self.done = set()
+        pend = V / PENDING
+        if apply and pend.exists():          # a previous run stopped halfway: keep what it had already reported
+            try:
+                old = json.loads(pend.read_text(encoding="utf-8"))
+                if old.get("corpus") == self.corpus_key:
+                    self.done = set(old.get("hechas", []))
+                    self.r["sin_cambio"] = old.get("sin_cambio", 0)
+                for k in ("cambiados", "nuevos", "ya_no_aparecen"):
+                    self.r[k].update(old.get(k, {}))
+                for k in ("editados", "sin_marcas", "leyes_nuevas", "abrogadas", "promovidas", "texto_completo"):
+                    self.r[k] += [x for x in old.get(k, []) if x not in self.r[k]]
+            except Exception:
+                pass
+
+    def check_time(self):
+        if self.max_seconds and time.time() - self.t0 > self.max_seconds:
+            raise Pausa()
+
+    def save_state(self, done):
+        if not self.apply:
+            return
+        tmp = self.V / ".atlas/leyes.json.tmp"
+        tmp.write_text(json.dumps(self.ledger, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, self.V / ".atlas/leyes.json")
+        pend = self.V / PENDING
+        if done:
+            if pend.exists():
+                os.replace(pend, self.V / ".atlas/última actualización.json")
+        else:
+            pend.write_text(json.dumps(dict(self.r, corpus=self.corpus_key, hechas=sorted(self.done)), ensure_ascii=False, indent=1), encoding="utf-8")
 
     # ------------------------------------------------------------ files
     def read(self, p):
@@ -176,7 +216,12 @@ class Updater:
         rtxt = rn.reform_text(l)
         old_fp = self.ledger["textos"].get(law, {})
         new_fp = {"_ley": rn.law_fp(parsed)}
+        def add(key, name, group=None):
+            lst = self.r[key].setdefault(group, []) if group else self.r[key]
+            if name not in lst:
+                lst.append(name)
         for i, a in enumerate(arts):
+            self.check_time()
             new_fp[a["id"]] = fp = rn.article_fp(a)
             p = folder / f"{names[i]}.md"
             new_inner = inner_of(rn.article_block(acr, a, l, names, i, rtxt))
@@ -184,17 +229,18 @@ class Updater:
                 text = rn.article_note_text(law, acr, de, a, l, names, i, rtxt, info.get("materia"), {}, {})
                 self.write(p, text)
                 self.remember(p, text)
-                self.r["nuevos"].setdefault(law, []).append(names[i])
+                add("nuevos", names[i], law)
                 continue
             t = self.read(p)
             cur = get_block(t)
             if cur is None:
-                self.r["sin_marcas"].append(names[i])
+                add("sin_marcas", names[i])
+                continue
+            if cur == new_inner:                         # already up to date (for instance, from a run that stopped halfway)
+                self.remember(p, t)
                 continue
             edited = self.ledger["bloques"].get(self.rel(p)) not in (None, sha(cur))
             if fp == old_fp.get(a["id"]):
-                if cur == new_inner:
-                    continue
                 if edited:
                     continue
                 if info.get("origen") == "pdf":          # keep the PDF text; only the neighbours may have changed
@@ -209,7 +255,7 @@ class Updater:
                     self.remember(p, t)
                 continue
             if edited:
-                self.r["editados"].append(names[i])
+                add("editados", names[i])
                 continue
             t = put_block(t, new_inner)
             t = add_version(t, cur, info.get("última_reforma"), self.fecha)
@@ -218,7 +264,7 @@ class Updater:
             t = set_fm(t, "derogado", bool(a["derogated"]))
             self.write(p, t)
             self.remember(p, t)
-            self.r["cambiados"].setdefault(law, []).append(names[i])
+            add("cambiados", names[i], law)
         gone = sorted(k for k in old_fp if k != "_ley" and k not in new_fp)
         if gone:
             self.r["ya_no_aparecen"][law] = [rn.note_name(acr, k) for k in gone]
@@ -279,17 +325,18 @@ class Updater:
         rtxt = rn.reform_text(l)
         fps = {"_ley": rn.law_fp(parsed)}
         for i, a in enumerate(arts):
+            self.check_time()
+            fps[a["id"]] = rn.article_fp(a)
             p = folder / f"{names[i]}.md"
             if p.exists():
                 continue
             text = rn.article_note_text(law, acr, de, a, l, names, i, rtxt, None, {}, {})
             self.write(p, text)
             self.remember(p, text)
-            fps[a["id"]] = rn.article_fp(a)
         if src.exists() and src != idx:
             self.move(src, idx)
             self.ledger["bloques"].pop(info["nota"], None)
-        t = self.read(idx if self.apply else src)
+        t = self.read(idx if idx.exists() else src)
         inf = {"parsed": {"articles": arts}, "names": names}
         inner = inner_of(["> [!info] Ley con nota por artículo", f"> Desde el {self.fecha}, cada artículo de esta ley tiene su nota en esta carpeta, "
                           "con el texto oficial y las secciones para tu comentario.", "", "## Estructura", ""] + rn.structure_md(law, inf))
@@ -299,7 +346,8 @@ class Updater:
         self.remember(idx, t)
         info.update(modo="artículos", prefijo=acr, carpeta=self.rel(folder), nota=None, de=de, materia=None)
         self.ledger["textos"][law] = fps
-        self.r["promovidas"].append(f"{law} ({len(arts)} artículos)")
+        if not any(x.startswith(f"{law} (") for x in self.r["promovidas"]):
+            self.r["promovidas"].append(f"{law} ({len(arts)} artículos)")
 
     def abrogate(self, law, info):
         dest = self.V / "14 Legislación" / REPEALED_GROUP
@@ -333,7 +381,7 @@ class Updater:
             title = rn.winsafe(f"{rn.nice_name(l['name'])[:80]} ({l['abbr']}{'' if n == 2 else ' ' + str(n)})")
             n += 1
         p = self.V / "14 Legislación" / OTHER_GROUP / f"{title}.md"
-        if self.apply:
+        if self.apply and not p.exists():
             parsed = rn.write_full_text(p, title, l, l["abbr"])
             self.remember(p, self.read(p))
         else:
@@ -352,42 +400,60 @@ class Updater:
             if not slug:
                 continue
             known.add(slug)
+            if slug in self.done:
+                continue
             l = self.cat.get(slug)
             try:
+                self.check_time()
                 if l is None:
                     self.r["errores"].append(f"{law}: no aparece en el corpus ({slug}).")
                     continue
                 if l["archived"]:
                     if info.get("grupo") != REPEALED_GROUP:
                         self.abrogate(law, info)
+                    self.done.add(slug)
+                    self.save_state(False)
                     continue
                 parsed = rn.parse_repo(slug, l["name"])
                 if info["modo"] == "texto completo" and law in control:
                     self.promote(law, info, l, parsed)
-                    continue
-                if rn.law_fp(parsed) == self.ledger["textos"].get(law, {}).get("_ley"):
+                elif rn.law_fp(parsed) == self.ledger["textos"].get(law, {}).get("_ley"):
                     self.r["sin_cambio"] += 1
+                    self.done.add(slug)
                     continue
-                if info["modo"] == "artículos":
+                elif info["modo"] == "artículos":
                     self.update_articles(law, info, l, parsed)
                 else:
                     self.update_full(law, info, l, parsed)
+                self.done.add(slug)
+                self.save_state(False)
+            except Pausa:
+                self.r["completo"] = False
+                break
             except Exception as e:  # one law must not stop the rest
                 self.r["errores"].append(f"{law}: {type(e).__name__}: {e}")
         for slug, l in sorted(self.cat.items()):
+            if not self.r["completo"]:
+                break
             if slug not in known and not l["archived"]:
                 try:
+                    self.check_time()
                     self.new_law(l)
+                    self.save_state(False)
+                except Pausa:
+                    self.r["completo"] = False
                 except Exception as e:
                     self.r["errores"].append(f"{l['abbr']}: {type(e).__name__}: {e}")
-        h, d = corpus_commit(self.C)
+        if not self.r["completo"]:
+            self.save_state(False)
+            return self.r
+        h, d = self.version or corpus_commit(self.C)
         self.ledger["fuente"].update(commit=h or self.ledger["fuente"].get("commit"), fecha=d or self.ledger["fuente"].get("fecha"))
         self.ledger["generado"] = self.fecha
         if self.something():
             self.write_log(h, d)
             self.update_corpus_note(h, d)
-        if self.apply:
-            (self.V / ".atlas/leyes.json").write_text(json.dumps(self.ledger, ensure_ascii=False, indent=1), encoding="utf-8")
+        self.save_state(True)
         return self.r
 
     def something(self):
@@ -456,13 +522,18 @@ def main():
     ap.add_argument("--corpus", default=str(Path(__file__).resolve().parent.parent), help="carpeta de este repositorio (por omisión, la actual)")
     ap.add_argument("--aplicar", action="store_true", help="escribe los cambios; sin esta opción solo simula")
     ap.add_argument("--fecha", default=datetime.date.today().isoformat())
+    ap.add_argument("--version", default="", help="commit y fecha del corpus, como «abc1234|2026-12-07», cuando la copia no trae .git")
+    ap.add_argument("--max-segundos", type=int, default=0,
+                    help="detente limpiamente al pasar este tiempo; vuelve a correr el mismo comando hasta que diga completo")
     a = ap.parse_args()
     V, C = Path(a.boveda), Path(a.corpus)
     if not (V / ".atlas/leyes.json").exists():
         sys.exit(f"No encontré {V / '.atlas/leyes.json'}: ¿es la bóveda correcta?")
-    r = Updater(V, C, a.aplicar, a.fecha).run()
+    version = a.version.split("|")[:2] if a.version and "|" in a.version else None
+    r = Updater(V, C, a.aplicar, a.fecha, a.max_segundos, version).run()
     resumen = {k: (sum(len(x) for x in v.values()) if isinstance(v, dict) else (len(v) if isinstance(v, list) else v)) for k, v in r.items()}
-    print(json.dumps({"modo": "aplicado" if a.aplicar else "simulación", "resumen": resumen, "detalle": r}, ensure_ascii=False, indent=1))
+    print(json.dumps({"modo": "aplicado" if a.aplicar else "simulación", "completo": r["completo"], "resumen": resumen, "detalle": r},
+                     ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

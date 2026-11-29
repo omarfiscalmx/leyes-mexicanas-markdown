@@ -10,7 +10,7 @@ Esta copia del repositorio alimenta la carpeta `14 Legislación` de la bóveda d
    python3 atlas/actualizar_boveda.py --boveda "/ruta/a/Arcane Atlas" --aplicar
    ```
 
-   Sin `--aplicar` solo simula y muestra lo que cambiaría.
+   Sin `--aplicar` solo simula y muestra lo que cambiaría. Con `--max-segundos 140` se detiene limpiamente antes de ese tiempo y, al correr otra vez el mismo comando, sigue donde se quedó hasta decir `"completo": true`.
 
 ## Qué cambia en la bóveda
 - En cada nota de artículo solo se reescribe el texto que está entre las marcas `%% inicio del texto oficial … %%` y `%% fin del texto oficial %%`. Los comentarios de Omar, fuera de las marcas, no se tocan.
