@@ -7,9 +7,9 @@ name: Freshness — leyes desactualizadas vs upstream
 # gov. Si el fetch falla, --check devuelve 2 (inconcluso) y NO se abre issue —
 # corre el check desde tu máquina (o vía workflow_dispatch local) si se observa bloqueo.
 
+# En esta copia la revisión programada la hace actualizar.yml, que además aplica las reformas.
+# Este flujo queda solo para correrlo a mano.
 on:
-  schedule:
-    - cron: '17 12 * * 1'   # lunes 12:17 UTC (minuto no-redondo: evita el pico de cron)
   workflow_dispatch:
 
 permissions:

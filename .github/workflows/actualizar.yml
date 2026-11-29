@@ -1,0 +1,64 @@
+name: Actualizar leyes (semanal)
+
+# Cada lunes revisa la compilación de leyes federales vigentes de la Cámara de Diputados, baja solo las
+# leyes reformadas, las convierte y guarda el resultado en este repositorio. Una tarea mensual de Claude
+# toma estos cambios y los aplica a la bóveda Arcane Atlas con atlas/actualizar_boveda.py.
+# Cada corrida deja revision.json, también cuando no hay reformas: así el repositorio tiene actividad
+# y GitHub no apaga el flujo programado por inactividad.
+
+on:
+  schedule:
+    - cron: '41 13 * * 1'   # lunes 13:41 UTC (7:41 en Monterrey)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-leyes
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-spa
+          pip install -q -r requirements.lock
+          pip install -q -e . --no-deps
+
+      - name: Detectar y bajar las leyes reformadas
+        id: apply
+        run: |
+          set +e
+          PYTHONPATH=scripts python scripts/download_leyes.py --apply
+          echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Convertir solo las leyes reformadas
+        run: |
+          if [ -s delta.txt ]; then
+            PYTHONPATH=scripts python scripts/batch_convert.py --only-slugs delta.txt --timeout 1200
+            PYTHONPATH=scripts python scripts/gen_indice.py
+          else
+            echo "Sin leyes que convertir."
+          fi
+
+      - name: Registrar la revisión
+        run: python .github/scripts/revision.py "${{ steps.apply.outputs.code }}"
+
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "actualizador-de-leyes"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A canonical markdown archive catalogo.json estado.json INDICE.md revision.json
+          git diff --cached --quiet || git commit -m "Revisión semanal de leyes: $(date -u +%F)"
+          git push
