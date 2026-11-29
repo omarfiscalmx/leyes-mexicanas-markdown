@@ -18,6 +18,7 @@ Esta copia del repositorio alimenta la carpeta `14 Legislación` de la bóveda d
 - El texto anterior se guarda al final de la nota, plegado y con su fecha del DOF, y la propiedad `texto_actualizado` lleva la fecha del cambio.
 - Se crean las notas de los artículos y las leyes nuevas; las leyes abrogadas pasan a `14 Legislación/10 Abrogadas`.
 - Las leyes que Omar agrega a la nota «Leyes con nota por artículo» pasan de texto completo a una nota por artículo.
+- Las leyes anuales (LIF, PEF) no se mueven a abrogadas cuando termina su ejercicio: sus notas se conservan y la del nuevo ejercicio entra en su propia carpeta (por ejemplo, `LIF/2027`).
 - Cada actualización con cambios deja una bitácora en `10 Calendario/04 Bitácora`.
 
 La bóveda guarda en `.atlas/leyes.json` qué versión de cada ley tiene aplicada.

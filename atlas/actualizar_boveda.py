@@ -35,6 +35,7 @@ CONTROL = "14 Legislación/Leyes con nota por artículo.md"
 V_START = "%% inicio de versiones anteriores: las agrega la actualización %%"
 V_END = "%% fin de versiones anteriores %%"
 PENDING = ".atlas/actualización en curso.json"
+ANNUAL_RX = re.compile(r"_ejercicio_fiscal(?:_de)?_(\d{4})$")      # LIF and PEF: one law per year
 
 
 class Pausa(Exception):
@@ -149,7 +150,7 @@ class Updater:
         self.ledger.setdefault("textos", {})
         self.ledger.setdefault("bloques", {})
         self.r = {"cambiados": {}, "nuevos": {}, "editados": [], "sin_marcas": [], "ya_no_aparecen": {}, "leyes_nuevas": [],
-                  "abrogadas": [], "promovidas": [], "texto_completo": [], "errores": [], "sin_cambio": 0, "completo": True}
+                  "abrogadas": [], "promovidas": [], "texto_completo": [], "anuales": [], "errores": [], "sin_cambio": 0, "completo": True}
         self.corpus_key = hashlib.sha256((C / "estado.json").read_bytes() + (C / "catalogo.json").read_bytes()).hexdigest()[:16]
         self.done = set()
         pend = V / PENDING
@@ -161,7 +162,7 @@ class Updater:
                     self.r["sin_cambio"] = old.get("sin_cambio", 0)
                 for k in ("cambiados", "nuevos", "ya_no_aparecen"):
                     self.r[k].update(old.get(k, {}))
-                for k in ("editados", "sin_marcas", "leyes_nuevas", "abrogadas", "promovidas", "texto_completo"):
+                for k in ("editados", "sin_marcas", "leyes_nuevas", "abrogadas", "promovidas", "texto_completo", "anuales"):
                     self.r[k] += [x for x in old.get(k, []) if x not in self.r[k]]
             except Exception:
                 pass
@@ -210,14 +211,16 @@ class Updater:
     # ------------------------------------------------------------ article laws
     def update_articles(self, law, info, l, parsed):
         acr, de = info.get("prefijo") or law, info.get("de") or ("del" if law.startswith(("C", "R")) else "de la")
+        key, law = law, info.get("instrumento") or law
         folder = self.V / info["carpeta"]
         arts = parsed["articles"]
         names = [rn.note_name(acr, a["id"]) for a in arts]
         rtxt = rn.reform_text(l)
-        old_fp = self.ledger["textos"].get(law, {})
+        old_fp = self.ledger["textos"].get(key, {})
         new_fp = {"_ley": rn.law_fp(parsed)}
-        def add(key, name, group=None):
-            lst = self.r[key].setdefault(group, []) if group else self.r[key]
+
+        def add(kind, name, group=None):
+            lst = self.r[kind].setdefault(group, []) if group else self.r[kind]
             if name not in lst:
                 lst.append(name)
         for i, a in enumerate(arts):
@@ -268,9 +271,10 @@ class Updater:
         gone = sorted(k for k in old_fp if k != "_ley" and k not in new_fp)
         if gone:
             self.r["ya_no_aparecen"][law] = [rn.note_name(acr, k) for k in gone]
-        self.ledger["textos"][law] = new_fp
+        self.ledger["textos"][key] = new_fp
         info["última_reforma"] = l["reform"]
-        self.update_index(law, info, {"parsed": {"articles": arts}, "names": names}, l, rtxt)
+        if not info.get("instrumento"):
+            self.update_index(law, info, {"parsed": {"articles": arts}, "names": names}, l, rtxt)
 
     def update_index(self, law, info, inf, l, rtxt):
         p = self.V / info["carpeta"] / f"{law}.md"
@@ -372,7 +376,49 @@ class Updater:
             info.update(grupo=REPEALED_GROUP, carpeta=self.rel(dst))
         self.r["abrogadas"].append(law)
 
+    def new_year(self, l, year):
+        """LIF 2027 arrives while LIF 2026 has one note per article: the new year gets its own folder next to it."""
+        base = next(((k, v) for k, v in self.ledger["leyes"].items() if v.get("abbr") == l["abbr"] and v.get("modo") == "artículos"
+                     and ANNUAL_RX.search(v.get("slug") or "") and not v.get("instrumento")), None)
+        if base is None:
+            return False
+        name, old = base
+        old_year = ANNUAL_RX.search(old["slug"]).group(1)
+        key = f"{name} {year}"
+        if key in self.ledger["leyes"]:
+            return True
+        acr = (old.get("prefijo") or name).replace(old_year, year) if old_year in (old.get("prefijo") or "") else f"{name} {year}"
+        folder = (self.V / old["carpeta"]).parent / year if (self.V / old["carpeta"]).name == old_year else self.V / old["carpeta"] / year
+        parsed = rn.parse_repo(l["slug"], l["name"])
+        arts = parsed["articles"]
+        names = [rn.note_name(acr, a["id"]) for a in arts]
+        rtxt = rn.reform_text(l)
+        fps = {"_ley": rn.law_fp(parsed)}
+        for i, a in enumerate(arts):
+            self.check_time()
+            fps[a["id"]] = rn.article_fp(a)
+            p = folder / f"{names[i]}.md"
+            if p.exists():
+                continue
+            text = rn.article_note_text(name, acr, old.get("de") or "de la", a, l, names, i, rtxt, old.get("materia"), {}, {})
+            self.write(p, text)
+            self.remember(p, text)
+        idx = folder.parent / f"{name}.md"
+        if idx.exists():
+            t = self.read(idx)
+            lines = [f"{len(names)} notas, una por artículo, en la carpeta `{year}`. Texto: [PDF oficial]({l['url']}), {rtxt}.", ""] \
+                + rn.structure_md(name, {"parsed": {"articles": arts}, "names": names})
+            self.write(idx, rn.set_section(t, f"Ejercicio {year}", lines, after="Texto oficial"))
+        self.ledger["leyes"][key] = dict(old, slug=l["slug"], prefijo=acr, carpeta=self.rel(folder), nota=None, instrumento=name)
+        self.ledger["leyes"][key]["última_reforma"] = l["reform"]
+        self.ledger["textos"][key] = fps
+        self.r["leyes_nuevas"].append(f"{name} {year}: {len(names)} artículos en la carpeta `{year}` de [[{name}]]")
+        return True
+
     def new_law(self, l):
+        m = ANNUAL_RX.search(l["slug"])
+        if m and self.new_year(l, m.group(1)):
+            return
         used = {Path(x["nota"]).stem.casefold() for x in self.ledger["leyes"].values() if x.get("nota")}
         used |= {k.casefold() for k in self.ledger["leyes"]}
         title = rn.winsafe(l["abbr"])
@@ -405,6 +451,15 @@ class Updater:
             l = self.cat.get(slug)
             try:
                 self.check_time()
+                annual = ANNUAL_RX.search(slug)
+                if annual and (l is None or l["archived"]):      # the year ended: its notes stay where they are
+                    if not info.get("ejercicio_concluido"):
+                        info["ejercicio_concluido"] = True
+                        self.r["anuales"].append(f"[[{info.get('instrumento') or law}]] {annual.group(1)}: el índice de la Cámara de Diputados "
+                                                 "ya no la lista como vigente; sus notas se conservan como texto de ese ejercicio")
+                    self.done.add(slug)
+                    self.save_state(False)
+                    continue
                 if l is None:
                     self.r["errores"].append(f"{law}: no aparece en el corpus ({slug}).")
                     continue
@@ -459,7 +514,7 @@ class Updater:
     def something(self):
         r = self.r
         return any([r["cambiados"], r["nuevos"], r["editados"], r["sin_marcas"], r["ya_no_aparecen"], r["leyes_nuevas"], r["abrogadas"],
-                    r["promovidas"], r["texto_completo"], r["errores"]])
+                    r["promovidas"], r["texto_completo"], r["anuales"], r["errores"]])
 
     def write_log(self, h, d):
         r = self.r
@@ -484,7 +539,10 @@ class Updater:
         if r["texto_completo"]:
             lines += ["## Leyes de texto completo actualizadas"] + [f"- [[{x}]]" for x in r["texto_completo"]] + [""]
         if r["leyes_nuevas"]:
-            lines += ["## Leyes nuevas", "Quedaron con su texto completo en `09 Otras leyes federales`."] + [f"- [[{x}]]" for x in r["leyes_nuevas"]] + [""]
+            lines += ["## Leyes nuevas", "Las que no son de un ejercicio quedaron con su texto completo en `09 Otras leyes federales`."]
+            lines += [f"- {x}" if ":" in x else f"- [[{x}]]" for x in r["leyes_nuevas"]] + [""]
+        if r["anuales"]:
+            lines += ["## Leyes anuales"] + [f"- {x}" for x in r["anuales"]] + [""]
         if r["abrogadas"]:
             lines += ["## Leyes abrogadas", "Pasaron a `10 Abrogadas` con su último texto."] + [f"- [[{x}]]" for x in r["abrogadas"]] + [""]
         if r["promovidas"]:

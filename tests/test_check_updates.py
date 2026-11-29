@@ -592,3 +592,25 @@ class TestArchival:
         assert dl.run_apply() == 10
         # el estado ya avanzó → una segunda corrida no ve deltas
         assert dl.run_apply() == 0
+
+
+
+# ---------------------------------------------------------------------------
+# _prefer_live_rows (cambio de ejercicio de las leyes anuales)
+# ---------------------------------------------------------------------------
+
+class TestPreferLiveRows:
+    def test_ley_anual_nueva_gana_a_la_abrogada(self):
+        vieja = _law("LIF_2026.pdf", "LIF 2026", "")
+        vieja["ref_abbrev"], vieja["abrogated"] = "lif_2026", True
+        nueva = _law("LIF_2027.pdf", "LIF 2027", "")
+        nueva["ref_abbrev"], nueva["abrogated"] = "lif_2027", False
+        otra = _law("CPEUM.pdf", "CPEUM", "")
+        for orden in ([vieja, nueva, otra], [nueva, vieja, otra]):
+            filas = dl._prefer_live_rows(orden)
+            assert len(filas) == 2
+            assert [f for f in filas if dl._state_key(f) == "lif"][0] is nueva
+
+    def test_sin_colisiones_no_cambia_nada(self):
+        filas = [_law("CPEUM.pdf", "CPEUM", ""), _law("CFF.pdf", "CFF", "")]
+        assert dl._prefer_live_rows(filas) == filas

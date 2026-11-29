@@ -293,6 +293,21 @@ def _state_key(law: dict) -> str:
     return stem.lower()
 
 
+def _prefer_live_rows(laws: list[dict]) -> list[dict]:
+    """Cuando dos filas del índice comparten llave, conserva la vigente.
+
+    Pasa con las leyes anuales en el cambio de ejercicio: el índice lista a la vez
+    la que termina (p.ej. LIF 2026, ya marcada como abrogada) y la nueva (LIF 2027),
+    y ambas colapsan a la llave `lif`. Sin esto, la fila abrogada tapaba a la nueva:
+    la ley se archivaba y la del nuevo ejercicio nunca entraba."""
+    best: dict[str, dict] = {}
+    for law in laws:
+        key = _state_key(law)
+        if key not in best or (best[key].get("abrogated") and not law.get("abrogated")):
+            best[key] = law
+    return list(best.values())
+
+
 def _normalize_reforma(value: str) -> str:
     """Normaliza 'última reforma' para comparar: colapsa espacios, trim, casefold.
     Comparación de string CRUDO (nunca fecha parseada), robusta para los casos
@@ -443,6 +458,7 @@ def run_check(report_path: Path | None = None) -> int:
             file=sys.stderr,
         )
         return 2
+    laws = _prefer_live_rows(laws)
     diff = diff_catalog(state, [_law_to_state_entry(law) for law in laws])
     # Ignorar leyes ABROGADAS que ya no están en nuestro estado (p.ej. LFC, ya
     # archivada): siguen en el índice marcadas 'A' pero NO son altas reales. (Una
@@ -535,6 +551,7 @@ def run_apply(dry_run: bool = False, delta_path: Path | None = None) -> int:
         )
         return 2
 
+    laws = _prefer_live_rows(laws)
     law_by_key = {_state_key(law): law for law in laws}
     new_entries = [_law_to_state_entry(law) for law in laws]
     new_by_key = {e["key"]: e for e in new_entries}

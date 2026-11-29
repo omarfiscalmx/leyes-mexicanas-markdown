@@ -5,6 +5,8 @@ name: Actualizar leyes (semanal)
 # toma estos cambios y los aplica a la bóveda Arcane Atlas con atlas/actualizar_boveda.py.
 # Cada corrida deja revision.json, también cuando no hay reformas: así el repositorio tiene actividad
 # y GitHub no apaga el flujo programado por inactividad.
+# En el cambio de ejercicio de las leyes anuales (LIF, PEF) el índice lista dos filas con la misma llave:
+# scripts/download_leyes.py conserva la vigente (_prefer_live_rows).
 
 on:
   schedule:
