@@ -140,9 +140,9 @@ def corpus_commit(C):
 
 
 class Updater:
-    def __init__(self, V, C, apply, fecha, max_seconds=0, version=None):
+    def __init__(self, V, C, apply, fecha, max_seconds=0, version=None, refresh=False):
         self.V, self.C, self.apply, self.fecha = V, C, apply, fecha
-        self.version = version
+        self.version, self.refresh = version, refresh
         self.t0, self.max_seconds = time.time(), max_seconds
         rn.set_corpus(C)
         self.cat = rn.catalog_cached()
@@ -508,8 +508,40 @@ class Updater:
         if self.something():
             self.write_log(h, d)
             self.update_corpus_note(h, d)
+        if self.something() or self.refresh:
+            self.refresh_indexes()
         self.save_state(True)
         return self.r
+
+    def refresh_indexes(self):
+        """The lists of 14 Legislación and the figures of the corpus note, rebuilt from what the vault holds now."""
+        leyes = self.ledger["leyes"]
+        p = self.V / "14 Legislación/14 Legislación.md"
+        if p.exists():
+            t = self.read(p)
+            for grp, head, note in ((OTHER_GROUP, "Otras leyes federales", "Una nota por ley, con su texto completo."),
+                                    (REPEALED_GROUP, "Abrogadas", "Leyes que ya no están vigentes; se conservan con su último texto.")):
+                rows = []
+                for k, v in leyes.items():
+                    if v.get("grupo") != grp or v.get("instrumento"):
+                        continue
+                    name = Path(v["nota"]).stem if v.get("nota") else k
+                    full = rn.nice_name(self.cat[v["slug"]]["name"]) if v.get("slug") in self.cat else ""
+                    rows.append(f"- [[{name}]]" + (f" · {full}" if full else "") + ("" if v.get("nota") else " · por artículo"))
+                t2 = re.sub(rf"(?m)^## {head}: \d+$", f"## {head}", t)
+                t = rn.set_section(t2, head, [note] + sorted(rows, key=str.lower))
+            self.write(p, t)
+        p = self.V / "14 Legislación/Corpus de leyes federales.md"
+        if p.exists():
+            t = self.read(p)
+            full_paths = {v["nota"] for v in leyes.values() if v.get("nota")}
+            n_art = sum(1 for v in leyes.values() if v.get("modo") == "artículos")
+            n_notes = sum(1 for k in self.ledger["bloques"] if k not in full_paths)
+            t = re.sub(r"(?m)^\| Leyes con nota por artículo \|.*$",
+                       f"| Leyes con nota por artículo | {n_art}, contando los reglamentos y cada ejercicio de las leyes anuales |", t)
+            t = re.sub(r"(?m)^\| Notas de artículo \|.*$", f"| Notas de artículo | {n_notes:,} |", t)
+            t = re.sub(r"(?m)^\| Leyes con nota de texto completo \|.*$", f"| Leyes con nota de texto completo | {len(full_paths)} |", t)
+            self.write(p, t)
 
     def something(self):
         r = self.r
@@ -581,6 +613,7 @@ def main():
     ap.add_argument("--aplicar", action="store_true", help="escribe los cambios; sin esta opción solo simula")
     ap.add_argument("--fecha", default=datetime.date.today().isoformat())
     ap.add_argument("--version", default="", help="commit y fecha del corpus, como «abc1234|2026-12-07», cuando la copia no trae .git")
+    ap.add_argument("--refrescar", action="store_true", help="rehace las listas de 14 Legislación y las cifras del corpus aunque nada haya cambiado")
     ap.add_argument("--max-segundos", type=int, default=0,
                     help="detente limpiamente al pasar este tiempo; vuelve a correr el mismo comando hasta que diga completo")
     a = ap.parse_args()
@@ -588,7 +621,7 @@ def main():
     if not (V / ".atlas/leyes.json").exists():
         sys.exit(f"No encontré {V / '.atlas/leyes.json'}: ¿es la bóveda correcta?")
     version = a.version.split("|")[:2] if a.version and "|" in a.version else None
-    r = Updater(V, C, a.aplicar, a.fecha, a.max_segundos, version).run()
+    r = Updater(V, C, a.aplicar, a.fecha, a.max_segundos, version, a.refrescar).run()
     resumen = {k: (sum(len(x) for x in v.values()) if isinstance(v, dict) else (len(v) if isinstance(v, list) else v)) for k, v in r.items()}
     print(json.dumps({"modo": "aplicado" if a.aplicar else "simulación", "completo": r["completo"], "resumen": resumen, "detalle": r},
                      ensure_ascii=False, indent=1))
