@@ -1,20 +1,15 @@
 {
  "fecha": "2026-11-29",
- "resultado": "reformas aplicadas en 12 ley(es)",
+ "resultado": "reformas aplicadas en 2 ley(es)",
  "codigo": 10,
  "leyes": [
-  "CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos",
-  "CPF_codigo_penal_federal",
-  "LAdua_ley_aduanera",
-  "LFD_ley_federal_de_derechos",
-  "LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial",
-  "LGT_ley_general_de_turismo",
-  "LIE_ley_de_inversion_extranjera",
-  "LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion",
-  "LISR_ley_del_impuesto_sobre_la_renta",
-  "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026",
-  "LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos",
-  "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr"
+  "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027",
+  "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027"
  ],
- "historial": []
+ "historial": [
+  {
+   "fecha": "2026-11-29",
+   "resultado": "reformas aplicadas en 12 ley(es)"
+  }
+ ]
 }

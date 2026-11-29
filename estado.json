@@ -1990,6 +1990,16 @@
     "snapshot_date": "2026-06-23"
   },
   {
+    "key": "lif",
+    "ref_abbrev": "lif_2027",
+    "pdf_filename_origen": "LIF_2027.pdf",
+    "md_slug": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2027.pdf",
+    "ultima_reforma_raw": "Sin reforma",
+    "pdf_sha256": "1c247831459988960cbb9ef86868c9174e1bce7532957e8156b359e214ac10db",
+    "snapshot_date": "2026-11-29"
+  },
+  {
     "key": "lifnct",
     "ref_abbrev": "lifnct",
     "pdf_filename_origen": "LIFNCT.pdf",
@@ -3131,12 +3141,12 @@
   },
   {
     "key": "pef",
-    "ref_abbrev": "pef_2026",
-    "pdf_filename_origen": "PEF_2026.pdf",
-    "md_slug": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026",
-    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
-    "ultima_reforma_raw": "DOF 27/11/2026",
-    "pdf_sha256": "02bf4543bd8e99d1bb980a3c513749114a6db35ee94a9ce8ef678cf73d95165b",
+    "ref_abbrev": "pef_2027",
+    "pdf_filename_origen": "PEF_2027.pdf",
+    "md_slug": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf",
+    "ultima_reforma_raw": "Sin reforma",
+    "pdf_sha256": "db2e81f8e4e133cf8a2262b7a500f425e54ebbd21ab2a827d7047af7a87830a8",
     "snapshot_date": "2026-11-29"
   },
   {

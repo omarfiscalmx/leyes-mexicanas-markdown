@@ -3399,17 +3399,6 @@
     "sha256": "25c0da0a39813a4ad1a8189c67a693c131b9df2fc05689881251f15d42b9fdb3"
   },
   {
-    "numero": "315A",
-    "nombre": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026",
-    "dof": "DOF21/11/2025 Presupuesto abrogado el 01/01/2027",
-    "ultima_reforma": "DOF 27/11/2026",
-    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
-    "pdf_filename": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.pdf",
-    "pdf_filename_origen": "PEF_2026.pdf",
-    "md_slug": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026",
-    "sha256": "02bf4543bd8e99d1bb980a3c513749114a6db35ee94a9ce8ef678cf73d95165b"
-  },
-  {
     "numero": "313",
     "nombre": "REGLAMENTO de la Cámara de Diputados",
     "dof": "DOF24/12/2010",
@@ -3485,5 +3474,27 @@
     "pdf_filename_origen": "LGFACR.pdf",
     "md_slug": "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr",
     "sha256": "782ee47c5341d70f7c07ca48480c1538b5f363eefaaa2326d88a67cb01c9bbaf"
+  },
+  {
+    "numero": "315",
+    "nombre": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2027",
+    "dof": "DOF27/11/2026 Nuevo Presupuesto en vigor el 01/01/2027",
+    "ultima_reforma": "Sin reforma",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf",
+    "pdf_filename": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027.pdf",
+    "pdf_filename_origen": "PEF_2027.pdf",
+    "md_slug": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027",
+    "sha256": "db2e81f8e4e133cf8a2262b7a500f425e54ebbd21ab2a827d7047af7a87830a8"
+  },
+  {
+    "numero": "061",
+    "nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+    "dof": "DOF13/11/2026 Nueva Ley en vigor el 01/01/2027",
+    "ultima_reforma": "Sin reforma",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2027.pdf",
+    "pdf_filename": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027.pdf",
+    "pdf_filename_origen": "LIF_2027.pdf",
+    "md_slug": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027",
+    "sha256": "1c247831459988960cbb9ef86868c9174e1bce7532957e8156b359e214ac10db"
   }
 ]

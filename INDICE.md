@@ -1,7 +1,7 @@
 # 📇 Índice de Leyes Federales Vigentes
 
 > Generado automáticamente desde el catálogo de [diputados.gob.mx](https://www.diputados.gob.mx/LeyesBiblio/index.htm).  
-> Última actualización: **29/11/2026** — **317/317** Markdown, **317/317** JSON canónico — **38,208** artículos.
+> Última actualización: **29/11/2026** — **318/318** Markdown, **318/318** JSON canónico — **38,246** artículos.
 
 ---
 
@@ -316,7 +316,6 @@
 | 309 | LEY sobre la Celebración de Tratados | DOF 14/11/2025 | 11 | [`.md`](markdown/LSCT_ley_sobre_la_celebracion_de_tratados.md) | [`.json`](canonical/LSCT_ley_sobre_la_celebracion_de_tratados.json) |
 | 310 | LEY sobre Refugiados, Protección Complementaria y Asilo Político (Antes "Ley sobre Refugiados y Protección Complementaria") | DOF 18/02/2022 | 79 | [`.md`](markdown/LRPCAP_ley_sobre_refugiados_proteccion_complementaria_y_asilo_politico_antes.md) | [`.json`](canonical/LRPCAP_ley_sobre_refugiados_proteccion_complementaria_y_asilo_politico_antes.json) |
 | 311 | ORDENANZA General de la Armada | DOF 19/10/2000 | 1,868 | [`.md`](markdown/OGA_ordenanza_general_de_la_armada.md) | [`.json`](canonical/OGA_ordenanza_general_de_la_armada.json) |
-| 315A | PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026 | DOF 27/11/2026 | 38 | [`.md`](markdown/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.md) | [`.json`](canonical/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.json) |
 | 313 | REGLAMENTO de la Cámara de Diputados | DOF 07/05/2025 | 322 | [`.md`](markdown/Reg_Diputados_reglamento_de_la_camara_de_diputados.md) | [`.json`](canonical/Reg_Diputados_reglamento_de_la_camara_de_diputados.json) |
 | 314 | REGLAMENTO del Senado de la República | DOF 06/12/2024 | 316 | [`.md`](markdown/Reg_Senado_reglamento_del_senado_de_la_republica.md) | [`.json`](canonical/Reg_Senado_reglamento_del_senado_de_la_republica.json) |
 | 315 | REGLAMENTO para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos | DOF 24/12/2010 | 216 | [`.md`](markdown/RGICGEUM_reglamento_para_el_gobierno_interior_del_congreso_general_de_los_estad.md) | [`.json`](canonical/RGICGEUM_reglamento_para_el_gobierno_interior_del_congreso_general_de_los_estad.json) |
@@ -324,6 +323,8 @@
 | 275 | LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar | Sin reforma | 152 | [`.md`](markdown/LFIIEDB_ley_para_el_fomento_de_la_inversion_en_infraestructura_estrategica_par.md) | [`.json`](canonical/LFIIEDB_ley_para_el_fomento_de_la_inversion_en_infraestructura_estrategica_par.json) |
 | 046 | LEY de Economía Digital para Pagos Digitales y Electrónicos | Sin reforma | 23 | [`.md`](markdown/LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos.md) | [`.json`](canonical/LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos.json) |
 | 232 | LEY General para el Fortalecimiento y Armonización Catastral y Registral | Sin reforma | 46 | [`.md`](markdown/LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr.md) | [`.json`](canonical/LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr.json) |
+| 315 | PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2027 | Sin reforma | 41 | [`.md`](markdown/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027.md) | [`.json`](canonical/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027.json) |
+| 061 | LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027 | Sin reforma | 35 | [`.md`](markdown/LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027.md) | [`.json`](canonical/LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027.json) |
 
 ---
 
