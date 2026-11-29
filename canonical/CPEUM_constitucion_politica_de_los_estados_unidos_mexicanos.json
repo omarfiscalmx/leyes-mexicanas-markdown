@@ -7,14 +7,14 @@
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
     "pdf_filename_origen": "CPEUM.pdf",
-    "dof_publication": "DOF05/02/1917 Nuevas reformas",
-    "last_reform": "DOF 02/06/2026",
-    "captured_at": "2026-06-25T14:56:38.200776+00:00"
+    "dof_publication": "DOF05/02/1917 Nueva reforma",
+    "last_reform": "DOF 07/10/2026",
+    "captured_at": "2026-11-29T04:06:14.641632+00:00"
   },
   "preamble": [
     {
       "type": "paragraph",
-      "text": "Constitución publicada en el Diario Oficial de la Federación el 5 de febrero de 1917 TEXTO VIGENTE Últimas reformas publicadas DOF 02-06-2026 El C. Primer Jefe del Ejército Constitucionalista, Encargado del Poder Ejecutivo de la Nación, con esta fecha se ha servido dirigirme el siguiente decreto:"
+      "text": "Constitución publicada en el Diario Oficial de la Federación el 5 de febrero de 1917 TEXTO VIGENTE El C. Primer Jefe del Ejército Constitucionalista, Encargado del Poder Ejecutivo de la Nación, con esta fecha se ha servido dirigirme el siguiente decreto:"
     },
     {
       "type": "paragraph",
@@ -7866,16 +7866,30 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ". Para ser Presidente se requiere:"
+                  "text": ". Para ser Presidente o Presidenta se requiere:"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Párrafo reformado DOF 07-10-2026",
+                  "action": "reformado",
+                  "dof_date": "07-10-2026"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "I",
-                  "text": "Ser ciudadano mexicano por nacimiento, en pleno goce de sus derechos, hijo de padre o madre mexicanos y haber residido en el país al menos durante veinte años."
+                  "text": "Ser ciudadano o ciudadana mexicana por nacimiento, en pleno goce de sus derechos, hijo o hija de padre o madre mexicanos; no tener ni adquirir otra nacionalidad y, en caso de tenerla renunciar a ella previo a solicitar su registro como candidato o candidata en los términos que establezca la ley, y haber residido en el país al menos durante veinte años."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Quien ejerza el cargo no podrá adquirir ni solicitar otra nacionalidad, ni invocar ante autoridad extranjera una nacionalidad distinta de la mexicana."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Quedan comprendidos en esta prohibición el uso de pasaporte o documento de identidad expedido por un Estado extranjero, el ejercicio de los derechos políticos inherentes a la ciudadanía ante este y el acogerse a su protección diplomática. La contravención de esta disposición se sancionará en los términos del Título Cuarto de esta Constitución."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción reformada DOF 01-07-1994",
+                  "text": "Fracción reformada DOF 01-07-1994, 07-10-2026",
                   "action": "reformado",
                   "dof_date": "01-07-1994"
                 },
@@ -11663,13 +11677,23 @@
             },
             {
               "type": "paragraph",
-              "text": "Sólo podrá ser gobernador constitucional de un Estado un ciudadano mexicano por nacimiento y nativo de él, o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de los comicios, y tener 30 años cumplidos el día de la elección, o menos, si así lo establece la Constitución Política de la Entidad Federativa."
+              "text": "Sólo podrá ser gobernador o gobernadora constitucional de un Estado un ciudadano o ciudadana mexicana por nacimiento que no tenga ni adquiera otra nacionalidad y, en caso de tenerla renunciar a ella previo a solicitar su registro como candidato o candidata en los términos que establezca la ley, así como ser nativo o nativa de dicho Estado, o con residencia efectiva no menor de cinco años inmediatamente anteriores al día de los comicios, y tener 30 años cumplidos el día de la elección, o menos, si así lo establece la Constitución Política de la Entidad Federativa."
             },
             {
               "type": "reform_note",
-              "text": "Párrafo reformado DOF 26-09-2008",
+              "text": "Párrafo reformado DOF 26-09-2008, 07-10-2026",
               "action": "reformado",
               "dof_date": "26-09-2008"
+            },
+            {
+              "type": "paragraph",
+              "text": "Quien ejerza el cargo no podrá adquirir ni solicitar otra nacionalidad, ni invocar ante autoridad extranjera una nacionalidad distinta de la mexicana. Quedan comprendidos en esta prohibición, entre otros supuestos, el uso de pasaporte o documento de identidad expedido por un Estado extranjero, el ejercicio de los derechos políticos inherentes a la ciudadanía ante este y el acogerse a su protección diplomática. La contravención de esta disposición se sancionará en los términos del Título Cuarto de esta Constitución, y de las constituciones de las entidades federativas."
+            },
+            {
+              "type": "reform_note",
+              "text": "Párrafo adicionado DOF 07-10-2026",
+              "action": "adicionado",
+              "dof_date": "07-10-2026"
             },
             {
               "type": "fraccion",
@@ -12490,7 +12514,23 @@
             },
             {
               "type": "paragraph",
-              "text": "La Constitución Política de la Ciudad de México establecerá las facultades del Jefe de Gobierno y los requisitos que deberá reunir quien aspire a ocupar dicho encargo."
+              "text": "La Constitución Política de la Ciudad de México establecerá las facultades del Jefe o Jefa de Gobierno y los requisitos que deberá reunir quien aspire a ocupar dicho encargo. En todo caso se requerirá ser ciudadana o ciudadano mexicano por nacimiento y no tener ni adquirir otra nacionalidad y, en caso de tenerla renunciar a ella previo a solicitar su registro como candidato o candidata en los términos que establezca la ley."
+            },
+            {
+              "type": "reform_note",
+              "text": "Párrafo reformado DOF 07-10-2026",
+              "action": "reformado",
+              "dof_date": "07-10-2026"
+            },
+            {
+              "type": "paragraph",
+              "text": "Quien ejerza el cargo no podrá adquirir ni solicitar otra nacionalidad, ni invocar ante autoridad extranjera una nacionalidad distinta de la mexicana. Quedan comprendidos en esta prohibición, entre otros supuestos, el uso de pasaporte o documento de identidad expedido por un Estado extranjero, el ejercicio de los derechos políticos inherentes a la ciudadanía ante este y el acogerse a su protección diplomática. La contravención de esta disposición se sancionará en los términos del Título Cuarto de esta Constitución, y de la Constitución Política de la Ciudad de México."
+            },
+            {
+              "type": "reform_note",
+              "text": "Párrafo adicionado DOF 07-10-2026",
+              "action": "adicionado",
+              "dof_date": "07-10-2026"
             },
             {
               "type": "paragraph",
@@ -31321,7 +31361,7 @@
                 ]
               ],
               "source_method": "text",
-              "source_page": 406
+              "source_page": 407
             }
           ],
           "children": []
@@ -32053,6 +32093,130 @@
             {
               "type": "paragraph",
               "text": "Ciudad de México, a 01 de junio de 2026.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 02 de junio de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se reforman y adicionan los artículos 82, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad única para el ejercicio de la titularidad de los Poderes Ejecutivos Federal y Locales."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 7 de octubre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-unic",
+          "heading": "Artículo Único",
+          "descriptor": null,
+          "ordinal": "Artículo Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se reforman los artículos 82, párrafo primero y su fracción I, párrafo primero; 116, párrafo segundo, fracción I, párrafo quinto, y 122, Apartado A, fracción III, párrafo segundo, y se adicionan a los artículos 82, fracción I, los párrafos segundo y tercero; 116, párrafo segundo, fracción I, un párrafo sexto; 122, Apartado A, fracción III, un párrafo tercero, y se recorre el subsecuente en su orden, de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue: …….."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Lo dispuesto en este Decreto será aplicable a partir del proceso electoral correspondiente al año 2028."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-tercer",
+          "heading": "Tercero",
+          "descriptor": null,
+          "ordinal": "Tercero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Lo dispuesto en este Decreto no será aplicable a quienes se encuentren en ejercicio de los cargos a que este se refiere, a la fecha de su entrada en vigor."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-cuart",
+          "heading": "Cuarto",
+          "descriptor": null,
+          "ordinal": "Cuarto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El Congreso de la Unión realizará las adecuaciones a la Ley de Nacionalidad y a la legislación electoral dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-quint",
+          "heading": "Quinto",
+          "descriptor": null,
+          "ordinal": "Quinto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los certificados de nacionalidad mexicana expedidos con anterioridad a la entrada en vigor del presente Decreto conservarán su validez y surtirán plenos efectos respecto de los cargos y funciones distintos de los señalados en los artículos 82, 116, fracción I, y 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-sext",
+          "heading": "Sexto",
+          "descriptor": null,
+          "ordinal": "Sexto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las entidades federativas armonizarán sus constituciones y su legislación electoral con lo dispuesto en el presente Decreto dentro de los noventa días naturales siguientes a su entrada en vigor."
+            },
+            {
+              "type": "paragraph",
+              "text": "En tanto, lo dispuesto en este Decreto será de aplicación directa."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 06 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Claudia Tello Espinosa, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 07 de octubre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []

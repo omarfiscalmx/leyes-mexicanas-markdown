@@ -703,6 +703,10 @@ VIII. Profesionalizar a sus trabajadores y empleados, en los términos de las le
 IX. Disponer de lo necesario para que los inmuebles, edificaciones y servicios turísticos incluyan las especificaciones que permitan la accesibilidad a toda persona de cualquier condición;
 
 X. Cumplir con las características y requisitos exigidos, de acuerdo a su clasificación en los términos de la presente Ley;
+X Bis. Efectuar los protocolos y acciones preventivas definidas por las autoridades competentes que, priorizando el interés superior de la niñez, permitan detectar la posible comisión de delitos contra la integridad de niñas, niños y adolescentes;
+Fracción adicionada DOF 13-11-2026
+X Ter. Llevar a cabo medidas de seguridad para salvaguardar la integridad y la vida de niñas, niños y adolescentes, previo a la prestación del servicio ya sea de manera física o a través de medios electrónicos. Para ello deberán requerir a los turistas que sean acompañados por menores de edad, acreditar el parentesco, la patria potestad, tutela o guarda y custodia que tengan con los menores, o en su caso, acreditar su mayoría de edad a través de documentos oficiales, de lo contrario, se les deberá negar el servicio y se dará aviso a las autoridades investigadoras correspondientes sobre la posible comisión de algún delito;
+Fracción adicionada DOF 13-11-2026
 
 XI. Prestar sus servicios en español como primera lengua, lo que no impide que se puedan prestar los servicios en otros idiomas o lenguas, y
 
@@ -1060,3 +1064,14 @@ No procederá la acumulación de procesos cuando alguno de ellos se tramite conf
 **Cuarto.-** El Artículo Cuadragésimo Primero, del presente Decreto, tendrá vigencia hasta en tanto no se abrogue la Ley Federal de Telecomunicaciones y Radiodifusión, de conformidad con lo previsto en el
 **artículo Sexto.-** Transitorio del Decreto por el que se expide la Ley en Materia de Telecomunicaciones y Radiodifusión y se abroga la Ley Federal de Telecomunicaciones y Radiodifusión, publicado en el Diario Oficial de la Federación el 16 de julio de 2025.
 Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+DECRETO por el que se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo.
+Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026
+
+### Artículo Único
+Se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo, para quedar como sigue: ……..
+
+## Transitorio
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+Ciudad de México, a 7 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen.
+Higinio Martínez Miranda, Presidente.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Sen. Juanita Guerra Mena, Secretaria.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.

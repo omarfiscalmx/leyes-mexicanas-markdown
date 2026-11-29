@@ -7,14 +7,14 @@
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
     "pdf_filename_origen": "LAdua.pdf",
-    "dof_publication": "DOF15/12/1995",
-    "last_reform": "DOF 27/12/2025",
-    "captured_at": "2026-06-12T02:14:55.136816+00:00"
+    "dof_publication": "DOF15/12/1995 Nueva reforma",
+    "last_reform": "DOF 23/10/2026",
+    "captured_at": "2026-11-29T04:05:42.760319+00:00"
   },
   "preamble": [
     {
       "type": "paragraph",
-      "text": "LEY ADUANERA LEY ADUANERA Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de 1995 TEXTO VIGENTE Cantidades actualizadas por Reglas Generales de Comercio Exterior DOF 27-12-2025 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República."
+      "text": "LEY ADUANERA LEY ADUANERA Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de 1995 TEXTO VIGENTE Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República."
     },
     {
       "type": "paragraph",
@@ -105,7 +105,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Las disposiciones de las leyes señaladas en el párrafo primero de este artículo se aplicarán sin perjuicio de lo dispuesto por los tratados internacionales de los que el Estado mexicano sea Parte y se encuentren en vigor."
+              "text": "Las disposiciones de las leyes señaladas en el párrafo primero de este artículo se aplicarán sin perjuicio de lo dispuesto por los tratados internacionales de los que el Estado mexicano sea Parte y se encuentren en vigor."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "reform_note",
@@ -207,13 +211,17 @@
             {
               "type": "fraccion",
               "ordinal": "XII",
-              "text": "Desperdicios, los residuos de las mercancías después del proceso al que sean sometidas; los envases y materiales de empaque que se hubieran importado como un todo con las mercancías importadas temporalmente; así como aquellas que se encuentren rotas, LEY ADUANERA desgastadas, obsoletas o inutilizables y las que no puedan ser utilizadas para el fin con el que fueron importadas temporalmente."
+              "text": "Desperdicios, los residuos de las mercancías después del proceso al que sean sometidas; los envases y materiales de empaque que se hubieran importado como un todo con las mercancías importadas temporalmente; así como aquellas que se encuentren rotas, desgastadas, obsoletas o inutilizables y las que no puedan ser utilizadas para el fin con el que fueron importadas temporalmente."
             },
             {
               "type": "reform_note",
               "text": "Fracción adicionada DOF 30-12-2002",
               "action": "adicionado",
               "dof_date": "30-12-2002"
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -315,13 +323,9 @@
               "dof_date": "25-06-2018"
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "fraccion",
               "ordinal": "XXII",
-              "text": "Régimen Aduanero, el destino que de conformidad con el Título Cuarto de esta Ley, determina el tratamiento jurídico que se dará a las mercancías sujetas a despacho, control y fiscalización de las autoridades aduaneras, incluyendo las obligaciones o restricciones aplicables, actos y formalidades inherentes al mismo."
+              "text": "Régimen Aduanero, el destino que de conformidad con el Título Cuarto de esta Ley, determina el tratamiento jurídico que se dará a las mercancías sujetas a despacho, control y LEY ADUANERA fiscalización de las autoridades aduaneras, incluyendo las obligaciones o restricciones aplicables, actos y formalidades inherentes al mismo."
             },
             {
               "type": "reform_note",
@@ -381,13 +385,9 @@
               "text": "De rayos “X”, “gamma” o de cualquier otro medio tecnológico, que permita la revisión de las mercancías que se encuentren en los contenedores, bultos o furgones, sin causarles daño, de conformidad con los requisitos que establezca el Reglamento."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "inciso",
               "ordinal": "b",
-              "text": "De pesaje de las mercancías que se encuentren en camiones, remolques, furgones, contenedores y cualquier otro medio que las contenga, así como proporcionar a las autoridades aduaneras en los términos que el Servicio de Administración Tributaria establezca mediante reglas de carácter general, la información que se obtenga del pesaje de las mercancías y de la tara."
+              "text": "De pesaje de las mercancías que se encuentren en camiones, remolques, furgones, contenedores y cualquier otro medio que las contenga, así como proporcionar a las LEY ADUANERA autoridades aduaneras en los términos que el Servicio de Administración Tributaria establezca mediante reglas de carácter general, la información que se obtenga del pesaje de las mercancías y de la tara."
             },
             {
               "type": "inciso",
@@ -466,7 +466,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA El documento electrónico o digital recibido en el sistema electrónico aduanero tendrá pleno valor legal y probatorio y se deberá conservar por los obligados en el formato en que se haya generado y en el expediente electrónico, en los lugares y por los plazos establecidos en el Código Fiscal de la Federación, como parte de la contabilidad, debiéndose poner a disposición de la autoridad fiscal cuando lo requiera para efectos de su competencia, incluso para cotejo o compulsa con la información en datos o documentos relacionada."
+              "text": "El documento electrónico o digital recibido en el sistema electrónico aduanero tendrá pleno valor legal y probatorio y se deberá conservar por los obligados en el formato en que se haya generado y en el LEY ADUANERA expediente electrónico, en los lugares y por los plazos establecidos en el Código Fiscal de la Federación, como parte de la contabilidad, debiéndose poner a disposición de la autoridad fiscal cuando lo requiera para efectos de su competencia, incluso para cotejo o compulsa con la información en datos o documentos relacionada."
             },
             {
               "type": "paragraph",
@@ -510,7 +510,11 @@
             },
             {
               "type": "paragraph",
-              "text": "Las empresas de transporte internacional de traslado y custodia de valores, así como las de mensajería, que internen al territorio nacional o extraigan del mismo, cantidades en efectivo o cualquiera de los documentos previstos en el primer párrafo de este artículo o una combinación de ellos, estarán obligadas a declarar a las autoridades aduaneras, en las formas oficiales aprobadas por el Servicio de LEY ADUANERA Administración Tributaria, las cantidades que los particulares a quienes presten el servicio les hubieren manifestado."
+              "text": "Las empresas de transporte internacional de traslado y custodia de valores, así como las de mensajería, que internen al territorio nacional o extraigan del mismo, cantidades en efectivo o cualquiera de los documentos previstos en el primer párrafo de este artículo o una combinación de ellos, estarán obligadas a declarar a las autoridades aduaneras, en las formas oficiales aprobadas por el Servicio de Administración Tributaria, las cantidades que los particulares a quienes presten el servicio les hubieren manifestado."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "reform_note",
@@ -587,10 +591,6 @@
               "text": "Las notificaciones efectuadas a las personas autorizadas para recibir notificaciones se entenderán legalmente efectuadas al interesado que las autorizó."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "reform_note",
               "text": "Artículo adicionado DOF 09-12-2013",
               "action": "adicionado",
@@ -598,7 +598,7 @@
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 9o.-D. Para el cómputo de plazos, se tomará en cuenta la fecha del acuse electrónico de la notificación respectiva, que consiste en el documento electrónico o digital que el sistema electrónico aduanero genere y transmita al abrirse el acto administrativo de que se trate con la firma electrónica avanzada del interesado, o con el sello digital y, en su caso, con los documentos electrónicos o digitales que el citado sistema genere con respecto a la publicación en estrados del acto administrativo de que se trate por el plazo respectivo."
+              "text": "LEY ADUANERA ARTICULO 9o.-D. Para el cómputo de plazos, se tomará en cuenta la fecha del acuse electrónico de la notificación respectiva, que consiste en el documento electrónico o digital que el sistema electrónico aduanero genere y transmita al abrirse el acto administrativo de que se trate con la firma electrónica avanzada del interesado, o con el sello digital y, en su caso, con los documentos electrónicos o digitales que el citado sistema genere con respecto a la publicación en estrados del acto administrativo de que se trate por el plazo respectivo."
             },
             {
               "type": "reform_note",
@@ -681,7 +681,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 13. El transbordo de las mercancías de procedencia extranjera de una aeronave o embarcación a otra sin haber sido despachadas, se deberá realizar bajo la responsabilidad de la empresa transportista, siempre que se cumplan los requisitos que establezca el Reglamento."
+              "text": "ARTICULO 13. El transbordo de las mercancías de procedencia extranjera de una aeronave o embarcación a otra sin haber sido despachadas, se deberá realizar bajo la responsabilidad de la empresa transportista, siempre que se cumplan los requisitos que establezca el Reglamento."
             },
             {
               "type": "reform_note",
@@ -691,7 +691,7 @@
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 14. El manejo, almacenaje y custodia de las mercancías de comercio exterior compete a las aduanas."
+              "text": "LEY ADUANERA ARTICULO 14. El manejo, almacenaje y custodia de las mercancías de comercio exterior compete a las aduanas."
             },
             {
               "type": "paragraph",
@@ -743,7 +743,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Para obtener las autorizaciones a que se refiere el párrafo anterior, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera en la prestación de los servicios de manejo y almacenaje de LEY ADUANERA mercancías, así como la de sus accionistas y estar al corriente en sus obligaciones fiscales, y anexar a su solicitud, copia de la documentación con la que acrediten el legal uso o goce del inmueble en el que se prestarán los servicios y el programa de inversión. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; así como cumplir con los demás requisitos que se establezcan mediante reglas."
+              "text": "Para obtener las autorizaciones a que se refiere el párrafo anterior, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera en la prestación de los servicios de manejo y almacenaje de mercancías, así como la de sus accionistas y estar al corriente en sus obligaciones fiscales, y anexar a su solicitud, copia de la documentación con la que acrediten el legal uso o goce del inmueble en el que se prestarán los servicios y el programa de inversión. Además, deberá contar con el sistema tecnológico que LEY ADUANERA integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; así como cumplir con los demás requisitos que se establezcan mediante reglas."
             },
             {
               "type": "reform_note",
@@ -811,7 +811,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Para que proceda la autorización a que se refiere este artículo, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera, así como la de sus accionistas, estar al corriente en el cumplimiento de sus obligaciones fiscales, y cumplir con los requisitos que señale el Servicio de Administración Tributaria LEY ADUANERA mediante reglas. A la solicitud deberán anexar el programa de inversión, la documentación con la que acredite el legal uso o goce del inmueble, que el inmueble cumple con requisitos de seguridad, control y vías de acceso. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; control de accesos y esclusas; así como cumplir con los demás requisitos que se establezcan mediante reglas."
+              "text": "Para que proceda la autorización a que se refiere este artículo, se deberá acreditar ser persona moral constituida de conformidad con las leyes mexicanas, su solvencia económica, su capacidad técnica, administrativa y financiera, así como la de sus accionistas, estar al corriente en el cumplimiento de sus obligaciones fiscales, y cumplir con los requisitos que señale el Servicio de Administración Tributaria mediante reglas. A la solicitud deberán anexar el programa de inversión, la documentación con la que acredite el legal uso o goce del inmueble, que el inmueble cumple con requisitos de seguridad, control y vías de acceso. Además, deberá contar con el sistema tecnológico que integre los sistemas electrónicos LEY ADUANERA de control de inventarios, videovigilancia, seguridad, trazabilidad y monitoreo en tiempo real de las mercancías que ingresen, permanezcan o salgan del recinto, que puedan interoperar con el sistema electrónico aduanero y con acceso remoto continuo a las autoridades aduaneras; control de accesos y esclusas; así como cumplir con los demás requisitos que se establezcan mediante reglas."
             },
             {
               "type": "reform_note",
@@ -872,7 +872,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Il. Destinar instalaciones para el reconocimiento aduanero de las mercancías, a las que únicamente tendrá acceso el personal que autoricen las autoridades aduaneras. Dichas instalaciones deberán reunir las especificaciones que señale el Servicio de Administración Tributaria y demás previstas en las disposiciones legales aplicables. Podrán construirse instalaciones comunes a varios almacenes para efectuar el citado reconocimiento."
+              "text": "Il. Destinar instalaciones para el reconocimiento aduanero de las mercancías, a las que únicamente tendrá acceso el personal que autoricen las autoridades aduaneras. Dichas instalaciones deberán reunir las especificaciones que señale el Servicio de Administración LEY ADUANERA Tributaria y demás previstas en las disposiciones legales aplicables. Podrán construirse instalaciones comunes a varios almacenes para efectuar el citado reconocimiento."
             },
             {
               "type": "reform_note",
@@ -943,7 +943,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Párrafo con incisos adicionado DOF 25-06-2018 LEY ADUANERA En los casos anteriores, los servicios generados a partir de que las mercancías se encuentren a disposición del propietario, donatario o consignatario, o a partir de la fecha en que deban ser retiradas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, serán a cargo de éstos, cuya cuota se cobrará conforme a lo dispuesto en el primer párrafo de esta fracción, sin que sean objeto de compensación."
+              "text": "Párrafo con incisos adicionado DOF 25-06-2018 En los casos anteriores, los servicios generados a partir de que las mercancías se encuentren a disposición del propietario, donatario o consignatario, o a partir de la fecha en que deban ser retiradas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y LEY ADUANERA Enajenación de Bienes del Sector Público, serán a cargo de éstos, cuya cuota se cobrará conforme a lo dispuesto en el primer párrafo de esta fracción, sin que sean objeto de compensación."
             },
             {
               "type": "reform_note",
@@ -1021,11 +1021,11 @@
             {
               "type": "fraccion",
               "ordinal": "VI",
-              "text": "Permitir la transferencia de las mercancías de un almacén a otro, cuando se presente solicitud escrita del importador, exportador, consignatario o destinatario de las mismas, siempre que se hayan liquidado los cargos correspondientes al transportista, que aparezcan en el contrato de transporte respectivo y se acompañe la aceptación del LEY ADUANERA almacén al cual vayan a ser transferidas. La transferencia se deberá realizar por el almacén que la haya aceptado."
+              "text": "Permitir la transferencia de las mercancías de un almacén a otro, cuando se presente solicitud escrita del importador, exportador, consignatario o destinatario de las mismas, siempre que se hayan liquidado los cargos correspondientes al transportista, que aparezcan en el contrato de transporte respectivo y se acompañe la aceptación del almacén al cual vayan a ser transferidas. La transferencia se deberá realizar por el almacén que la haya aceptado."
             },
             {
               "type": "paragraph",
-              "text": "En los casos de transferencia de mercancías a que se refiere esta fracción, cuando el almacén que permita la transferencia haya efectuado la desconsolidación de las mercancías, los cargos por desconsolidación no podrán exceder del monto de los cargos que cobre el almacén respecto de las mercancías que sean objeto de desconsolidación y que permanezcan en dicho almacén. La transferencia y la desconsolidación únicamente procederán cuando se cumpla con los requisitos y controles que para tales efectos señale el Servicio de Administración Tributaria mediante reglas. No procederá el cobro de cargos adicionales por el solo hecho de permitir la transferencia de mercancías."
+              "text": "LEY ADUANERA En los casos de transferencia de mercancías a que se refiere esta fracción, cuando el almacén que permita la transferencia haya efectuado la desconsolidación de las mercancías, los cargos por desconsolidación no podrán exceder del monto de los cargos que cobre el almacén respecto de las mercancías que sean objeto de desconsolidación y que permanezcan en dicho almacén. La transferencia y la desconsolidación únicamente procederán cuando se cumpla con los requisitos y controles que para tales efectos señale el Servicio de Administración Tributaria mediante reglas. No procederá el cobro de cargos adicionales por el solo hecho de permitir la transferencia de mercancías."
             },
             {
               "type": "reform_note",
@@ -1093,7 +1093,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Procederá la revocación de la concesión o la cancelación de la autorización conforme al procedimiento previsto en el artículo 144-A de esta Ley, cuando se incumpla en más de dos ocasiones, en un plazo que no exceda de un año, con alguna de las obligaciones establecidas en el primer párrafo y en las fracciones II, III, IV, V y VI de este artículo, en las fracciones VII y VIII del artículo 26 de esta Ley."
+              "text": "Procederá la revocación de la concesión o la cancelación de la autorización conforme al procedimiento previsto en el artículo 144-A de esta Ley, cuando se incumpla en más de dos ocasiones, en un plazo que no exceda de un año, con alguna de las obligaciones establecidas en el primer párrafo y en las fracciones II, III, IV, V y VI de este artículo, en las fracciones VII y VIII del artículo 26 de esta Ley."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "reform_note",
@@ -1154,11 +1158,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA La prevalidación consiste en comprobar que los datos asentados en el pedimento, estén dentro de los criterios sintácticos, catalógicos, estructurales y normativos, conforme se establezca por el Servicio de Administración Tributaria, para ser presentados al sistema electrónico del propio Servicio."
+              "text": "La prevalidación consiste en comprobar que los datos asentados en el pedimento, estén dentro de los criterios sintácticos, catalógicos, estructurales y normativos, conforme se establezca por el Servicio de Administración Tributaria, para ser presentados al sistema electrónico del propio Servicio."
             },
             {
               "type": "paragraph",
-              "text": "Para obtener la autorización prevista en el primer párrafo de este artículo, los interesados deberán contar con equipo de cómputo enlazado con el sistema electrónico aduanero del Servicio de Administración Tributaria, así como con el de los importadores, los exportadores, los agentes aduanales y las agencias aduanales cuando el despacho aduanero se haga por conducto de éstos, y llevar un registro simultáneo de sus operaciones. El Servicio de Administración Tributaria establecerá los lineamientos para llevar a cabo el enlace de los medios de cómputo, así como el contenido y la forma del registro citado, incluso la infraestructura y los requerimientos técnicos que se habrán de cumplir para prestar los servicios."
+              "text": "Para obtener la autorización prevista en el primer párrafo de este artículo, los interesados deberán contar con equipo de cómputo enlazado con el sistema electrónico aduanero del Servicio de LEY ADUANERA Administración Tributaria, así como con el de los importadores, los exportadores, los agentes aduanales y las agencias aduanales cuando el despacho aduanero se haga por conducto de éstos, y llevar un registro simultáneo de sus operaciones. El Servicio de Administración Tributaria establecerá los lineamientos para llevar a cabo el enlace de los medios de cómputo, así como el contenido y la forma del registro citado, incluso la infraestructura y los requerimientos técnicos que se habrán de cumplir para prestar los servicios."
             },
             {
               "type": "reform_note",
@@ -1216,7 +1220,7 @@
             {
               "type": "fraccion",
               "ordinal": "II",
-              "text": "Contar con los medios de cómputo y de transmisión de datos enlazado con el del Servicio de Administración Tributaria, así como llevar un registro simultáneo de sus operaciones. El Servicio LEY ADUANERA de Administración Tributaria establecerá los lineamientos para llevar a cabo el enlace de los medios de cómputo, así como el contenido y la forma del registro citado."
+              "text": "Contar con los medios de cómputo y de transmisión de datos enlazado con el del Servicio de Administración Tributaria, así como llevar un registro simultáneo de sus operaciones. El Servicio de Administración Tributaria establecerá los lineamientos para llevar a cabo el enlace de los medios de cómputo, así como el contenido y la forma del registro citado."
             },
             {
               "type": "paragraph",
@@ -1224,7 +1228,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de $260.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país."
+              "text": "LEY ADUANERA Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de $260.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será destinado al Servicio de Administración Tributaria para mejorar la infraestructura aduanera del país."
             },
             {
               "type": "reform_note",
@@ -1290,7 +1294,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Sólo podrán ingresar a los recintos fiscales o fiscalizados las personas autorizadas por las autoridades aduaneras. En caso de inobservancia a lo dispuesto en este párrafo, dichas autoridades procederán a realizar los actos a que se refiere el artículo 40 del Código Fiscal de la Federación."
+              "text": "Sólo podrán ingresar a los recintos fiscales o fiscalizados las personas autorizadas por las autoridades aduaneras. En caso de inobservancia a lo dispuesto en este párrafo, dichas autoridades procederán a realizar los actos a que se refiere el artículo 40 del Código Fiscal de la Federación."
             },
             {
               "type": "paragraph",
@@ -1304,7 +1308,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Cantidad del párrafo actualizada DOF 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+              "text": "LEY ADUANERA Cantidad del párrafo actualizada DOF 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
             },
             {
               "type": "reform_note",
@@ -1393,13 +1397,17 @@
             {
               "type": "fraccion",
               "ordinal": "VII",
-              "text": "Transmitir en documento electrónico a las autoridades aduaneras y a los titulares de los recintos fiscalizados la información relacionada a la mercancía y su transportación, antes de su arribo al territorio nacional o la salida del mismo, en los términos y condiciones que LEY ADUANERA establezca el Servicio de Administración Tributaria mediante reglas, misma que se entenderá por transmitida una vez que se genere el acuse respectivo. Dicha transmisión se podrá efectuar por conducto de las personas que al efecto autoricen los obligados. El acuse que al efecto genere el sistema electrónico aduanero, se deberá declarar en el pedimento, para los efectos del artículo 36 de esta Ley y demás disposiciones aplicables."
+              "text": "Transmitir en documento electrónico a las autoridades aduaneras y a los titulares de los recintos fiscalizados la información relacionada a la mercancía y su transportación, antes de su arribo al territorio nacional o la salida del mismo, en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas, misma que se entenderá por transmitida una vez que se genere el acuse respectivo. Dicha transmisión se podrá efectuar por conducto de las personas que al efecto autoricen los obligados. El acuse que al efecto genere el sistema electrónico aduanero, se deberá declarar en el pedimento, para los efectos del artículo 36 de esta Ley y demás disposiciones aplicables."
             },
             {
               "type": "reform_note",
               "text": "Fracción adicionada DOF 30-12-2002. Reformada DOF 09-12-2013",
               "action": "adicionado",
               "dof_date": "09-12-2013"
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -1494,10 +1502,6 @@
               "text": "Entregar las mercancías una vez que se hayan cumplido las obligaciones en materia de regulaciones y restricciones no arancelarias y pagado los créditos fiscales, independientemente del tipo de envío postal."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "fraccion",
               "ordinal": "IV",
               "text": "Recibir el pago de los créditos fiscales y demás prestaciones que se causen, tratándose de importaciones y exportaciones, y enterarlo a la Tesorería de la Federación a más tardar treinta días después de presentadas las mercancías a las autoridades aduaneras para su despacho."
@@ -1505,7 +1509,7 @@
             {
               "type": "fraccion",
               "ordinal": "V",
-              "text": "Poner a disposición de las autoridades aduaneras las mercancías de procedencia extranjera, dentro de los diez días siguientes a la fecha en que caigan en rezago conforme a la ley de la materia. Una vez puestas a disposición de las autoridades aduaneras pasarán a ser propiedad del Fisco Federal."
+              "text": "Poner a disposición de las autoridades aduaneras las mercancías de procedencia extranjera, dentro de los diez días siguientes a la fecha en que caigan en rezago conforme LEY ADUANERA a la ley de la materia. Una vez puestas a disposición de las autoridades aduaneras pasarán a ser propiedad del Fisco Federal."
             },
             {
               "type": "fraccion",
@@ -1581,11 +1585,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 25. Las mercancías que se encuentren en depósito ante la aduana podrán ser motivo de actos de conservación, examen y toma de muestras, siempre que no se altere o modifique su naturaleza o las bases gravables para fines aduaneros. La autoridad aduanera podrá autorizar la toma de muestras, caso en el cual se pagarán las contribuciones y cuotas compensatorias que a ellas correspondan."
+              "text": "ARTICULO 25. Las mercancías que se encuentren en depósito ante la aduana podrán ser motivo de actos de conservación, examen y toma de muestras, siempre que no se altere o modifique su naturaleza o las bases gravables para fines aduaneros. La autoridad aduanera podrá autorizar la toma de muestras, caso en el cual se pagarán las contribuciones y cuotas compensatorias que a ellas correspondan."
             },
             {
               "type": "paragraph",
-              "text": "Asimismo, tratándose de las mercancías a que se refiere este artículo se podrán prestar los servicios de almacenaje, análisis de laboratorio, vigilancia, etiquetado, marcado y colocación de leyendas de información comercial. Para estos efectos, las autoridades aduaneras tomarán las medidas necesarias para la salvaguarda y protección del interés fiscal y de las propias mercancías."
+              "text": "Asimismo, tratándose de las mercancías a que se refiere este artículo se podrán prestar los servicios de almacenaje, análisis de laboratorio, vigilancia, etiquetado, marcado y colocación de leyendas de LEY ADUANERA información comercial. Para estos efectos, las autoridades aduaneras tomarán las medidas necesarias para la salvaguarda y protección del interés fiscal y de las propias mercancías."
             },
             {
               "type": "paragraph",
@@ -1660,7 +1664,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA En la entrega de mercancías en contenedores, además se deberán constatar los datos relativos al contenedor con las características del mismo."
+              "text": "En la entrega de mercancías en contenedores, además se deberán constatar los datos relativos al contenedor con las características del mismo."
             },
             {
               "type": "reform_note",
@@ -1671,7 +1675,7 @@
             {
               "type": "fraccion",
               "ordinal": "VIII",
-              "text": "Dar aviso de inmediato a las autoridades aduaneras, cuando de la constatación de los datos asentados en los pedimentos o en el aviso consolidado a que se refiere la fracción anterior, detecten que el pago no fue efectuado o que los datos no coinciden. En este caso retendrán el pedimento y los documentos que les hubieren sido presentados para retirar la mercancía."
+              "text": "Dar aviso de inmediato a las autoridades aduaneras, cuando de la constatación de los datos asentados en los pedimentos o en el aviso consolidado a que se refiere la fracción anterior, detecten que el pago no fue efectuado o que los datos no coinciden. En este LEY ADUANERA caso retendrán el pedimento y los documentos que les hubieren sido presentados para retirar la mercancía."
             },
             {
               "type": "reform_note",
@@ -1739,7 +1743,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 29. Causarán abandono en favor del Fisco Federal las mercancías que se encuentren en depósito ante la aduana, en los siguientes casos:"
+              "text": "ARTICULO 29. Causarán abandono en favor del Fisco Federal las mercancías que se encuentren en depósito ante la aduana, en los siguientes casos:"
             },
             {
               "type": "fraccion",
@@ -1750,6 +1754,10 @@
               "type": "fraccion",
               "ordinal": "II",
               "text": "Tácitamente, cuando no sean retiradas dentro de los plazos que a continuación se indican:"
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "inciso",
@@ -1820,11 +1828,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Durante ese lapso este equipo podrá permanecer en el puerto sin el pago de los impuestos al comercio exterior y utilizarse por otras embarcaciones de la empresa porteadora que lo haya dejado en el puerto."
+              "text": "Durante ese lapso este equipo podrá permanecer en el puerto sin el pago de los impuestos al comercio exterior y utilizarse por otras embarcaciones de la empresa porteadora que lo haya dejado en el puerto."
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 32. Cuando hubiera transcurrido el plazo, que corresponda al supuesto de que se trate, a que se refiere el artículo 29 de esta Ley, las autoridades aduaneras, notificarán personalmente a los propietarios, consignatarios o destinatarios de las mercancías, en el domicilio que aparezca en el documento de transporte, que ha transcurrido el plazo de abandono y que cuentan con quince días para retirar las mercancías, previa la comprobación del cumplimiento de las obligaciones en materia de regulaciones y restricciones no arancelarias, así como del pago de los créditos fiscales causados y que, de no hacerlo, se entenderá que han pasado a ser propiedad del Fisco Federal."
+              "text": "ARTICULO 32. Cuando hubiera transcurrido el plazo, que corresponda al supuesto de que se trate, a que se refiere el artículo 29 de esta Ley, las autoridades aduaneras, notificarán personalmente a los propietarios, consignatarios o destinatarios de las mercancías, en el domicilio que aparezca en el documento de transporte, que ha transcurrido el plazo de abandono y que cuentan con quince días para retirar las mercancías, previa la comprobación del cumplimiento de las obligaciones en materia de LEY ADUANERA regulaciones y restricciones no arancelarias, así como del pago de los créditos fiscales causados y que, de no hacerlo, se entenderá que han pasado a ser propiedad del Fisco Federal."
             },
             {
               "type": "reform_note",
@@ -1888,10 +1896,6 @@
               "text": "Artículo reformado DOF 25-06-2018",
               "action": "reformado",
               "dof_date": "25-06-2018"
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             }
           ],
           "children": []
@@ -1905,7 +1909,7 @@
           "content": [
             {
               "type": "paragraph",
-              "text": "Despacho de mercancías ARTICULO 35. Para efectos de esta Ley, se entiende por despacho aduanero el conjunto de actos y formalidades relativos a la entrada de mercancías al territorio nacional y a su salida del mismo, que de acuerdo con los diferentes tráficos y regímenes aduaneros establecidos en el presente ordenamiento, deben realizar ante la aduana, las autoridades aduaneras y quienes introducen o extraen mercancías del territorio nacional, ya sea los consignatarios, destinatarios, propietarios, poseedores o tenedores en las importaciones y los remitentes en las exportaciones, así como los agentes aduanales o agencias aduanales, empleando el sistema electrónico aduanero. El Servicio de Administración Tributaria establecerá mediante reglas, lo procedente en los casos de contingencias en el sistema electrónico aduanero derivadas de caso fortuito o fuerza mayor."
+              "text": "Despacho de mercancías ARTICULO 35. Para efectos de esta Ley, se entiende por despacho aduanero el conjunto de actos y formalidades relativos a la entrada de mercancías al territorio nacional y a su salida del mismo, que de acuerdo con los diferentes tráficos y regímenes aduaneros establecidos en el presente ordenamiento, deben realizar ante la aduana, las autoridades aduaneras y quienes introducen o extraen mercancías del territorio nacional, ya sea los consignatarios, destinatarios, propietarios, poseedores o tenedores en las LEY ADUANERA importaciones y los remitentes en las exportaciones, así como los agentes aduanales o agencias aduanales, empleando el sistema electrónico aduanero. El Servicio de Administración Tributaria establecerá mediante reglas, lo procedente en los casos de contingencias en el sistema electrónico aduanero derivadas de caso fortuito o fuerza mayor."
             },
             {
               "type": "reform_note",
@@ -1951,10 +1955,6 @@
               "text": "En importación:"
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "inciso",
               "ordinal": "a",
               "text": "La relativa al valor y demás datos relacionados con la comercialización de las mercancías, contenidos en el comprobante fiscal digital o documento equivalente, cuando el valor en aduana de las mismas se determine conforme al valor de transacción, declarando el acuse correspondiente que se prevé en el artículo 59-A de la presente Ley."
@@ -1968,7 +1968,7 @@
             {
               "type": "inciso",
               "ordinal": "b",
-              "text": "La contenida en el conocimiento de embarque, lista de empaque, guía o demás documentos de transporte, y que requiera el Servicio de Administración Tributaria mediante reglas, declarando el acuse que se prevé en el artículo 20, fracción VII de la presente Ley o el número de documento de transporte que corresponda."
+              "text": "La contenida en el conocimiento de embarque, lista de empaque, guía o demás documentos de transporte, y que requiera el Servicio de Administración Tributaria LEY ADUANERA mediante reglas, declarando el acuse que se prevé en el artículo 20, fracción VII de la presente Ley o el número de documento de transporte que corresponda."
             },
             {
               "type": "reform_note",
@@ -2022,11 +2022,15 @@
             },
             {
               "type": "paragraph",
-              "text": "No obstante lo anterior, las empresas con programas de exportación autorizados por la Secretaría de Economía, no estarán obligadas a identificar las mercancías cuando realicen LEY ADUANERA importaciones temporales, siempre que los productos importados sean componentes, insumos y artículos semiterminados, previstos en el programa que corresponda; cuando estas empresas opten por cambiar al régimen de importación definitiva deberán cumplir con la obligación de transmitir los números de serie de las mercancías que hubieren importado temporalmente."
+              "text": "No obstante lo anterior, las empresas con programas de exportación autorizados por la Secretaría de Economía, no estarán obligadas a identificar las mercancías cuando realicen importaciones temporales, siempre que los productos importados sean componentes, insumos y artículos semiterminados, previstos en el programa que corresponda; cuando estas empresas opten por cambiar al régimen de importación definitiva deberán cumplir con la obligación de transmitir los números de serie de las mercancías que hubieren importado temporalmente."
             },
             {
               "type": "paragraph",
               "text": "Tratándose de reexpediciones se estará a lo dispuesto en el artículo 39 de esta Ley."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -2087,12 +2091,16 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 37. Los interesados podrán transmitir en documento electrónico a las autoridades aduaneras, un solo pedimento que ampare diversas operaciones de un solo contribuyente, al que se denominará pedimento consolidado, en los siguientes casos:"
+              "text": "ARTICULO 37. Los interesados podrán transmitir en documento electrónico a las autoridades aduaneras, un solo pedimento que ampare diversas operaciones de un solo contribuyente, al que se denominará pedimento consolidado, en los siguientes casos:"
             },
             {
               "type": "fraccion",
               "ordinal": "I",
               "text": "En las operaciones de exportación."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -2165,7 +2173,7 @@
             {
               "type": "fraccion",
               "ordinal": "V",
-              "text": "Anexar al pedimento y a la transmisión electrónica a que se refiere la fracción I de este artículo y, en su caso, al aviso consolidado, en documento electrónico o digital, la información que compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, en los términos de los artículos 36 y 36-A de la Ley, debiendo declarar en el pedimento, en la LEY ADUANERA transmisión electrónica y, en su caso en el aviso consolidado, los acuses correspondientes conforme a los cuales se tendrán por transmitidos y presentados los anexos."
+              "text": "Anexar al pedimento y a la transmisión electrónica a que se refiere la fracción I de este artículo y, en su caso, al aviso consolidado, en documento electrónico o digital, la información que compruebe el cumplimiento de las regulaciones y restricciones no arancelarias, en los términos de los artículos 36 y 36-A de la Ley, debiendo declarar en el pedimento, en la transmisión electrónica y, en su caso en el aviso consolidado, los acuses correspondientes conforme a los cuales se tendrán por transmitidos y presentados los anexos."
             },
             {
               "type": "reform_note",
@@ -2191,7 +2199,7 @@
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 39. Quienes efectúen la reexpedición de mercancías están obligados a transmitir, a través del sistema electrónico aduanero, en documento electrónico, un pedimento con información referente a las citadas mercancías, cumpliendo con lo señalado en los artículos 36 y 36-A de esta Ley, así como en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas."
+              "text": "LEY ADUANERA ARTICULO 39. Quienes efectúen la reexpedición de mercancías están obligados a transmitir, a través del sistema electrónico aduanero, en documento electrónico, un pedimento con información referente a las citadas mercancías, cumpliendo con lo señalado en los artículos 36 y 36-A de esta Ley, así como en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas."
             },
             {
               "type": "reform_note",
@@ -2269,7 +2277,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 41. Los agentes aduanales y las agencias aduanales serán representantes legales de los importadores y exportadores, en los siguientes casos:"
+              "text": "ARTICULO 41. Los agentes aduanales y las agencias aduanales serán representantes legales de los importadores y exportadores, en los siguientes casos:"
             },
             {
               "type": "reform_note",
@@ -2283,7 +2291,7 @@
             },
             {
               "type": "paragraph",
-              "text": "II.- Tratándose de las notificaciones que deriven del despacho aduanero de las mercancías."
+              "text": "LEY ADUANERA II.- Tratándose de las notificaciones que deriven del despacho aduanero de las mercancías."
             },
             {
               "type": "fraccion",
@@ -2349,7 +2357,7 @@
             },
             {
               "type": "paragraph",
-              "text": "No será necesario presentar las mercancías ante el mecanismo de selección automatizado, en los supuestos que establezca el Servicio de Administración Tributaria mediante reglas, siempre que las mercancías se encuentren dentro del recinto fiscal o fiscalizado, por lo que en caso de que el mecanismo LEY ADUANERA de selección automatizado determine que deba practicarse el reconocimiento aduanero, éste deberá efectuarse en el recinto correspondiente."
+              "text": "No será necesario presentar las mercancías ante el mecanismo de selección automatizado, en los supuestos que establezca el Servicio de Administración Tributaria mediante reglas, siempre que las mercancías se encuentren dentro del recinto fiscal o fiscalizado, por lo que en caso de que el mecanismo de selección automatizado determine que deba practicarse el reconocimiento aduanero, éste deberá efectuarse en el recinto correspondiente."
             },
             {
               "type": "paragraph",
@@ -2357,7 +2365,7 @@
             },
             {
               "type": "paragraph",
-              "text": "El reconocimiento aduanero no limita las facultades de comprobación de las autoridades aduaneras respecto de las mercancías que se introduzcan o extraigan del territorio nacional, no siendo aplicable en estos casos el artículo 36 del Código Fiscal de la Federación. Si las autoridades omiten al momento del despacho objetar el valor de las mercancías o los documentos o informaciones que sirvan de base para determinarlo, no se entenderá que el valor declarado ha sido aceptado o que existe resolución favorable al particular."
+              "text": "LEY ADUANERA El reconocimiento aduanero no limita las facultades de comprobación de las autoridades aduaneras respecto de las mercancías que se introduzcan o extraigan del territorio nacional, no siendo aplicable en estos casos el artículo 36 del Código Fiscal de la Federación. Si las autoridades omiten al momento del despacho objetar el valor de las mercancías o los documentos o informaciones que sirvan de base para determinarlo, no se entenderá que el valor declarado ha sido aceptado o que existe resolución favorable al particular."
             },
             {
               "type": "paragraph",
@@ -2405,7 +2413,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Las autoridades aduaneras podrán suspender hasta por seis meses la inscripción en el registro a que se refiere este artículo, cuando en el ejercicio de sus facultades de comprobación detecten irregularidades entre lo declarado y la mercancía efectivamente importada o exportada. Asimismo, dichas autoridades podrán cancelar la citada inscripción, cuando el importador o exportador hubiera sido suspendido en tres ocasiones o cuando las autoridades competentes detecten cualquier maniobra tendiente a eludir el cumplimiento de las obligaciones fiscales. En ambos casos, se determinarán los créditos fiscales omitidos y se aplicará una multa equivalente del 8% al 10% del valor comercial de las mercancías que se hubieran importado al territorio nacional o exportado del mismo, declarándolas en los mismos términos que aquella en que se detectó alguna irregularidad en lo declarado y en lo LEY ADUANERA efectivamente importado o exportado, realizadas en los seis meses anteriores o en el tiempo que lleve de operación si éste es menor, sin perjuicio de las demás sanciones que resulten aplicables."
+              "text": "Las autoridades aduaneras podrán suspender hasta por seis meses la inscripción en el registro a que se refiere este artículo, cuando en el ejercicio de sus facultades de comprobación detecten irregularidades entre lo declarado y la mercancía efectivamente importada o exportada. Asimismo, dichas autoridades podrán cancelar la citada inscripción, cuando el importador o exportador hubiera sido suspendido en tres ocasiones o cuando las autoridades competentes detecten cualquier maniobra tendiente a eludir el cumplimiento de las obligaciones fiscales. En ambos casos, se determinarán los créditos fiscales omitidos y se aplicará una multa equivalente del 8% al 10% del valor comercial de las mercancías que se hubieran importado al territorio nacional o exportado del mismo, declarándolas en los mismos términos que aquella en que se detectó alguna irregularidad en lo declarado y en lo efectivamente importado o exportado, realizadas en los seis meses anteriores o en el tiempo que lleve de operación si éste es menor, sin perjuicio de las demás sanciones que resulten aplicables."
             },
             {
               "type": "reform_note",
@@ -2419,7 +2427,7 @@
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 46. Cuando las autoridades aduaneras con motivo de la revisión de las declaraciones electrónicas efectuadas y de los documentos electrónicos o digitales transmitidos, y presentados ante las mismas; del reconocimiento aduanero; de la inspección o de la verificación de mercancías en transporte, tengan conocimiento de cualquier irregularidad, la misma se hará constar en documento que para el efecto se levante, de conformidad con el procedimiento que corresponda, en los términos de los artículos 150 a 153 de esta Ley."
+              "text": "LEY ADUANERA ARTICULO 46. Cuando las autoridades aduaneras con motivo de la revisión de las declaraciones electrónicas efectuadas y de los documentos electrónicos o digitales transmitidos, y presentados ante las mismas; del reconocimiento aduanero; de la inspección o de la verificación de mercancías en transporte, tengan conocimiento de cualquier irregularidad, la misma se hará constar en documento que para el efecto se levante, de conformidad con el procedimiento que corresponda, en los términos de los artículos 150 a 153 de esta Ley."
             },
             {
               "type": "reform_note",
@@ -2479,7 +2487,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Cuando de la resolución que emitan las autoridades aduaneras resulten diferencias de contribuciones y cuotas compensatorias a cargo del contribuyente, éste deberá pagarlas, actualizando las contribuciones y con recargos desde la fecha en que se realizó el pago y hasta aquella en que se cubran las diferencias omitidas sin que proceda la aplicación de sanción alguna derivada por dicha omisión. Si resultan LEY ADUANERA diferencias en favor del contribuyente, éste podrá rectificar el pedimento para compensarlas o solicitar su devolución."
+              "text": "Cuando de la resolución que emitan las autoridades aduaneras resulten diferencias de contribuciones y cuotas compensatorias a cargo del contribuyente, éste deberá pagarlas, actualizando las contribuciones y con recargos desde la fecha en que se realizó el pago y hasta aquella en que se cubran las diferencias omitidas sin que proceda la aplicación de sanción alguna derivada por dicha omisión. Si resultan diferencias en favor del contribuyente, éste podrá rectificar el pedimento para compensarlas o solicitar su devolución."
             },
             {
               "type": "reform_note",
@@ -2489,7 +2497,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Reforma DOF 19-11-2025: Derogó del artículo el entonces párrafo sexto (antes reformado DOF 25-06-2018, 01-07-2020) ARTICULO 48. Para resolver las consultas que presenten los importadores, exportadores , agentes aduanales, agencias aduanales, confederaciones, cámaras o asociaciones industriales, sobre la correcta clasificación arancelaria o el número de identificación comercial a que se refiere el artículo 47 de esta Ley, las autoridades aduaneras podrán solicitar, cuando así lo requieran, la opinión del Consejo de Clasificación Arancelaria, el cual estará integrado por la autoridad aduanera y los peritos que propongan las confederaciones, cámaras y asociaciones industriales e instituciones académicas. El Servicio de Administración Tributaria establecerá mediante reglas la conformación y las normas de operación de dicho Consejo. Los dictámenes técnicos emitidos por el Consejo y respecto de los cuales el Servicio de Administración Tributaria se apoye para emitir sus resoluciones, deberán publicarse como criterios de clasificación arancelaria y, en su caso, del número de identificación comercial dentro de los 30 días siguientes a aquél en que la autoridad hubiere emitido la resolución."
+              "text": "Reforma DOF 19-11-2025: Derogó del artículo el entonces párrafo sexto (antes reformado DOF 25-06-2018, 01-07-2020) LEY ADUANERA ARTICULO 48. Para resolver las consultas que presenten los importadores, exportadores , agentes aduanales, agencias aduanales, confederaciones, cámaras o asociaciones industriales, sobre la correcta clasificación arancelaria o el número de identificación comercial a que se refiere el artículo 47 de esta Ley, las autoridades aduaneras podrán solicitar, cuando así lo requieran, la opinión del Consejo de Clasificación Arancelaria, el cual estará integrado por la autoridad aduanera y los peritos que propongan las confederaciones, cámaras y asociaciones industriales e instituciones académicas. El Servicio de Administración Tributaria establecerá mediante reglas la conformación y las normas de operación de dicho Consejo. Los dictámenes técnicos emitidos por el Consejo y respecto de los cuales el Servicio de Administración Tributaria se apoye para emitir sus resoluciones, deberán publicarse como criterios de clasificación arancelaria y, en su caso, del número de identificación comercial dentro de los 30 días siguientes a aquél en que la autoridad hubiere emitido la resolución."
             },
             {
               "type": "paragraph",
@@ -2539,7 +2547,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Los pasajeros están obligados a declarar si traen consigo mercancías distintas de su equipaje. Una vez presentada la declaración y efectuado el pago de las contribuciones determinadas conforme al LEY ADUANERA procedimiento simplificado a que se refiere el artículo 88 de esta Ley y en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas, los pasajeros presentarán las mercancías ante la autoridad aduanera y activarán el mecanismo de selección automatizado que determinará si debe practicarse el reconocimiento aduanero de las mismas, conforme a lo señalado en el artículo 43 de la presente Ley."
+              "text": "Los pasajeros están obligados a declarar si traen consigo mercancías distintas de su equipaje. Una vez presentada la declaración y efectuado el pago de las contribuciones determinadas conforme al procedimiento simplificado a que se refiere el artículo 88 de esta Ley y en los términos y condiciones que establezca el Servicio de Administración Tributaria mediante reglas, los pasajeros presentarán las mercancías ante la autoridad aduanera y activarán el mecanismo de selección automatizado que LEY ADUANERA determinará si debe practicarse el reconocimiento aduanero de las mismas, conforme a lo señalado en el artículo 43 de la presente Ley."
             },
             {
               "type": "paragraph",
@@ -2620,11 +2628,11 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Para efectos de lo previsto en esta Ley, se consideran regulaciones y restricciones no arancelarias las establecidas de conformidad con la Ley de Comercio Exterior, incluyendo las normas oficiales mexicanas."
+              "text": "Para efectos de lo previsto en esta Ley, se consideran regulaciones y restricciones no arancelarias las establecidas de conformidad con la Ley de Comercio Exterior, incluyendo las normas oficiales mexicanas."
             },
             {
               "type": "paragraph",
-              "text": "Se presume, salvo prueba en contrario, que la introducción al territorio nacional o la extracción del mismo de mercancías, se realiza por:"
+              "text": "LEY ADUANERA Se presume, salvo prueba en contrario, que la introducción al territorio nacional o la extracción del mismo de mercancías, se realiza por:"
             },
             {
               "type": "fraccion",
@@ -2702,13 +2710,9 @@
               "text": "Los que enajenen las mercancías materia de importación o exportación, en los casos de subrogación establecidos por esta Ley, por los causados por las citadas mercancías."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "fraccion",
               "ordinal": "VI",
-              "text": "Los almacenes generales de depósito o el titular del local destinado a exposiciones internacionales por las mercancías no arribadas o faltantes, excepto cuando el no arribo de la mercancía o los faltantes se originen por caso fortuito o fuerza mayor, o bien, por las mercancías sobrantes, cuando no presenten los avisos a que se refiere el artículo 119 de esta Ley."
+              "text": "Los almacenes generales de depósito o el titular del local destinado a exposiciones internacionales por las mercancías no arribadas o faltantes, excepto cuando el no arribo de la LEY ADUANERA mercancía o los faltantes se originen por caso fortuito o fuerza mayor, o bien, por las mercancías sobrantes, cuando no presenten los avisos a que se refiere el artículo 119 de esta Ley."
             },
             {
               "type": "reform_note",
@@ -2800,13 +2804,13 @@
               "text": "La de fondeo, y cuando éste no se realice, la de amarre o atraque de la embarcación que transporte las mercancías al puerto al que vengan destinadas."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "inciso",
               "ordinal": "b",
               "text": "En la que las mercancías crucen la línea divisoria internacional."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "inciso",
@@ -2879,7 +2883,11 @@
             },
             {
               "type": "paragraph",
-              "text": "Tratándose de mercancías que hayan sido objeto de procesos de elaboración o transformación en dicha franja o región, se estará a lo siguiente: l. Cuando al producto terminado le corresponda una fracción arancelaria y un número de identificación comercial diferente a las mercancías de procedencia extranjera empleadas o incorporadas en los procesos de elaboración o transformación, no le será aplicable el primer párrafo de este artículo. En este caso, las contribuciones se determinarán al LEY ADUANERA momento de la reexpedición, considerando únicamente el valor en aduana de las mercancías extranjeras empleadas e incorporadas, así como la clasificación arancelaria y el número de identificación comercial del producto terminado."
+              "text": "Tratándose de mercancías que hayan sido objeto de procesos de elaboración o transformación en dicha franja o región, se estará a lo siguiente: l. Cuando al producto terminado le corresponda una fracción arancelaria y un número de identificación comercial diferente a las mercancías de procedencia extranjera empleadas o incorporadas en los procesos de elaboración o transformación, no le será aplicable el primer párrafo de este artículo. En este caso, las contribuciones se determinarán al momento de la reexpedición, considerando únicamente el valor en aduana de las mercancías extranjeras empleadas e incorporadas, así como la clasificación arancelaria y el número de identificación comercial del producto terminado."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "reform_note",
@@ -2953,7 +2961,7 @@
             {
               "type": "fraccion",
               "ordinal": "III",
-              "text": "Entregar a la agencia aduanal o al agente aduanal que promueva el despacho de las mercancías y proporcionar a las autoridades aduaneras una manifestación, bajo protesta de decir verdad, con los elementos que, en los términos de esta Ley y las reglas que para LEY ADUANERA tal efecto emita el Servicio de Administración Tributaria, permitan determinar el valor en aduana de las mercancías. El importador deberá conservar en documento digital dicha manifestación y obtener la información, documentación y otros medios de prueba necesarios para comprobar que el valor declarado ha sido determinado de conformidad con las disposiciones jurídicas aplicables de esta Ley y proporcionarlos a las autoridades aduaneras, cuando éstas lo requieran. Tratándose de exportación, la manifestación de valor se acreditará con el comprobante fiscal digital que se emita en términos de las disposiciones fiscales aplicables y cuando éste no contenga el valor de las mercancías, se acreditará con algún documento equivalente que exprese el valor de las mercancías o en cualquier otro documento comercial sin inclusión de fletes y seguros y, en su defecto, con la contabilidad del exportador siempre que sea acorde con las normas de información financiera."
+              "text": "Entregar a la agencia aduanal o al agente aduanal que promueva el despacho de las mercancías y proporcionar a las autoridades aduaneras una manifestación, bajo protesta de decir verdad, con los elementos que, en los términos de esta Ley y las reglas que para tal efecto emita el Servicio de Administración Tributaria, permitan determinar el valor en aduana de las mercancías. El importador deberá conservar en documento digital dicha manifestación y obtener la información, documentación y otros medios de prueba LEY ADUANERA necesarios para comprobar que el valor declarado ha sido determinado de conformidad con las disposiciones jurídicas aplicables de esta Ley y proporcionarlos a las autoridades aduaneras, cuando éstas lo requieran. Tratándose de exportación, la manifestación de valor se acreditará con el comprobante fiscal digital que se emita en términos de las disposiciones fiscales aplicables y cuando éste no contenga el valor de las mercancías, se acreditará con algún documento equivalente que exprese el valor de las mercancías o en cualquier otro documento comercial sin inclusión de fletes y seguros y, en su defecto, con la contabilidad del exportador siempre que sea acorde con las normas de información financiera."
             },
             {
               "type": "paragraph",
@@ -2987,11 +2995,11 @@
             {
               "type": "fraccion",
               "ordinal": "V",
-              "text": "Formar un expediente electrónico de cada uno de los pedimentos, avisos consolidados o documento aduanero de que se trate, el cual deberá contener el propio pedimento en el LEY ADUANERA formato en que se haya transmitido, así como sus anexos, junto con sus acuses electrónicos, y deberá conservarse como parte de la contabilidad por los plazos establecidos en el Código Fiscal de la Federación."
+              "text": "Formar un expediente electrónico de cada uno de los pedimentos, avisos consolidados o documento aduanero de que se trate, el cual deberá contener el propio pedimento en el formato en que se haya transmitido, así como sus anexos, junto con sus acuses electrónicos, y deberá conservarse como parte de la contabilidad por los plazos establecidos en el Código Fiscal de la Federación."
             },
             {
               "type": "paragraph",
-              "text": "Adicionalmente, el expediente electrónico deberá contener la información y documentación que acredite los recursos empleados para efectuar la operación de comercio exterior. Entre dicha documentación se incluirán, de manera enunciativa mas no limitativa:"
+              "text": "LEY ADUANERA Adicionalmente, el expediente electrónico deberá contener la información y documentación que acredite los recursos empleados para efectuar la operación de comercio exterior. Entre dicha documentación se incluirán, de manera enunciativa mas no limitativa:"
             },
             {
               "type": "inciso",
@@ -3079,13 +3087,13 @@
               "text": "Solicitar ante el Servicio de Administración Tributaria, cumpliendo con los términos y condiciones que se establezcan en el Reglamento, se les asigne un número de autorización con la finalidad de que puedan transmitir pedimentos a través del sistema electrónico aduanero."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "fraccion",
               "ordinal": "II",
               "text": "Transmitir al sistema electrónico aduanero en la forma y periodicidad que el Servicio de Administración Tributaria determine en reglas, la información estadística de los pedimentos."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -3163,7 +3171,7 @@
             },
             {
               "type": "paragraph",
-              "text": "SECCION SEGUNDA Exenciones LEY ADUANERA"
+              "text": "SECCION SEGUNDA Exenciones"
             },
             {
               "type": "reform_note",
@@ -3173,7 +3181,7 @@
             },
             {
               "type": "paragraph",
-              "text": "ARTICULO 61. No se pagarán los impuestos al comercio exterior por la entrada al territorio nacional o la salida del mismo de las siguientes mercancías:"
+              "text": "LEY ADUANERA ARTICULO 61. No se pagarán los impuestos al comercio exterior por la entrada al territorio nacional o la salida del mismo de las siguientes mercancías:"
             },
             {
               "type": "fraccion",
@@ -3245,13 +3253,13 @@
               "text": "Las que sean donadas para ser destinadas a fines culturales, de enseñanza, de investigación, de salud pública o de servicio social, que importen organismos públicos, así como personas morales no contribuyentes autorizadas para recibir donativos deducibles en el impuesto sobre la renta, siempre que cumplan con los siguientes requisitos:"
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "inciso",
               "ordinal": "a",
               "text": "Que formen parte de su patrimonio."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "inciso",
@@ -3331,7 +3339,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Tratándose de vehículos especiales o adaptados, las personas con discapacidad podrán importar sólo un vehículo para su uso personal cada cuatro años. Las personas morales a LEY ADUANERA que se refiere el primer párrafo de esta fracción podrán importar hasta tres vehículos cada cuatro años. En ambos casos, el importador no podrá enajenar dichos vehículos sino después de cuatro años de haberlos importado."
+              "text": "Tratándose de vehículos especiales o adaptados, las personas con discapacidad podrán importar sólo un vehículo para su uso personal cada cuatro años. Las personas morales a que se refiere el primer párrafo de esta fracción podrán importar hasta tres vehículos cada LEY ADUANERA cuatro años. En ambos casos, el importador no podrá enajenar dichos vehículos sino después de cuatro años de haberlos importado."
             },
             {
               "type": "fraccion",
@@ -3395,17 +3403,13 @@
               "text": "Embajadores extranjeros acreditados en el país."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "inciso",
               "ordinal": "c",
               "text": "Miembros del personal diplomático y consular extranjero, que no sean nacionales."
             },
             {
               "type": "paragraph",
-              "text": "También podrá autorizarse la importación en franquicia a funcionarios y empleados del servicio exterior mexicano que hayan permanecido en el extranjero cuando menos dos años continuos en el desempeño de comisión oficial, de un vehículo de su propiedad que hayan usado durante su residencia en el extranjero, siempre que se cumpla con los requisitos y condiciones que señale la Secretaría mediante reglas. Quedan comprendidos en lo previsto en este supuesto, los funcionarios mexicanos acreditados ante los organismos internacionales en los que el Gobierno Mexicano participe."
+              "text": "LEY ADUANERA También podrá autorizarse la importación en franquicia a funcionarios y empleados del servicio exterior mexicano que hayan permanecido en el extranjero cuando menos dos años continuos en el desempeño de comisión oficial, de un vehículo de su propiedad que hayan usado durante su residencia en el extranjero, siempre que se cumpla con los requisitos y condiciones que señale la Secretaría mediante reglas. Quedan comprendidos en lo previsto en este supuesto, los funcionarios mexicanos acreditados ante los organismos internacionales en los que el Gobierno Mexicano participe."
             },
             {
               "type": "reform_note",
@@ -7641,6 +7645,16 @@
           "text": "Corregir y determinar el valor en aduana de las mercancías declarado en el pedimento, u otro documento que para tales efectos autorice la Secretaría, utilizando el método de valoración correspondiente en los términos de la Sección Primera del Capítulo III del Título Tercero de esta Ley, cuando el importador no determine correctamente el valor en términos de la sección mencionada, o cuando no hubiera proporcionado, previo requerimiento, los elementos que haya tomado en consideración para determinar dicho valor, o lo hubiera determinado con base en documentación o información falsa o inexacta."
         },
         {
+          "type": "paragraph",
+          "text": "Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las autoridades aduaneras iniciarán de oficio el ejercicio de las facultades de comprobación."
+        },
+        {
+          "type": "reform_note",
+          "text": "Párrafo adicionado DOF 23-10-2026",
+          "action": "adicionado",
+          "dof_date": "23-10-2026"
+        },
+        {
           "type": "reform_note",
           "text": "Fracción reformada DOF 30-12-1996",
           "action": "reformado",
@@ -7708,17 +7722,13 @@
         {
           "type": "fraccion",
           "ordinal": "XVIII",
-          "text": "Custodiar y transferir a la autoridad competente para administrar y dar destino a las mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, las mercancías que hayan pasado a ser propiedad del Fisco Federal, o de las que pueda disponer legalmente. Tratándose de las mercancías que no puedan ser transferidas a la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, la autoridad aduanera mantendrá la custodia de las mismas, y podrá proceder a la asignación, donación o destrucción de las mismas en términos de las disposiciones aplicables."
+          "text": "Custodiar y transferir a la autoridad competente para administrar y dar destino a las mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, las mercancías que hayan pasado a ser propiedad del Fisco Federal, o de las que pueda disponer legalmente. Tratándose de las mercancías que no puedan ser transferidas a la autoridad competente para administrar y dar destino a dichas LEY ADUANERA mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, la autoridad aduanera mantendrá la custodia de las mismas, y podrá proceder a la asignación, donación o destrucción de las mismas en términos de las disposiciones aplicables."
         },
         {
           "type": "reform_note",
           "text": "Fracción reformada DOF 31-12-1998, 09-12-2013, 19-11-2025",
           "action": "reformado",
           "dof_date": "31-12-1998"
-        },
-        {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -7816,6 +7826,10 @@
           "dof_date": "31-12-1998"
         },
         {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "fraccion",
           "ordinal": "XXIX",
           "text": "Microfilmar, grabar en discos ópticos o en cualquier otro medio que autorice el Servicio de Administración Tributaria mediante reglas, los documentos que se hayan proporcionado a la misma en cumplimiento de las disposiciones de esta Ley."
@@ -7825,10 +7839,6 @@
           "text": "Fracción reformada DOF 25-06-2018",
           "action": "reformado",
           "dof_date": "25-06-2018"
-        },
-        {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -7930,6 +7940,10 @@
           "dof_date": "25-06-2018"
         },
         {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "fraccion",
           "ordinal": "XXXIX",
           "text": "Las demás que sean necesarias para cumplir con las facultades a que se refiere este artículo."
@@ -7942,7 +7956,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Para el ejercicio de las facultades a que refiere este artículo, las autoridades aduaneras podrán apoyarse de los sistemas, equipos tecnológicos, equipos de videograbación, o cualquier otro medio o servicio con que se cuente."
+          "text": "Para el ejercicio de las facultades a que refiere este artículo, las autoridades aduaneras podrán apoyarse de los sistemas, equipos tecnológicos, equipos de videograbación, o cualquier otro medio o servicio con que se cuente."
         },
         {
           "type": "reform_note",
@@ -8047,7 +8061,7 @@
         {
           "type": "fraccion",
           "ordinal": "IX",
-          "text": "Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, tengan suspendido o cancelado su certificado de sello digital vigente o no cuenten con los mismos, o se ubiquen en alguno de los supuestos señalados en los artículos 17-H o 17-H Bis del Código Fiscal de la Federación."
+          "text": "Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, tengan suspendido o cancelado su certificado de sello digital vigente o no cuenten con los mismos, o se LEY ADUANERA ubiquen en alguno de los supuestos señalados en los artículos 17-H o 17-H Bis del Código Fiscal de la Federación."
         },
         {
           "type": "reform_note",
@@ -8059,10 +8073,6 @@
           "type": "fraccion",
           "ordinal": "X",
           "text": "Cuando los concesionarios o autorizados, sus socios o accionistas, según corresponda, se encuentren como no localizados en su domicilio fiscal o el estatus de este sea inexistente."
-        },
-        {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
         },
         {
           "type": "reform_note",
@@ -8125,16 +8135,12 @@
         {
           "type": "fraccion",
           "ordinal": "II",
-          "text": "Cuando con motivo del ejercicio de facultades de comprobación la autoridad aduanera detecte que la empresa transportista no lleva la contabilidad o registros de sus operaciones de comercio exterior, ni conserve la documentación que acredite las mismas, o altere datos consignados en la documentación de comercio exterior."
+          "text": "Cuando con motivo del ejercicio de facultades de comprobación la autoridad aduanera detecte que la empresa transportista no lleva la contabilidad o registros de sus operaciones de comercio LEY ADUANERA exterior, ni conserve la documentación que acredite las mismas, o altere datos consignados en la documentación de comercio exterior."
         },
         {
           "type": "fraccion",
           "ordinal": "III",
           "text": "Cuando no cumpla con los requerimientos de documentación relativa al comercio exterior formulados por la autoridad aduanera."
-        },
-        {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -8212,13 +8218,17 @@
           "text": "Para proceder a la asignación o donación de las mercancías, deberá contar con un dictamen expedido por autoridad competente, que establezca que éstas son aptas para uso o consumo humano o animal, uso medicinal, quirúrgico, agrícola o ganadero."
         },
         {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "fraccion",
           "ordinal": "III",
           "text": "En caso de que la mercancía se dictamine como no apta, conforme a la fracción anterior, o sea manifiesto su estado de descomposición que impida su uso o aprovechamiento, se procederá a su destrucción."
         },
         {
           "type": "paragraph",
-          "text": "El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, podrán asignar las mercancías a que se refiere este artículo para su uso, o bien para LEY ADUANERA otras dependencias y entidades paraestatales de la Administración Pública Federal, empresas públicas del Estado, entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, así como a los poderes Legislativo y Judicial. En este caso no se requerirá la opinión previa del Consejo. El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, deberán enviar mensualmente un reporte de las asignaciones al Consejo y a la Cámara de Diputados del Honorable Congreso de la Unión y en periodo de receso a la Comisión Permanente. También podrá donarlas a las personas morales con fines no lucrativos autorizadas para recibir donativos deducibles en artículo."
+          "text": "El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, podrán asignar las mercancías a que se refiere este artículo para su uso, o bien para otras dependencias y entidades paraestatales de la Administración Pública Federal, empresas públicas del Estado, entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, así como a los poderes Legislativo y Judicial. En este caso no se requerirá la opinión previa del Consejo. El Servicio de Administración Tributaria y la Agencia Nacional de Aduanas de México, respectivamente, deberán enviar mensualmente un reporte de las asignaciones al Consejo y a la Cámara de Diputados del Honorable Congreso de la Unión y en periodo de receso a la Comisión Permanente. También podrá donarlas a las personas morales con fines no lucrativos autorizadas para recibir donativos deducibles en artículo."
         },
         {
           "type": "reform_note",
@@ -8289,7 +8299,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tratándose de mercancías en transporte el comprobante fiscal digital por Internet deberá contar con complemento carta porte emitido conforme a las disposiciones del Código Fiscal de la Federación, que acredite el traslado legal de las mercancías."
+          "text": "LEY ADUANERA Tratándose de mercancías en transporte el comprobante fiscal digital por Internet deberá contar con complemento carta porte emitido conforme a las disposiciones del Código Fiscal de la Federación, que acredite el traslado legal de las mercancías."
         },
         {
           "type": "reform_note",
@@ -8299,7 +8309,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Las empresas porteadoras legalmente autorizadas, cuando transporten las mercancías de procedencia extranjera fuera de la franja o región fronteriza, podrán comprobar la legal tenencia de las mismas con la carta de porte y los documentos que establezca mediante reglas el Servicio de Administración Tributaria."
+          "text": "Las empresas porteadoras legalmente autorizadas, cuando transporten las mercancías de procedencia extranjera fuera de la franja o región fronteriza, podrán comprobar la legal tenencia de las mismas con la carta de porte y los documentos que establezca mediante reglas el Servicio de Administración Tributaria."
         },
         {
           "type": "reform_note",
@@ -8373,11 +8383,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Deberá requerirse a la persona con quien se entienda la diligencia para que designe dos testigos de asistencia. Si los testigos no son designados o los designados no aceptan fungir como tales, la autoridad que practique la diligencia los designará."
+          "text": "LEY ADUANERA Deberá requerirse a la persona con quien se entienda la diligencia para que designe dos testigos de asistencia. Si los testigos no son designados o los designados no aceptan fungir como tales, la autoridad que practique la diligencia los designará."
         },
         {
           "type": "paragraph",
-          "text": "Se entregará copia del acta a la persona con quien se hubiera entendido la diligencia y copia de la resolución de suspensión de libre circulación de las mercancías emitida por la autoridad administrativa o LEY ADUANERA judicial competente, con el objeto de que continúe el procedimiento administrativo o judicial conforme a la legislación de la materia."
+          "text": "Se entregará copia del acta a la persona con quien se hubiera entendido la diligencia y copia de la resolución de suspensión de libre circulación de las mercancías emitida por la autoridad administrativa o judicial competente, con el objeto de que continúe el procedimiento administrativo o judicial conforme a la legislación de la materia."
         },
         {
           "type": "paragraph",
@@ -8453,7 +8463,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Se apercibirá al interesado de que si los testigos no son designados o los designados no aceptan fungir como tales, quien practique la diligencia los designará; que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones se efectuarán conforme a lo dispuesto en el Código Fiscal de la Federación."
+          "text": "Se apercibirá al interesado de que si los testigos no son designados o los designados no aceptan fungir como tales, quien practique la diligencia los designará; que de no señalar el domicilio, de señalar uno que no le corresponda a él o a su representante, de desocupar el domicilio señalado sin aviso a la LEY ADUANERA autoridad competente o señalando un nuevo domicilio que no le corresponda a él o a su representante, de desaparecer después de iniciadas las facultades de comprobación o de oponerse a las diligencias de notificación de los actos relacionados con el procedimiento, negándose a firmar las actas que al efecto se levanten, las notificaciones se efectuarán conforme a lo dispuesto en el Código Fiscal de la Federación."
         },
         {
           "type": "reform_note",
@@ -8463,7 +8473,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Dicha acta deberá señalar que el interesado cuenta con un plazo de diez días hábiles, contados a partir del día siguiente a aquel en que surta efectos la notificación, a fin de ofrecer las pruebas y formular los alegatos que a su derecho convenga."
+          "text": "Dicha acta deberá señalar que el interesado cuenta con un plazo de diez días hábiles, contados a partir del día siguiente a aquel en que surta efectos la notificación, a fin de ofrecer las pruebas y formular los alegatos que a su derecho convenga."
         },
         {
           "type": "paragraph",
@@ -8526,6 +8536,10 @@
           "dof_date": "30-12-1996"
         },
         {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "fraccion",
           "ordinal": "V",
           "text": "Cuando se introduzcan dentro del recinto fiscal vehículos de carga que transporten mercancías de importación sin el pedimento que corresponda para realizar el despacho de las mismas."
@@ -8533,7 +8547,7 @@
         {
           "type": "fraccion",
           "ordinal": "VI",
-          "text": "Cuando el nombre, denominación o razón social o domicilio del proveedor en el extranjero o domicilio fiscal del importador, señalado en el pedimento, o bien, en la transmisión electrónica o en el aviso consolidado a que se refieren los artículos 36-A, 37-A, fracción I y LEY ADUANERA 59-A de esta Ley, considerando, en su caso, el acuse correspondiente declarado, sean falsos o inexistentes o cuando en el domicilio señalado, no se pueda localizar al proveedor en el extranjero."
+          "text": "Cuando el nombre, denominación o razón social o domicilio del proveedor en el extranjero o domicilio fiscal del importador, señalado en el pedimento, o bien, en la transmisión electrónica o en el aviso consolidado a que se refieren los artículos 36-A, 37-A, fracción I y 59-A de esta Ley, considerando, en su caso, el acuse correspondiente declarado, sean falsos o inexistentes o cuando en el domicilio señalado, no se pueda localizar al proveedor en el extranjero."
         },
         {
           "type": "reform_note",
@@ -8544,11 +8558,11 @@
         {
           "type": "fraccion",
           "ordinal": "VII",
-          "text": "Cuando el valor declarado en el pedimento sea inferior en un 50% o más al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, salvo que se haya otorgado la garantía a que se refiere el artículo 86-A de esta Ley."
+          "text": "Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley."
         },
         {
           "type": "reform_note",
-          "text": "Fracción adicionada DOF 31-12-1998. Reformada DOF 25-06-2018",
+          "text": "Fracción adicionada DOF 31-12-1998. Reformada DOF 25-06-2018, 23-10-2026",
           "action": "adicionado",
           "dof_date": "25-06-2018"
         },
@@ -8615,7 +8629,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Una vez obtenido el dictamen correspondiente, resultado del análisis practicado a las muestras de mercancías de difícil identificación, se notificarán al interesado mediante escrito o acta circunstanciada, los hechos u omisiones advertidos, dentro del plazo de seis meses contados a partir del acta de toma de muestras correspondientes, y se continuará el procedimiento conforme a lo establecido en el presente artículo."
+          "text": "LEY ADUANERA Una vez obtenido el dictamen correspondiente, resultado del análisis practicado a las muestras de mercancías de difícil identificación, se notificarán al interesado mediante escrito o acta circunstanciada, los hechos u omisiones advertidos, dentro del plazo de seis meses contados a partir del acta de toma de muestras correspondientes, y se continuará el procedimiento conforme a lo establecido en el presente artículo."
         },
         {
           "type": "reform_note",
@@ -8625,7 +8639,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Cuando no se requiera la toma de muestras para su identificación, la autoridad aduanera dará a conocer mediante escrito o acta circunstanciada, los hechos u omisiones que impliquen la omisión de contribuciones, cuotas compensatorias y, en su caso, la imposición de sanciones."
+          "text": "Cuando no se requiera la toma de muestras para su identificación, la autoridad aduanera dará a conocer mediante escrito o acta circunstanciada, los hechos u omisiones que impliquen la omisión de contribuciones, cuotas compensatorias y, en su caso, la imposición de sanciones."
         },
         {
           "type": "reform_note",
@@ -8693,7 +8707,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cuando proceda la imposición de sanciones sin la determinación de contribuciones o cuotas compensatorias omitidas ni el embargo precautorio de mercancías, la autoridad aduanera determinará el crédito fiscal sin necesidad de sustanciar el procedimiento establecido en este artículo y en el artículo 150 de esta Ley, quedando a salvo sus derechos para interponer los medios de defensa. Al efecto, la autoridad aduanera emitirá y notificará el acto administrativo en el que se funde y motive la sanción aplicable."
+          "text": "Cuando proceda la imposición de sanciones sin la determinación de contribuciones o cuotas compensatorias omitidas ni el embargo precautorio de mercancías, la autoridad aduanera determinará el LEY ADUANERA crédito fiscal sin necesidad de sustanciar el procedimiento establecido en este artículo y en el artículo 150 de esta Ley, quedando a salvo sus derechos para interponer los medios de defensa. Al efecto, la autoridad aduanera emitirá y notificará el acto administrativo en el que se funde y motive la sanción aplicable."
         },
         {
           "type": "reform_note",
@@ -8709,7 +8723,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA ARTICULO 153. El interesado deberá ofrecer por escrito, las pruebas y alegatos que a su derecho convenga, ante la autoridad aduanera que hubiera levantado el acta a que se refiere el artículo 150 de esta Ley, dentro de los diez días siguientes a aquél en que surta efectos la notificación de dicha acta. El ofrecimiento, desahogo y valoración de las pruebas se hará de conformidad con lo dispuesto por los con los que se pretenda comprobar la legal estancia o tenencia de las mercancías, cuando la información en ellos contenida deba transmitirse en el sistema electrónico aduanero previsto en los artículos 36 y 36A de esta Ley para su despacho, se dará pleno valor probatorio a la información transmitida."
+          "text": "ARTICULO 153. El interesado deberá ofrecer por escrito, las pruebas y alegatos que a su derecho convenga, ante la autoridad aduanera que hubiera levantado el acta a que se refiere el artículo 150 de esta Ley, dentro de los diez días siguientes a aquél en que surta efectos la notificación de dicha acta. El ofrecimiento, desahogo y valoración de las pruebas se hará de conformidad con lo dispuesto por los con los que se pretenda comprobar la legal estancia o tenencia de las mercancías, cuando la información en ellos contenida deba transmitirse en el sistema electrónico aduanero previsto en los artículos 36 y 36A de esta Ley para su despacho, se dará pleno valor probatorio a la información transmitida."
         },
         {
           "type": "reform_note",
@@ -8719,15 +8733,17 @@
         },
         {
           "type": "paragraph",
-          "text": "Cuando el interesado presente pruebas documentales que acrediten la legal estancia o tenencia de las mercancías en el país; desvirtúen los supuestos por los cuales fueron objeto de embargo precautorio o acrediten que el valor declarado fue determinado de conformidad con el Título III, Capítulo III, Sección Primera de esta Ley en los casos a que se refiere el artículo 151, fracción VII de esta Ley, la autoridad que levantó el acta a que se refiere el artículo 150 de esta Ley, dictará de inmediato la resolución, sin que en estos casos se impongan sanciones; de existir mercancías embargadas se ordenará su devolución."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cuando el interesado no presente las pruebas o éstas no desvirtúen los supuestos por los cuales se embargó precautoriamente la mercancía, las autoridades aduaneras deberán de dictar resolución definitiva, en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por los promoventes."
+          "text": "Cuando la persona interesada presente pruebas documentales que acrediten la legal estancia o tenencia de las mercancías en el país; desvirtúen los supuestos por los cuales fueron objeto de embargo precautorio o acrediten que el valor declarado fue determinado de conformidad con el Título III, Capítulo III, Sección Primera, de esta Ley en los casos a que se refiere el artículo 151, fracción VII, de este ordenamiento, la autoridad que levantó el acta a que se refiere el artículo 150 de esta Ley, dictará de inmediato la resolución, sin que en estos casos se impongan sanciones; de existir mercancías embargadas se ordenará su devolución; liberará la garantía, o bien, llevará a cabo la devolución del depósito en efectivo, presentados en términos del artículo 154, párrafo segundo, de esta Ley, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes. Cuando la persona interesada no presente las pruebas o éstas no desvirtúen los supuestos por los cuales se embargó precautoriamente la mercancía, las autoridades aduaneras deberán de dictar resolución definitiva, en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por las personas promoventes."
         },
         {
           "type": "paragraph",
           "text": "De no emitirse la resolución definitiva en el término de referencia, quedarán sin efectos las actuaciones de la autoridad que dieron inicio al procedimiento."
+        },
+        {
+          "type": "reform_note",
+          "text": "Párrafo reformado DOF 23-10-2026",
+          "action": "reformado",
+          "dof_date": "23-10-2026"
         },
         {
           "type": "paragraph",
@@ -8745,7 +8761,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Para efectos de la fracción IV del artículo 151 de la Ley Aduanera, cuando con motivo del reconocimiento aduanero, o de la verificación de mercancía en transporte, se detecte mercancía no declarada o excedente en más de un 10% del valor total declarado en la documentación aduanera que ampare las mercancías, siempre que no se actualice alguno de los otros supuestos de embargo precautorio a que se refiere el artículo 151 de la Ley, cuando dentro de los diez días siguientes a la notificación del acta a que se refiere el artículo 150 de la Ley, el interesado presente escrito en el que manifieste su consentimiento con el contenido del acta, la autoridad aduanera que hubiera iniciado el procedimiento podrá emitir una resolución provisional en la que determine las contribuciones y cuotas compensatorias omitidas y las sanciones que procedan. Cuando el interesado en un plazo de cinco días a partir de que surta efectos la notificación de la resolución provisional acredite el pago de las LEY ADUANERA contribuciones, accesorios y multas correspondientes, la autoridad aduanera ordenará la devolución de las mercancías."
+          "text": "LEY ADUANERA Para efectos de la fracción IV del artículo 151 de la Ley Aduanera, cuando con motivo del reconocimiento aduanero, o de la verificación de mercancía en transporte, se detecte mercancía no declarada o excedente en más de un 10% del valor total declarado en la documentación aduanera que ampare las mercancías, siempre que no se actualice alguno de los otros supuestos de embargo precautorio a que se refiere el artículo 151 de la Ley, cuando dentro de los diez días siguientes a la notificación del acta a que se refiere el artículo 150 de la Ley, el interesado presente escrito en el que manifieste su consentimiento con el contenido del acta, la autoridad aduanera que hubiera iniciado el procedimiento podrá emitir una resolución provisional en la que determine las contribuciones y cuotas compensatorias omitidas y las sanciones que procedan. Cuando el interesado en un plazo de cinco días a partir de que surta efectos la notificación de la resolución provisional acredite el pago de las contribuciones, accesorios y multas correspondientes, la autoridad aduanera ordenará la devolución de las mercancías."
         },
         {
           "type": "reform_note",
@@ -8775,11 +8791,21 @@
         },
         {
           "type": "paragraph",
-          "text": "En los casos a que se refiere el artículo 151, fracción VII de esta Ley, el embargo precautorio sólo podrá ser sustituido mediante depósito efectuado en las cuentas aduaneras de garantía en los términos del artículo 86-A, fracción I de esta Ley. Cuando las mercancías embargadas no se encuentren sujetas a precios estimados por la Secretaría de Hacienda y Crédito Público, el embargo precautorio podrá ser sustituido por depósito efectuado en las cuentas aduaneras de garantía, por un monto igual a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, que se haya considerado para practicar el embargo precautorio."
+          "text": "En los casos a que se refiere el artículo 151, fracción VII de esta Ley, cuando las mercancías embargadas no se encuentren sujetas a precios estimados por la Secretaría se estará a lo siguiente:"
+        },
+        {
+          "type": "fraccion",
+          "ordinal": "I",
+          "text": "Cuando el valor declarado en el pedimento sea inferior en menos de un 20%, al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las personas interesadas podrán, dentro de los diez días hábiles siguientes a la notificación del inicio del procedimiento administrativo, solicitar la sustitución del embargo precautorio mediante la presentación de un depósito en efectivo o efectuado en las cuentas aduaneras de garantía, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes, por un monto equivalente a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares referido en los citados artículos, o"
+        },
+        {
+          "type": "fraccion",
+          "ordinal": "II",
+          "text": "Cuando el valor declarado en el pedimento sea inferior en un 20% o más al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las personas interesadas podrán, dentro de los diez días hábiles siguientes a la notificación del inicio del procedimiento administrativo, solicitar la sustitución del embargo precautorio mediante la presentación de un depósito en efectivo, conforme a las disposiciones que para tal efecto emitan las autoridades aduaneras competentes, por un monto equivalente a las contribuciones y cuotas compensatorias que se causarían por la diferencia entre el valor declarado y el valor de transacción de las mercancías idénticas o similares referido en los citados artículos."
         },
         {
           "type": "paragraph",
-          "text": "En los casos en que el infractor cumpla con las regulaciones y restricciones no arancelarias en un plazo de treinta días a partir de la notificación del acta de inicio del procedimiento administrativo en materia aduanera, podrá autorizarse la sustitución del embargo precautorio de las mercancías embargadas, conforme a lo señalado en el primer párrafo de este artículo."
+          "text": "Párrafo con fracciones reformado DOF 23-10-2026 LEY ADUANERA En los casos en que el infractor cumpla con las regulaciones y restricciones no arancelarias en un plazo de treinta días a partir de la notificación del acta de inicio del procedimiento administrativo en materia aduanera, podrá autorizarse la sustitución del embargo precautorio de las mercancías embargadas, conforme a lo señalado en el primer párrafo de este artículo."
         },
         {
           "type": "reform_note",
@@ -8799,7 +8825,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA El plazo a que se refiere el párrafo anterior, se suspenderá cuando se actualice alguno de los supuestos establecidos en el artículo 46-A, segundo párrafo del Código Fiscal de la Federación, en cuyo caso la autoridad aduanera deberá notificar al contribuyente la fecha de suspensión y reactivación del plazo."
+          "text": "El plazo a que se refiere el párrafo anterior, se suspenderá cuando se actualice alguno de los supuestos establecidos en el artículo 46-A, segundo párrafo del Código Fiscal de la Federación, en cuyo caso la autoridad aduanera deberá notificar al contribuyente la fecha de suspensión y reactivación del plazo."
         },
         {
           "type": "reform_note",
@@ -8827,7 +8853,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Respecto de las mercancías embargadas conforme al artículo 151, fracciones VI y VII de esta Ley, si dentro de los diez días siguientes a su embargo, no se hubieran desvirtuado los supuestos que hayan dado lugar al embargo precautorio o no se hubiera acreditado que el valor declarado fue determinado de conformidad con el Título Tercero, Capítulo III, Sección Primera de esta Ley, según sea el caso, se procederá a su destrucción, donación, asignación o transferencia para venta."
+          "text": "Respecto de las mercancías embargadas conforme al artículo 151, fracciones VI y VII de esta Ley, si dentro de los diez días siguientes a su embargo, no se hubieran desvirtuado los supuestos que hayan dado lugar al embargo precautorio o no se hubiera acreditado que el valor declarado fue determinado de LEY ADUANERA conformidad con el Título Tercero, Capítulo III, Sección Primera de esta Ley, según sea el caso, se procederá a su destrucción, donación, asignación o transferencia para venta."
         },
         {
           "type": "paragraph",
@@ -8851,7 +8877,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tratándose de mercancías enajenadas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes LEY ADUANERA del Sector Público, la resolución definitiva que ordene la devolución de las mismas, considerará el valor obtenido por la venta, de conformidad con lo establecido en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público. El cálculo para la determinación del pago, deberá efectuarse hasta que se dicte la resolución correspondiente."
+          "text": "Tratándose de mercancías enajenadas por la autoridad competente para administrar y dar destino a dichas mercancías de conformidad con la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, la resolución definitiva que ordene la devolución de las mismas, considerará el valor obtenido por la venta, de conformidad con lo establecido en la Ley Federal para la Administración y Enajenación de Bienes del Sector Público. El cálculo para la determinación del pago, deberá efectuarse hasta que se dicte la resolución correspondiente."
         },
         {
           "type": "reform_note",
@@ -8885,7 +8911,7 @@
         },
         {
           "type": "paragraph",
-          "text": "ARTICULO 158. Las autoridades aduaneras, con motivo del ejercicio de sus facultades de comprobación, procederán a la retención de las mercancías o de los medios de transporte, en los siguientes casos:"
+          "text": "LEY ADUANERA ARTICULO 158. Las autoridades aduaneras, con motivo del ejercicio de sus facultades de comprobación, procederán a la retención de las mercancías o de los medios de transporte, en los siguientes casos:"
         },
         {
           "type": "fraccion",
@@ -8951,7 +8977,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Capítulo Unico"
+          "text": "Capítulo Unico"
         }
       ],
       "children": [
@@ -9017,6 +9043,10 @@
               "type": "fraccion",
               "ordinal": "III",
               "text": "(Se deroga)."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "reform_note",
@@ -9086,7 +9116,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Terminadas las etapas de inscripción y evaluación de candidatos, los resultados de las mismas se deberán someter al Consejo a que se refiere el artículo 159 bis de esta Ley, quien debe emitir la LEY ADUANERA determinación correspondiente dentro de los quince días hábiles siguientes. El fallo de la convocatoria se debe notificar a los participantes dentro de los treinta días hábiles siguientes a tal determinación."
+              "text": "Terminadas las etapas de inscripción y evaluación de candidatos, los resultados de las mismas se deberán someter al Consejo a que se refiere el artículo 159 bis de esta Ley, quien debe emitir la determinación correspondiente dentro de los quince días hábiles siguientes. El fallo de la convocatoria se debe notificar a los participantes dentro de los treinta días hábiles siguientes a tal determinación."
             },
             {
               "type": "reform_note",
@@ -9136,7 +9166,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Reforma DOF 09-12-2013: Derogó del artículo el entonces párrafo cuarto ARTICULO 159 bis. El Consejo Aduanero conocerá y resolverá respecto al otorgamiento, suspensión, cancelación y extinción de la patente, así como de la inhabilitación de agente aduanal y de la autorización, inhabilitación y cancelación de agencia aduanal, así como de sus prórrogas."
+              "text": "Reforma DOF 09-12-2013: Derogó del artículo el entonces párrafo cuarto LEY ADUANERA ARTICULO 159 bis. El Consejo Aduanero conocerá y resolverá respecto al otorgamiento, suspensión, cancelación y extinción de la patente, así como de la inhabilitación de agente aduanal y de la autorización, inhabilitación y cancelación de agencia aduanal, así como de sus prórrogas."
             },
             {
               "type": "paragraph",
@@ -9172,7 +9202,7 @@
             },
             {
               "type": "paragraph",
-              "text": "El Consejo Aduanero también conocerá y resolverá de la autorización, otorgamiento, prórroga, suspensión, cancelación o extinción de las demás autorizaciones y concesiones previstas en esta Ley, conforme a los lineamientos que establezca la Secretaría. Para estos efectos, las autoridades aduaneras LEY ADUANERA deberán someter para determinación del Consejo, en forma previa, los proyectos de resolución correspondientes."
+              "text": "El Consejo Aduanero también conocerá y resolverá de la autorización, otorgamiento, prórroga, suspensión, cancelación o extinción de las demás autorizaciones y concesiones previstas en esta Ley, conforme a los lineamientos que establezca la Secretaría. Para estos efectos, las autoridades aduaneras deberán someter para determinación del Consejo, en forma previa, los proyectos de resolución correspondientes."
             },
             {
               "type": "reform_note",
@@ -9233,6 +9263,10 @@
               "dof_date": "09-12-2013"
             },
             {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
+            },
+            {
               "type": "fraccion",
               "ordinal": "V",
               "text": "Ocuparse personal y habitualmente de las actividades propias de su función y no suspenderlas en caso alguno, excepto cuando lo ordene el Servicio de Administración Tributaria o cuando haya obtenido la autorización a que se refiere el siguiente párrafo."
@@ -9264,7 +9298,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Se entenderá que el agente aduanal es notificado personalmente cuando la notificación de los actos derivados del reconocimiento aduanero, así como de la inspección o verificación de LEY ADUANERA las mercancías, durante su permanencia en el recinto fiscal por virtud de su despacho, se efectúe con cualquiera de sus empleados, dependientes autorizados o de sus mandatarios."
+              "text": "Se entenderá que el agente aduanal es notificado personalmente cuando la notificación de los actos derivados del reconocimiento aduanero, así como de la inspección o verificación de las mercancías, durante su permanencia en el recinto fiscal por virtud de su despacho, se efectúe con cualquiera de sus empleados, dependientes autorizados o de sus mandatarios."
             },
             {
               "type": "reform_note",
@@ -9313,6 +9347,10 @@
               "text": "Fracción reformada DOF 25-06-2018",
               "action": "reformado",
               "dof_date": "25-06-2018"
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -9367,7 +9405,7 @@
             {
               "type": "fraccion",
               "ordinal": "XI",
-              "text": "Cumplir con el requisito establecido en la fracción V del artículo 159 de esta Ley. Dicho requisito se extiende a los subadministradores de cualquiera de las aduanas en las que LEY ADUANERA ejerza la patente. En el caso contrario, deberá cesar operaciones en la aduana en la que tenga parentesco con los citados servidores públicos mientras continúe en su cargo."
+              "text": "Cumplir con el requisito establecido en la fracción V del artículo 159 de esta Ley. Dicho requisito se extiende a los subadministradores de cualquiera de las aduanas en las que ejerza la patente. En el caso contrario, deberá cesar operaciones en la aduana en la que tenga parentesco con los citados servidores públicos mientras continúe en su cargo."
             },
             {
               "type": "reform_note",
@@ -9419,7 +9457,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Las autoridades aduaneras darán a conocer al agente aduanal en forma circunstanciada los hechos u omisiones que configuren la inobservancia a las fracciones señaladas en el presente artículo, y le concederán un plazo de diez días hábiles, contados a partir del día siguiente en que surta efectos la notificación, para que exprese lo que a su derecho convenga y ofrezca pruebas. Las autoridades aduaneras deberán dictar la resolución que corresponda, en un plazo que no excederá de tres meses, contado a partir de la notificación del inicio del procedimiento; la notificación de la resolución se realizará conforme a lo que establezca el Reglamento. Transcurrido el plazo mencionado sin que la autoridad emita resolución, se entenderá caducado el procedimiento respectivo, sin perjuicio del ejercicio posterior de las facultades de las autoridades aduaneras."
+              "text": "LEY ADUANERA Las autoridades aduaneras darán a conocer al agente aduanal en forma circunstanciada los hechos u omisiones que configuren la inobservancia a las fracciones señaladas en el presente artículo, y le concederán un plazo de diez días hábiles, contados a partir del día siguiente en que surta efectos la notificación, para que exprese lo que a su derecho convenga y ofrezca pruebas. Las autoridades aduaneras deberán dictar la resolución que corresponda, en un plazo que no excederá de tres meses, contado a partir de la notificación del inicio del procedimiento; la notificación de la resolución se realizará conforme a lo que establezca el Reglamento. Transcurrido el plazo mencionado sin que la autoridad emita resolución, se entenderá caducado el procedimiento respectivo, sin perjuicio del ejercicio posterior de las facultades de las autoridades aduaneras."
             },
             {
               "type": "reform_note",
@@ -9447,7 +9485,7 @@
             },
             {
               "type": "paragraph",
-              "text": "El agente aduanal podrá actuar en aduanas distintas a las de su adscripción o a las que le hubieran sido autorizadas, cuando promueva el despacho para el régimen de tránsito interno de mercancías que LEY ADUANERA vayan a ser o hayan sido destinadas a otro régimen aduanero en la aduana de su adscripción o en las demás que tenga autorizadas."
+              "text": "El agente aduanal podrá actuar en aduanas distintas a las de su adscripción o a las que le hubieran sido autorizadas, cuando promueva el despacho para el régimen de tránsito interno de mercancías que vayan a ser o hayan sido destinadas a otro régimen aduanero en la aduana de su adscripción o en las demás que tenga autorizadas."
             },
             {
               "type": "reform_note",
@@ -9491,6 +9529,10 @@
               "text": "Cumplir el encargo que se le hubiera conferido, por lo que no podrá transferirlo ni endosar documentos que estén a su favor o a su nombre, sin la autorización expresa y por escrito de quien lo otorgó."
             },
             {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
+            },
+            {
               "type": "fraccion",
               "ordinal": "V",
               "text": "(Se deroga)."
@@ -9529,7 +9571,7 @@
             {
               "type": "fraccion",
               "ordinal": "VII",
-              "text": "Formar un expediente electrónico de cada uno de los pedimentos o documentos aduaneros que correspondan, con la información transmitida y presentada en mensaje o documento electrónico o digital como parte de sus anexos, conforme a los artículos 6o., 36, 36-A, 37 y LEY ADUANERA 37-A de la presente Ley y demás disposiciones jurídicas aplicables, respecto de la cual tienen la obligación de cerciorarse que es acorde a la operación que se pretende realizar."
+              "text": "Formar un expediente electrónico de cada uno de los pedimentos o documentos aduaneros que correspondan, con la información transmitida y presentada en mensaje o documento electrónico o digital como parte de sus anexos, conforme a los artículos 6o., 36, 36-A, 37 y 37-A de la presente Ley y demás disposiciones jurídicas aplicables, respecto de la cual tienen la obligación de cerciorarse que es acorde a la operación que se pretende realizar."
             },
             {
               "type": "reform_note",
@@ -9565,6 +9607,10 @@
               "text": "Fracción reformada DOF 19-11-2025",
               "action": "reformado",
               "dof_date": "19-11-2025"
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -9619,10 +9665,6 @@
               "text": "Fracción adicionada DOF 09-12-2013",
               "action": "adicionado",
               "dof_date": "09-12-2013"
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -9694,6 +9736,10 @@
               "dof_date": "31-12-1998"
             },
             {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
+            },
+            {
               "type": "fraccion",
               "ordinal": "V",
               "text": "Cobrar los honorarios que pacte con su cliente por los servicios prestados, incluso en el caso a que se refiere el segundo párrafo de la fracción XIV del artículo 144 de esta Ley."
@@ -9743,10 +9789,6 @@
               "text": "Fracción reformada DOF 19-11-2025",
               "action": "reformado",
               "dof_date": "19-11-2025"
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -9813,6 +9855,10 @@
               "dof_date": "19-11-2025"
             },
             {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
+            },
+            {
               "type": "fraccion",
               "ordinal": "VIII",
               "text": "Cuando se incumpla con las disposiciones que regulen el régimen aduanero que determine, relacionadas con sus obligaciones y responsabilidades."
@@ -9874,10 +9920,6 @@
               "text": "Fracción adicionada DOF 19-11-2025",
               "action": "adicionado",
               "dof_date": "19-11-2025"
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -9944,7 +9986,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+              "text": "LEY ADUANERA Cantidad del inciso actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
             },
             {
               "type": "reform_note",
@@ -9997,10 +10039,6 @@
               "text": "Fracción derogada DOF 09-12-2013",
               "action": "derogado",
               "dof_date": "09-12-2013"
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10059,7 +10097,7 @@
             {
               "type": "inciso",
               "ordinal": "b",
-              "text": "Efectuar los trámites del despacho sin el permiso de las autoridades competentes, sin contar con la asignación del cupo de las mismas o sin cumplir cualquier otra regulación o restricción no arancelaria emitidas conforme a la Ley de Comercio Exterior, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado."
+              "text": "Efectuar los trámites del despacho sin el permiso de las autoridades competentes, sin contar con la asignación del cupo de las mismas o sin cumplir cualquier otra regulación o restricción no arancelaria emitidas conforme a la Ley de Comercio LEY ADUANERA Exterior, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado."
             },
             {
               "type": "reform_note",
@@ -10122,10 +10160,6 @@
               "text": "Encontrarse dentro de los supuestos de cancelación a que se refiere la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita."
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "reform_note",
               "text": "Fracción adicionada DOF 25-06-2018",
               "action": "adicionado",
@@ -10178,7 +10212,7 @@
             {
               "type": "fraccion",
               "ordinal": "XVII",
-              "text": "Efectuar, en más de dos ocasiones en un mismo ejercicio fiscal, los trámites del despacho aduanero de mercancías que no correspondan al programa de exportación autorizado por la Secretaría de Economía y, en su caso, al registro otorgado al importador, en términos de los de la Ley del Impuesto Especial sobre Producción y Servicios y 100-A de esta Ley, así como de las reglas emitidas por el Servicio de Administración Tributaria."
+              "text": "Efectuar, en más de dos ocasiones en un mismo ejercicio fiscal, los trámites del despacho aduanero de mercancías que no correspondan al programa de exportación autorizado por la Secretaría de Economía y, en su caso, al registro otorgado al importador, en términos de los LEY ADUANERA de la Ley del Impuesto Especial sobre Producción y Servicios y 100-A de esta Ley, así como de las reglas emitidas por el Servicio de Administración Tributaria."
             },
             {
               "type": "reform_note",
@@ -10234,7 +10268,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Párrafo con incisos reformado DOF 09-12-2013 LEY ADUANERA Para efectos de lo anterior, la autoridad competente deberá sujetarse al procedimiento referido en el artículo 167 de esta Ley, así como a lo establecido en sus artículos 167-A, 167-B y 167-C."
+              "text": "Párrafo con incisos reformado DOF 09-12-2013 Para efectos de lo anterior, la autoridad competente deberá sujetarse al procedimiento referido en el artículo 167 de esta Ley, así como a lo establecido en sus artículos 167-A, 167-B y 167-C."
             },
             {
               "type": "reform_note",
@@ -10274,7 +10308,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Cuando se trate de las causales de suspensión, de cancelación o de extinción de la patente, una vez que la autoridad aduanera competente para tramitar y resolver estos procedimientos tenga conocimiento de los hechos u omisiones, en atención a la causal que lo origina, los dará a conocer en forma circunstanciada al agente aduanal mediante un acuerdo de inicio del procedimiento respectivo, y le concederá un plazo de diez días hábiles, contados a partir de la fecha en que surta efectos su notificación para que exprese lo que a su derecho convenga y ofrezca pruebas."
+              "text": "LEY ADUANERA Cuando se trate de las causales de suspensión, de cancelación o de extinción de la patente, una vez que la autoridad aduanera competente para tramitar y resolver estos procedimientos tenga conocimiento de los hechos u omisiones, en atención a la causal que lo origina, los dará a conocer en forma circunstanciada al agente aduanal mediante un acuerdo de inicio del procedimiento respectivo, y le concederá un plazo de diez días hábiles, contados a partir de la fecha en que surta efectos su notificación para que exprese lo que a su derecho convenga y ofrezca pruebas."
             },
             {
               "type": "reform_note",
@@ -10306,7 +10340,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Cuando las pruebas documentales no obren en poder del agente aduanal, si éste no hubiere podido obtenerlas a pesar de tratarse de documentos que legalmente se encuentren a su disposición, deberá señalar el archivo o lugar en que se encuentren para que la autoridad aduanera requiera su remisión cuando ésta sea legalmente posible. Para este efecto deberá identificar con toda precisión los documentos y, tratándose de los que pueda tener a su disposición bastará con que acompañe la copia sellada de la solicitud de los mismos. Se entiende que el agente aduanal tiene a su disposición los documentos, cuando legalmente pueda obtener copia autorizada de los originales o de las constancias de éstos."
+              "text": "Cuando las pruebas documentales no obren en poder del agente aduanal, si éste no hubiere podido obtenerlas a pesar de tratarse de documentos que legalmente se encuentren a su disposición, deberá señalar el archivo o lugar en que se encuentren para que la autoridad aduanera requiera su remisión cuando ésta sea legalmente posible. Para este efecto deberá identificar con toda precisión los documentos y, tratándose de los que pueda tener a su disposición bastará con que acompañe la copia sellada de la solicitud de los mismos. Se entiende que el agente aduanal tiene a su disposición los documentos, cuando legalmente pueda obtener copia autorizada de los originales o de las constancias de éstos."
             },
             {
               "type": "paragraph",
@@ -10328,7 +10362,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Las pruebas supervenientes podrán presentarse siempre que no se haya emitido la resolución definitiva."
+              "text": "LEY ADUANERA Las pruebas supervenientes podrán presentarse siempre que no se haya emitido la resolución definitiva."
             },
             {
               "type": "reform_note",
@@ -10360,7 +10394,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA ARTICULO 167-D. La agencia aduanal es la persona moral autorizada por la Secretaría para promover por cuenta ajena el despacho aduanero de mercancías, en los diferentes regímenes aduaneros previstos en esta Ley."
+              "text": "ARTICULO 167-D. La agencia aduanal es la persona moral autorizada por la Secretaría para promover por cuenta ajena el despacho aduanero de mercancías, en los diferentes regímenes aduaneros previstos en esta Ley."
             },
             {
               "type": "reform_note",
@@ -10412,6 +10446,10 @@
               "text": "Vigilar la operación de la sociedad para asegurar el debido cumplimiento de la normatividad que le es aplicable."
             },
             {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
+            },
+            {
               "type": "inciso",
               "ordinal": "b",
               "text": "Mantener los procesos que permitan contar con una debida transparencia en la administración mediante el manejo responsable de la información financiera y la comunicación entre los socios, así como implementar mecanismos para la identificación, administración y control de riesgos."
@@ -10445,10 +10483,6 @@
               "type": "fraccion",
               "ordinal": "VII",
               "text": "Contar con los medios de cómputo y transmisión de datos enlazados con el sistema electrónico aduanero del Servicio de Administración Tributaria, así como llevar un registro simultáneo de las operaciones de comercio exterior."
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10490,7 +10524,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Los mandatarios aduanales, empleados o dependientes autorizados del agente aduanal que integre una agencia aduanal, a partir de la fecha en que la agencia aduanal obtenga la respectiva autorización e inicie sus operaciones o a partir de la incorporación formal del agente aduanal en una agencia aduanal ya constituida, no podrán actuar para realizar operaciones diversas a las que deriven del encargo conferido a la agencia aduanal. En este caso, dichos mandatarios, empleados o dependientes se considerarán mandatarios aduanales, empleados o dependientes según corresponda, de la agencia aduanal, siempre que formen parte de su planta de trabajadores subordinados en términos de la legislación laboral, cumplan con los requisitos que para tal efecto se establecen en la presente Ley y se confirme su carácter conforme al procedimiento que se establezca en las reglas que emita el Servicio de Administración Tributaria. Lo anterior no impide que se integren a la agencia aduanal otros mandatarios, empleados o dependientes conforme a los requisitos previstos en esta Ley y las reglas que se emitan al efecto."
+              "text": "Los mandatarios aduanales, empleados o dependientes autorizados del agente aduanal que integre una agencia aduanal, a partir de la fecha en que la agencia aduanal obtenga la respectiva autorización e inicie sus operaciones o a partir de la incorporación formal del agente aduanal en una agencia aduanal ya constituida, no podrán actuar para realizar operaciones diversas a las que deriven del encargo conferido a la agencia aduanal. En este caso, dichos mandatarios, empleados o dependientes se considerarán mandatarios aduanales, empleados o dependientes según corresponda, de la agencia aduanal, siempre LEY ADUANERA que formen parte de su planta de trabajadores subordinados en términos de la legislación laboral, cumplan con los requisitos que para tal efecto se establecen en la presente Ley y se confirme su carácter conforme al procedimiento que se establezca en las reglas que emita el Servicio de Administración Tributaria. Lo anterior no impide que se integren a la agencia aduanal otros mandatarios, empleados o dependientes conforme a los requisitos previstos en esta Ley y las reglas que se emitan al efecto."
             },
             {
               "type": "paragraph",
@@ -10522,7 +10556,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA La autorización de agencia aduanal tendrá una vigencia igual a la de la patente con mayor vigencia de los agentes aduanales que formen parte de ella y podrá prorrogarse hasta por veinte años más, conforme al mismo procedimiento para su expedición, siempre que al momento de la solicitud al menos uno de los agentes aduanales cuente con una patente vigente, que dicha solicitud se presente durante el último año de vigencia de la autorización y antes de los últimos cuatro meses de la conclusión de su vigencia, y se cumplan los requisitos vigentes previstos para su otorgamiento."
+              "text": "La autorización de agencia aduanal tendrá una vigencia igual a la de la patente con mayor vigencia de los agentes aduanales que formen parte de ella y podrá prorrogarse hasta por veinte años más, conforme al mismo procedimiento para su expedición, siempre que al momento de la solicitud al menos uno de los agentes aduanales cuente con una patente vigente, que dicha solicitud se presente durante el último año de vigencia de la autorización y antes de los últimos cuatro meses de la conclusión de su vigencia, y se cumplan los requisitos vigentes previstos para su otorgamiento."
             },
             {
               "type": "reform_note",
@@ -10562,7 +10596,7 @@
             },
             {
               "type": "paragraph",
-              "text": "El agente aduanal que se integre o constituya una agencia aduanal deberá someterse a los exámenes a los que podrá convocar anualmente de manera general el Servicio de Administración Tributaria conforme a lo previsto en el artículo 162, fracción XIV de esta Ley."
+              "text": "LEY ADUANERA El agente aduanal que se integre o constituya una agencia aduanal deberá someterse a los exámenes a los que podrá convocar anualmente de manera general el Servicio de Administración Tributaria conforme a lo previsto en el artículo 162, fracción XIV de esta Ley."
             },
             {
               "type": "paragraph",
@@ -10591,7 +10625,7 @@
             {
               "type": "fraccion",
               "ordinal": "III",
-              "text": "Dar a conocer a la aduana en que actúe, los nombres de los empleados o dependientes autorizados para auxiliarla en los trámites de todos los actos del despacho aduanero, así como los nombres de los mandatarios aduanales que la representen al promover y tramitar dicho despacho. La agencia aduanal será ilimitadamente responsable por los actos de sus LEY ADUANERA empleados o dependientes autorizados y de sus mandatarios aduanales así como de los agentes aduanales que la integran."
+              "text": "Dar a conocer a la aduana en que actúe, los nombres de los empleados o dependientes autorizados para auxiliarla en los trámites de todos los actos del despacho aduanero, así como los nombres de los mandatarios aduanales que la representen al promover y tramitar dicho despacho. La agencia aduanal será ilimitadamente responsable por los actos de sus empleados o dependientes autorizados y de sus mandatarios aduanales así como de los agentes aduanales que la integran."
             },
             {
               "type": "paragraph",
@@ -10616,6 +10650,10 @@
               "type": "fraccion",
               "ordinal": "VII",
               "text": "Utilizar los candados oficiales o electrónicos en los vehículos y contenedores que transporten las mercancías cuyo despacho aduanero promueva, de conformidad con lo que establezca el Servicio de Administración Tributaria mediante reglas, así como evitar que los candados que adquiera de los importadores o fabricantes autorizados, se utilicen en contenedores o vehículos que transporten mercancías cuyo despacho no hubiere promovido."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10651,10 +10689,6 @@
               "type": "fraccion",
               "ordinal": "II",
               "text": "Se incumpla con lo dispuesto en las fracciones I, II, III, IV, V, IX y X del artículo 167-F de esta Ley, en cuyo caso la inhabilitación aplicará desde el inicio del procedimiento hasta en tanto no se cumpla con el requisito correspondiente."
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10725,7 +10759,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Para efectos de las fracciones I, III y IV del presente artículo, se inhabilitará a la agencia aduanal para operar desde el inicio del procedimiento, hasta por un mes."
+              "text": "LEY ADUANERA Para efectos de las fracciones I, III y IV del presente artículo, se inhabilitará a la agencia aduanal para operar desde el inicio del procedimiento, hasta por un mes."
             },
             {
               "type": "paragraph",
@@ -10756,10 +10790,6 @@
               "text": "ARTICULO 167-H. Son obligaciones de la agencia aduanal:"
             },
             {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
-            },
-            {
               "type": "fraccion",
               "ordinal": "I",
               "text": "Actuar siempre con ese carácter en los trámites o gestiones aduanales y no transmitir bajo cualquier título, el uso o goce de la autorización o de los derechos consignados en la misma, ni permitir el uso de cualesquiera de los derechos consignados en dicha autorización o de la autorización misma, por un tercero para la obtención de un lucro."
@@ -10786,6 +10816,10 @@
               "type": "fraccion",
               "ordinal": "IV",
               "text": "Aceptar las visitas que ordenen y practiquen las autoridades aduaneras, para comprobar el cumplimiento de sus obligaciones."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10829,7 +10863,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Lo anterior, incluye a los empleados o dependientes autorizados de los agentes aduanales que integran la agencia aduanal, en los términos que se hubieren expedido en las autorizaciones correspondientes y siempre que dichas autorizaciones hayan sido confirmadas conforme a lo señalado en el artículo 167-D de esta Ley y siempre que la patente del agente aduanal de la que dependan no se encuentre inhabilitada, suspendida, cancelada o extinguida."
+              "text": "Lo anterior, incluye a los empleados o dependientes autorizados de los agentes aduanales que integran la agencia aduanal, en los términos que se hubieren expedido en las autorizaciones correspondientes y siempre que dichas autorizaciones hayan sido confirmadas conforme a lo señalado en el artículo 167-D de esta Ley y siempre que la patente del agente aduanal de la que dependan no se encuentre inhabilitada, suspendida, cancelada o extinguida."
             },
             {
               "type": "paragraph",
@@ -10854,6 +10888,10 @@
               "type": "fraccion",
               "ordinal": "IV",
               "text": "La relación del personal que será contratado para atender los servicios del despacho, incluso del número de empleados, sin perjuicio de que los mandatarios aduanales deban de cumplir con los requisitos y condiciones previstos en esta Ley para ser autorizados."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10899,10 +10937,6 @@
               "type": "fraccion",
               "ordinal": "III",
               "text": "Deje de ejercer la autorización de la agencia aduanal por más de seis meses, salvo en los casos en que dicha suspensión haya sido autorizada por la autoridad aduanera."
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -10970,7 +11004,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Tratándose de las fracciones I y II, se cancelará la autorización si la irregularidad detectada no es solventada dentro de un plazo no mayor a treinta días, contado a partir del día siguiente a aquel en el que se haya iniciado el respectivo procedimiento."
+              "text": "LEY ADUANERA Tratándose de las fracciones I y II, se cancelará la autorización si la irregularidad detectada no es solventada dentro de un plazo no mayor a treinta días, contado a partir del día siguiente a aquel en el que se haya iniciado el respectivo procedimiento."
             },
             {
               "type": "paragraph",
@@ -10996,7 +11030,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Una vez designados los aspirantes, solo tendrá derecho a que se le otorgue la patente de agente aduanal quien obtenga los mejores resultados en el proceso de evaluación, conforme a las reglas que al efecto emita el Servicio de Administración Tributaria."
+              "text": "Una vez designados los aspirantes, solo tendrá derecho a que se le otorgue la patente de agente aduanal quien obtenga los mejores resultados en el proceso de evaluación, conforme a las reglas que al efecto emita el Servicio de Administración Tributaria."
             },
             {
               "type": "paragraph",
@@ -11022,7 +11056,7 @@
             },
             {
               "type": "paragraph",
-              "text": "El agente aduanal cuya patente sea cancelada o extinguida podrá conservar el carácter de socio inversionista de la agencia aduanal de la que era integrante, para lo cual deberá desincorporar su patente cancelada o extinguida y acreditar dicha situación ante la autoridad aduanera en términos del artículo 167-M, incluso encontrándose impedido para intervenir en las operaciones de comercio exterior encargadas a la agencia aduanal en carácter de empleado, dependiente autorizado o mandatario de la misma."
+              "text": "El agente aduanal cuya patente sea cancelada o extinguida podrá conservar el carácter de socio inversionista de la agencia aduanal de la que era integrante, para lo cual deberá desincorporar su patente cancelada o extinguida y acreditar dicha situación ante la autoridad aduanera en términos del artículo 167-M, incluso encontrándose impedido para intervenir en las operaciones de comercio exterior LEY ADUANERA encargadas a la agencia aduanal en carácter de empleado, dependiente autorizado o mandatario de la misma."
             },
             {
               "type": "paragraph",
@@ -11065,7 +11099,7 @@
           "type": "seccion",
           "id": "titulo-septim.seccion-segunda",
           "heading": "Sección Segunda",
-          "descriptor": "LEY ADUANERA",
+          "descriptor": null,
           "ordinal": "Segunda",
           "content": [
             {
@@ -11154,7 +11188,7 @@
           "content": [
             {
               "type": "paragraph",
-              "text": "Dictaminadores Aduaneros ARTICULO 174. El Servicio de Administración Tributaria otorgará autorización de dictaminador aduanero a las personas que cumplan los siguientes requisitos:"
+              "text": "Dictaminadores Aduaneros LEY ADUANERA ARTICULO 174. El Servicio de Administración Tributaria otorgará autorización de dictaminador aduanero a las personas que cumplan los siguientes requisitos:"
             },
             {
               "type": "reform_note",
@@ -11215,7 +11249,7 @@
             },
             {
               "type": "paragraph",
-              "text": "LEY ADUANERA Dicha autorización podrá prorrogarse por dos años más, sin que se requiera acreditar los exámenes previstos en la fracción VI del presente artículo, siempre que sigan cumpliendo con los requisitos y las condiciones que para su otorgamiento están establecidas en esta Ley y demás disposiciones jurídicas aplicables."
+              "text": "Dicha autorización podrá prorrogarse por dos años más, sin que se requiera acreditar los exámenes previstos en la fracción VI del presente artículo, siempre que sigan cumpliendo con los requisitos y las condiciones que para su otorgamiento están establecidas en esta Ley y demás disposiciones jurídicas aplicables."
             },
             {
               "type": "reform_note",
@@ -11259,7 +11293,7 @@
             },
             {
               "type": "paragraph",
-              "text": "En el caso en que se aplique una sanción como consecuencia de una irregularidad cuya responsabilidad sea exclusiva del dictaminador aduanero, no se fincará ninguna responsabilidad adicional ni se impondrá sanción alguna a la empresa para la cual preste sus servicios dicho dictaminador."
+              "text": "En el caso en que se aplique una sanción como consecuencia de una irregularidad cuya responsabilidad sea exclusiva del dictaminador aduanero, no se fincará ninguna responsabilidad LEY ADUANERA adicional ni se impondrá sanción alguna a la empresa para la cual preste sus servicios dicho dictaminador."
             },
             {
               "type": "paragraph",
@@ -11299,10 +11333,6 @@
               "type": "fraccion",
               "ordinal": "II",
               "text": "Cuando se omita realizar el mantenimiento preventivo y correctivo de la infraestructura o cualquier dispositivo que permita la continuidad de los servicios autorizados, conforme a las disposiciones e instrumentos jurídicos aplicables."
-            },
-            {
-              "type": "paragraph",
-              "text": "LEY ADUANERA"
             },
             {
               "type": "fraccion",
@@ -11350,7 +11380,7 @@
         {
           "type": "fraccion",
           "ordinal": "III",
-          "text": "Cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen importaciones temporales de conformidad con el artículo 108 de esta Ley, de mercancías que no se encuentren amparadas por su programa."
+          "text": "Cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen importaciones temporales LEY ADUANERA de conformidad con el artículo 108 de esta Ley, de mercancías que no se encuentren amparadas por su programa."
         },
         {
           "type": "reform_note",
@@ -11413,10 +11443,6 @@
           "dof_date": "31-12-1998"
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "X",
           "text": "Cuando no se acredite con la documentación aduanal correspondiente la legal estancia o tenencia de las mercancías en el país o que se sometieron a los trámites previstos en esta Ley, para su introducción al territorio nacional o para su salida del mismo. Se considera que se encuentran dentro de este supuesto, las mercancías que se presenten ante el mecanismo de selección automatizado sin pedimento, cuando éste sea exigible, o con un pedimento que no corresponda."
@@ -11453,6 +11479,10 @@
           "type": "fraccion",
           "ordinal": "XIII",
           "text": "Cuando omitan cumplir con las obligaciones establecidas en el artículo 59 de esta Ley, excepto la establecida en la fracción I."
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "reform_note",
@@ -11502,10 +11532,6 @@
           "text": "Se introduzcan o extraigan del país mercancías ocultas o con artificio tal que su naturaleza pueda pasar inadvertida, si su importación o exportación está prohibida o restringida o por la misma deban pagarse los impuestos al comercio exterior."
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "V",
           "text": "Se introduzcan al país mercancías o las extraigan del mismo por lugar no autorizado."
@@ -11537,6 +11563,10 @@
           "text": "Se exhiban para su venta mercancías extranjeras sin estar importadas definitivamente o sujetas al régimen de depósito fiscal, con excepción de las muestras o muestrarios destinados a dar a conocer mercancías que se hubieran importado temporalmente."
         },
         {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "fraccion",
           "ordinal": "X",
           "text": "Las mercancías extranjeras destinadas al régimen de depósito fiscal no arriben en el plazo autorizado al almacén general de depósito o a los locales autorizados."
@@ -11554,13 +11584,13 @@
         {
           "type": "fraccion",
           "ordinal": "XII",
-          "text": "Con motivo del ejercicio de facultades de comprobación, se detecte que quien introduzca al país mercancías bajo un régimen aduanero que le permita la determinación de contribuciones sin su pago, declare en el pedimento o documento aduanero de que se trate, un valor que sea inferior en un 50% o más al valor de transacción de mercancías idénticas o similares, determinado conforme a los artículos 72 y 73 de esta Ley, siempre que con los datos aportados, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se hubiere omitido el pago total o parcial de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias."
+          "text": "Con motivo del ejercicio de facultades de comprobación, se detecte que quien introduzca al país mercancías bajo un régimen aduanero que le permita la determinación de contribuciones sin su pago, declare en el pedimento o documento aduanero de que se trate, un valor que sea inferior en un 20% o más al valor de transacción de mercancías idénticas o similares, determinado conforme a los artículos 72 y 73 de esta Ley, siempre que con los datos aportados, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se hubiere omitido el pago total o parcial de los impuestos al comercio exterior y, en su caso, de las cuotas compensatorias."
         },
         {
           "type": "reform_note",
-          "text": "Fracción adicionada DOF 25-06-2018",
+          "text": "Fracción adicionada DOF 25-06-2018. Reformada DOF 23-10-2026",
           "action": "adicionado",
-          "dof_date": "25-06-2018"
+          "dof_date": "23-10-2026"
         },
         {
           "type": "paragraph",
@@ -11600,7 +11630,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -11656,6 +11686,10 @@
           "text": "Fracción adicionada DOF 31-12-1998",
           "action": "adicionado",
           "dof_date": "31-12-1998"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -11719,7 +11753,7 @@
         {
           "type": "fraccion",
           "ordinal": "XIII",
-          "text": "Multa de $800,000.00 a $1,000,000.00, cuando la empresa de mensajería y paquetería autorizada no cumpla con las obligaciones que establezca el Servicio de Administración LEY ADUANERA Tributaria mediante reglas para realizar el procedimiento simplificado a que se refiere el artículo 88 bis de esta Ley."
+          "text": "Multa de $800,000.00 a $1,000,000.00, cuando la empresa de mensajería y paquetería autorizada no cumpla con las obligaciones que establezca el Servicio de Administración Tributaria mediante reglas para realizar el procedimiento simplificado a que se refiere el artículo 88 bis de esta Ley."
         },
         {
           "type": "reform_note",
@@ -11756,7 +11790,7 @@
         },
         {
           "type": "paragraph",
-          "text": "ARTICULO 180-A. Cometen la infracción de uso indebido de funciones dentro del recinto fiscal, quienes realicen cualquier diligencia o actuación dentro de los recintos fiscales o fiscalizados, sin autorización expresa de las autoridades aduaneras."
+          "text": "LEY ADUANERA ARTICULO 180-A. Cometen la infracción de uso indebido de funciones dentro del recinto fiscal, quienes realicen cualquier diligencia o actuación dentro de los recintos fiscales o fiscalizados, sin autorización expresa de las autoridades aduaneras."
         },
         {
           "type": "reform_note",
@@ -11803,10 +11837,6 @@
           "text": "Las enajenen o permitan que las usen personas diferentes del beneficiario."
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "inciso",
           "ordinal": "d",
           "text": "Enajenen o adquieran vehículos importados o internados temporalmente; así como faciliten su uso a terceros no autorizados."
@@ -11839,7 +11869,7 @@
         },
         {
           "type": "paragraph",
-          "text": "lV. Retiren las mercancías del recinto fiscalizado autorizado para operar el régimen de elaboración, transformación o reparación con una finalidad distinta de su exportación o retorno al extranjero."
+          "text": "LEY ADUANERA lV. Retiren las mercancías del recinto fiscalizado autorizado para operar el régimen de elaboración, transformación o reparación con una finalidad distinta de su exportación o retorno al extranjero."
         },
         {
           "type": "fraccion",
@@ -11896,7 +11926,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Multa equivalente del 30% al 50% del impuesto general de importación que habría tenido que cubrirse si la importación fuera definitiva o del 15% al 30% del valor comercial de las mercancías cuando estén exentas, en los casos a que se refiere la fracción I, incisos d) y e) y la fracción III. Tratándose de yates y veleros turísticos la multa será del 10% al 15% del valor comercial."
+          "text": "Multa equivalente del 30% al 50% del impuesto general de importación que habría tenido que cubrirse si la importación fuera definitiva o del 15% al 30% del valor comercial de las mercancías cuando estén exentas, en los casos a que se refiere la fracción I, incisos d) y e) y la fracción III. Tratándose de yates y veleros turísticos la multa será del 10% al 15% del valor comercial."
         },
         {
           "type": "reform_note",
@@ -11916,7 +11946,7 @@
         {
           "type": "fraccion",
           "ordinal": "III",
-          "text": "Multa equivalente a la señalada por el artículo 178, fracciones I, II, III o IV, según se trate, o del 30% al 50% del valor comercial de las mercancías cuando estén exentas, inclusive cuando se aplique un trato arancelario preferencial de conformidad con algún tratado o acuerdo internacional de los que México sea Parte, o cuando ya se haya pagado el impuesto general de importación en importaciones temporales, si la omisión en el retorno de las mercancías importadas o internadas temporalmente es descubierta por la autoridad."
+          "text": "Multa equivalente a la señalada por el artículo 178, fracciones I, II, III o IV, según se trate, o del 30% al 50% del valor comercial de las mercancías cuando estén exentas, inclusive cuando se aplique un trato arancelario preferencial de conformidad con algún tratado o acuerdo internacional de los que México sea Parte, o cuando ya se haya pagado el impuesto LEY ADUANERA general de importación en importaciones temporales, si la omisión en el retorno de las mercancías importadas o internadas temporalmente es descubierta por la autoridad."
         },
         {
           "type": "reform_note",
@@ -11982,10 +12012,6 @@
           "dof_date": "25-06-2018"
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "III",
           "text": "En los casos previstos en el artículo 176, fracciones III, V, VI, VIII y X de esta Ley, salvo que en este último caso, se demuestre que el pago correspondiente se efectuó con anterioridad a la presentación de las mercancías, o cuando se trate de los excedentes o sobrantes detectados a maquiladoras de mercancía registrada en su programa, a que se refiere el artículo 153, último párrafo de esta Ley."
@@ -12016,6 +12042,10 @@
           "type": "fraccion",
           "ordinal": "VI",
           "text": "En los casos a que se refiere el artículo 182, fracciones I, incisos d) y e), III, excepto yates y veleros turísticos y IV de esta Ley."
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -12079,10 +12109,6 @@
           "dof_date": "31-12-1998"
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "IV",
           "text": "Omitan transmitir o presentar, o lo hagan extemporáneamente, la información que compruebe el cumplimiento de las obligaciones en materia de regulaciones y restricciones no arancelarias, cuando hayan obtenido la misma antes de la transmisión o presentación del pedimento. Los interesados deberán transmitir o presentar un pedimento de rectificación, en términos de los artículos 36 y 36-A de esta Ley, anexando en documento electrónico o digital, la información que compruebe el cumplimiento de las regulaciones y restricciones no arancelarias."
@@ -12105,7 +12131,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Tratándose de lo dispuesto en los artículos 36, 37-A y 39 de la Ley, consignen en el dispositivo tecnológico o medio electrónico, información distinta a la requerida, o a la declarada en el pedimento o en el aviso consolidado. La falta de algún dato en dicho dispositivo o medio, no se considerará como información distinta, siempre que la información transmitida al sistema electrónico aduanero sea igual a la consignada en el pedimento o aviso consolidado."
+          "text": "LEY ADUANERA Tratándose de lo dispuesto en los artículos 36, 37-A y 39 de la Ley, consignen en el dispositivo tecnológico o medio electrónico, información distinta a la requerida, o a la declarada en el pedimento o en el aviso consolidado. La falta de algún dato en dicho dispositivo o medio, no se considerará como información distinta, siempre que la información transmitida al sistema electrónico aduanero sea igual a la consignada en el pedimento o aviso consolidado."
         },
         {
           "type": "reform_note",
@@ -12173,10 +12199,6 @@
           "dof_date": "30-12-2002"
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "X",
           "text": "Omitan dar el aviso a que se refiere el segundo párrafo del artículo 7o. de esta Ley."
@@ -12224,6 +12246,10 @@
           "text": "Fracción adicionada DOF 31-12-1998. Reformada DOF 01-01-2002",
           "action": "adicionado",
           "dof_date": "01-01-2002"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -12284,10 +12310,6 @@
           "text": "Transmitir información incompleta o con datos inexactos, en cuanto a la descripción de la mercancía e identificación individual, considerando la mercancía que se presente a despacho."
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "III",
           "text": "Transmitir información relacionada con la transportación de la mercancía, incompleta o con datos inexactos, en cuanto a su descripción e identificación individual y número de contenedor, considerando la mercancía y contenedor presentado a despacho."
@@ -12338,7 +12360,7 @@
         },
         {
           "type": "paragraph",
-          "text": "ARTICULO 184-C. El agente aduanal e importador serán suspendidos para operar en el sistema electrónico aduanero para el despacho de mercancías, hasta por un mes calendario, cuando las autoridades aduaneras, en ejercicio de sus facultades, detecten que en el pedimento se declaró con inexactitud el número de identificación comercial que corresponda a las mercancías, siempre que dicha omisión implique la falta de presentación del documento en el que conste el depósito efectuado mediante cuenta aduanera de garantía, tratándose de la importación definitiva de mercancía sujeta a precios estimados, o bien, que el documento anexo al pedimento en el que conste el depósito efectuado mediante cuenta aduanera de garantía resulte insuficiente."
+          "text": "ARTICULO 184-C. El agente aduanal e importador serán suspendidos para operar en el sistema electrónico aduanero para el despacho de mercancías, hasta por un mes calendario, cuando las autoridades aduaneras, en ejercicio de sus facultades, detecten que en el pedimento se declaró con inexactitud el número de identificación comercial que corresponda a las mercancías, siempre que dicha LEY ADUANERA omisión implique la falta de presentación del documento en el que conste el depósito efectuado mediante cuenta aduanera de garantía, tratándose de la importación definitiva de mercancía sujeta a precios estimados, o bien, que el documento anexo al pedimento en el que conste el depósito efectuado mediante cuenta aduanera de garantía resulte insuficiente."
         },
         {
           "type": "paragraph",
@@ -12381,27 +12403,33 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA"
+          "text": "Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías."
         },
         {
           "type": "reform_note",
-          "text": "Fracción reformada DOF 30-12-2002, 09-12-2013",
+          "text": "Párrafo adicionado DOF 23-10-2026",
+          "action": "adicionado",
+          "dof_date": "23-10-2026"
+        },
+        {
+          "type": "reform_note",
+          "text": "Fracción reformada DOF 30-12-2002, 09-12-2013, 19-11-2025",
           "action": "reformado",
           "dof_date": "30-12-2002"
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 27-01-2017, 22-12-2017, 24-12-2018, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024"
-        },
-        {
-          "type": "reform_note",
-          "text": "Fracción reformada DOF 19-11-2025",
-          "action": "reformado",
-          "dof_date": "19-11-2025"
+          "text": "lI. Multa de $2,640.00 a $3,750.00 a la señalada en la fracción III, por cada documento."
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 27-12-2025 lI. Multa de $2,640.00 a $3,750.00 a la señalada en la fracción III, por cada documento."
+          "text": "Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías."
+        },
+        {
+          "type": "reform_note",
+          "text": "Párrafo adicionado DOF 23-10-2026",
+          "action": "adicionado",
+          "dof_date": "23-10-2026"
         },
         {
           "type": "reform_note",
@@ -12411,7 +12439,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Reforma DOF 09-12-2013: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-01-2002) Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "Reforma DOF 09-12-2013: Derogó de la fracción el entonces párrafo segundo (antes adicionado DOF 01-01-2002)"
         },
         {
           "type": "fraccion",
@@ -12419,14 +12447,24 @@
           "text": "Multa de $4,520.00 a $7,560.00 tratándose de la fracción IV."
         },
         {
+          "type": "paragraph",
+          "text": "Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 Tratándose de hidrocarburos y petrolíferos, se aplicará una multa del 50% al 100% del valor comercial de las mercancías."
+        },
+        {
+          "type": "reform_note",
+          "text": "Párrafo adicionado DOF 23-10-2026",
+          "action": "adicionado",
+          "dof_date": "23-10-2026"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
+        },
+        {
           "type": "reform_note",
           "text": "Fracción reformada DOF 31-12-1998, 31-12-2000",
           "action": "reformado",
           "dof_date": "31-12-1998"
-        },
-        {
-          "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -12515,7 +12553,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -12545,7 +12583,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -12620,10 +12658,6 @@
           "text": "Los remitentes que no anoten en las envolturas de los envíos postales el aviso de que contienen mercancías de exportación o cuando sean mercancías de procedencia extranjera que envíen de la franja o región fronteriza al resto del país."
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "IV",
           "text": "Los capitanes, pilotos, conductores, propietarios de medios de transporte y empresas porteadoras o sus representantes que no cumplan con la obligación prevista en las fracciones I, V y VIII del artículo 20 de esta Ley."
@@ -12643,6 +12677,10 @@
           "type": "fraccion",
           "ordinal": "VI",
           "text": "Los almacenes generales de depósito y recintos fiscalizados estratégicos que permitan el retiro de las mercancías sujetas al régimen de depósito fiscal y recinto fiscalizado estratégico, según corresponda, sin cumplir con las formalidades para su retorno al extranjero o sin que se hayan pagado las contribuciones y, en su caso, cuotas compensatorias causadas con motivo de su importación o exportación definitivas."
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "reform_note",
@@ -12719,10 +12757,6 @@
           "dof_date": "31-12-1998"
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "fraccion",
           "ordinal": "XV",
           "text": "Los establecimientos autorizados a que se refiere el artículo 121 de esta Ley, que enajenen mercancías a personas distintas de los pasajeros que salgan del país directamente al extranjero."
@@ -12748,6 +12782,10 @@
           "text": "Fracción adicionada DOF 31-12-1998. Reformada DOF 09-12-2013, 25-06-2018",
           "action": "adicionado",
           "dof_date": "09-12-2013"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -12836,7 +12874,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -12871,7 +12909,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -12964,10 +13002,6 @@
           "text": "Multa equivalente del 250% al 300% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 250% al 300% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días."
         },
         {
-          "type": "paragraph",
-          "text": "LEY ADUANERA"
-        },
-        {
           "type": "reform_note",
           "text": "Fracción adicionada DOF 30-12-2002. Reformada DOF 19-11-2025",
           "action": "adicionado",
@@ -13001,7 +13035,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones."
+          "text": "Multa de la fracción actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 LEY ADUANERA Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones."
         },
         {
           "type": "reform_note",
@@ -13052,7 +13086,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA ARTICULO 191. Se aplicarán las siguientes sanciones a quien cometa las infracciones establecidas en el artículo 190 de esta Ley: l. Multa de $30,280.00 a $45,420.00, tratándose de las señaladas en las fracciones l y Il."
+          "text": "ARTICULO 191. Se aplicarán las siguientes sanciones a quien cometa las infracciones establecidas en el artículo 190 de esta Ley: l. Multa de $30,280.00 a $45,420.00, tratándose de las señaladas en las fracciones l y Il."
         },
         {
           "type": "paragraph",
@@ -13069,7 +13103,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
+          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025"
         },
         {
           "type": "fraccion",
@@ -13113,7 +13147,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa."
+          "text": "Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014, 22-12-2017, 24-12-2020, 24-12-2021, 27-12-2022, 28-12-2023, 30-12-2024, 27-12-2025 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa."
         },
         {
           "type": "paragraph",
@@ -13127,7 +13161,7 @@
         },
         {
           "type": "paragraph",
-          "text": "ARTICULO 195. Tratándose de infracciones derivadas de la actuación del agente aduanal o de la agencia aduanal, en términos del artículo 54 de esta Ley, la multa será a cargo de los mismos."
+          "text": "LEY ADUANERA ARTICULO 195. Tratándose de infracciones derivadas de la actuación del agente aduanal o de la agencia aduanal, en términos del artículo 54 de esta Ley, la multa será a cargo de los mismos."
         },
         {
           "type": "reform_note",
@@ -13178,7 +13212,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA ARTICULO 199. Las sanciones establecidas en esta Ley se disminuirán en los siguientes supuestos:"
+          "text": "ARTICULO 199. Las sanciones establecidas en esta Ley se disminuirán en los siguientes supuestos:"
         },
         {
           "type": "fraccion",
@@ -13190,6 +13224,10 @@
           "text": "Fracción reformada DOF 19-11-2025",
           "action": "reformado",
           "dof_date": "19-11-2025"
+        },
+        {
+          "type": "paragraph",
+          "text": "LEY ADUANERA"
         },
         {
           "type": "fraccion",
@@ -13265,7 +13303,7 @@
         },
         {
           "type": "paragraph",
-          "text": "ARTICULO 202. Los agentes aduanales, las agencias aduanales, los transportistas y demás personas relacionadas con el comercio exterior, podrán constituir fondos en cada aduana, cuyo fin sea el mantenimiento, reparación o ampliación de las instalaciones de las propias aduanas, en los términos que LEY ADUANERA establezca el Servicio de Administración Tributaria mediante reglas. El patrimonio de dichos fondos se integrará con las aportaciones que efectúen las personas antes mencionadas, así como por las cantidades que aporten las personas que hubieran cometido daños en las instalaciones o equipos que se utilicen en la operación aduanera o con las cantidades que aporten las personas a las que se les impongan multas y que opten por aportar cantidades equivalentes a las multas impuestas en los términos de los artículos 181, 191 y 193 de esta Ley."
+          "text": "ARTICULO 202. Los agentes aduanales, las agencias aduanales, los transportistas y demás personas relacionadas con el comercio exterior, podrán constituir fondos en cada aduana, cuyo fin sea el mantenimiento, reparación o ampliación de las instalaciones de las propias aduanas, en los términos que establezca el Servicio de Administración Tributaria mediante reglas. El patrimonio de dichos fondos se integrará con las aportaciones que efectúen las personas antes mencionadas, así como por las cantidades que aporten las personas que hubieran cometido daños en las instalaciones o equipos que se utilicen en la operación aduanera o con las cantidades que aporten las personas a las que se les impongan multas y que opten por aportar cantidades equivalentes a las multas impuestas en los términos de los artículos 181, 191 y 193 de esta Ley."
         },
         {
           "type": "reform_note",
@@ -13285,7 +13323,7 @@
       "content": [
         {
           "type": "paragraph",
-          "text": "Recursos administrativos Capítulo Unico ARTICULO 203.- En contra de todas las resoluciones definitivas que dicten las autoridades aduaneras procederá el recurso de revocación establecido en el Código Fiscal de la Federación."
+          "text": "Recursos administrativos Capítulo Unico LEY ADUANERA ARTICULO 203.- En contra de todas las resoluciones definitivas que dicten las autoridades aduaneras procederá el recurso de revocación establecido en el Código Fiscal de la Federación."
         },
         {
           "type": "reform_note",
@@ -13334,7 +13372,7 @@
         },
         {
           "type": "paragraph",
-          "text": "LEY ADUANERA Cuarto. A partir de que entre en vigor esta Ley quedan sin efectos las disposiciones administrativas, resoluciones, consultas, interpretaciones, autorizaciones o permisos de carácter general o que se hubieran otorgado a título particular que contravengan o se opongan a lo preceptuado en esta Ley."
+          "text": "Cuarto. A partir de que entre en vigor esta Ley quedan sin efectos las disposiciones administrativas, resoluciones, consultas, interpretaciones, autorizaciones o permisos de carácter general o que se hubieran otorgado a título particular que contravengan o se opongan a lo preceptuado en esta Ley."
         },
         {
           "type": "paragraph",
@@ -13346,7 +13384,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Séptimo. Las personas que tengan autorización para actuar como dictaminadores aduaneros, vigente al 1o. de abril de 1996, deberán cumplir los requisitos establecidos en el artículo 174 de esta Ley para continuar operando, en un plazo que no excederá del 31 de diciembre de 1996."
+          "text": "LEY ADUANERA Séptimo. Las personas que tengan autorización para actuar como dictaminadores aduaneros, vigente al 1o. de abril de 1996, deberán cumplir los requisitos establecidos en el artículo 174 de esta Ley para continuar operando, en un plazo que no excederá del 31 de diciembre de 1996."
         },
         {
           "type": "paragraph",
@@ -16948,7 +16986,7 @@
                 ]
               ],
               "source_method": "text",
-              "source_page": 219
+              "source_page": 220
             },
             {
               "type": "paragraph",
@@ -17112,7 +17150,7 @@
                 ]
               ],
               "source_method": "text",
-              "source_page": 220
+              "source_page": 221
             },
             {
               "type": "paragraph",
@@ -17125,6 +17163,96 @@
             {
               "type": "paragraph",
               "text": "Ciudad de México, a 17 de diciembre de 2025.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, firma el Administrador General Jurídico, Lic. Ricardo Carrasco Varona.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "LEY ADUANERA DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 23 de octubre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-unic",
+          "heading": "Artículo Único",
+          "descriptor": null,
+          "ordinal": "Artículo Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se reforman los artículos 151, párrafo primero, fracción VII; 153, párrafo segundo; 154, párrafo segundo, y 177, fracción XII, y se adicionan a los artículos 144, fracción XII, un párrafo"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "segundo",
+          "descriptor": null,
+          "ordinal": "segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": ", y al 185, fracciones I, un párrafo segundo, II, un párrafo segundo y III, un párrafo segundo, de la Ley Aduanera, para quedar como sigue: …….."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el 1 de enero de 2027."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Lo dispuesto en el artículo 151, fracción VII del presente Decreto, será aplicable a las mercancías y conforme al procedimiento que se determinen en las disposiciones que para tal efecto emitan las autoridades aduaneras competentes."
+            },
+            {
+              "type": "paragraph",
+              "text": "Tratándose de mercancías distintas a las señaladas en el párrafo anterior, las autoridades aduaneras competentes, mediante las disposiciones que para tal efecto emitan, podrán determinar el porcentaje del valor declarado en el pedimento respecto del valor de transacción de mercancías idénticas o similares determinado conforme los artículos 72 y 73 de esta Ley, que deberá considerarse para llevar a cabo el embargo precautorio de dichas mercancías."
+            },
+            {
+              "type": "paragraph",
+              "text": "Las disposiciones a que se refiere el presente artículo deberán publicarse en el Diario Oficial de la Federación a más tardar el 31 de diciembre de 2026."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 13 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen."
+            },
+            {
+              "type": "paragraph",
+              "text": "Higinio Martínez Miranda, Presidente.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. Alejandra Berenice Arias Trevilla, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de octubre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []

@@ -5,7 +5,7 @@
 
 ---
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2022 TEXTO VIGENTE Fracciones arancelarias de la Tarifa de la Ley modificadas por Decreto DOF 23-04-2026 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
+Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2022 TEXTO VIGENTE Fracciones arancelarias de la Tarifa de la Ley modificadas por Decreto DOF 13-10-2026 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 ANDRÉS MANUEL LÓPEZ OBRADOR, Presidente de los Estados Unidos Mexicanos, a sus habitantes sabed:
 Que el Honorable Congreso de la Unión, se ha servido dirigirme el siguiente DECRETO "EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 SE EXPIDE LA
@@ -22426,11 +22426,11 @@ g) las demás operaciones que en opinión de la Comisión de Comercio Exterior m
 | 9802.00.38 | Mercancías al amparo de la autorización a que se refiere la Regla 8ª de las Complementarias, para la interpretación y aplicación de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación (TIGIE), conforme a los criterios que establezca la Secretaría de Economía, clasificadas en la partida arancelaria 40.04. | Kg | Ex. | Ex. |
 | 98.03 | Material de ensamble para la fabricación de automóviles, camiones, autobuses integrales o tractocamiones. |  |  |  |
 | 9803.00 | Material de ensamble para la fabricación de automóviles, camiones, autobuses integrales o tractocamiones. |  |  |  |
-| 9803.00.01 | Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía. | Kg | 10 | Ex. |
-| 9803.00.02 | Partes y componentes para el ensamble de camiones, autobuses integrales y tracto-camiones cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la | Kg | 10 | Ex. |
+| 9803.00.01 | Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía. Arancel modificado con vigencia temporal DOF 13-10-2026 (antes Imp. 10) | Kg | Ex. | Ex. |
+| 9803.00.02 | Partes y componentes para el ensamble de camiones, autobuses integrales y tracto-camiones cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a | Kg | 10 | Ex. |
 
 
-|  | Secretaría de Economía. |  |  |  |
+|  | los lineamientos que establezca la Secretaría de Economía. |  |  |  |
 | --- | --- | --- | --- | --- |
 | 98.04 | Importaciones o exportaciones de equipajes de pasajeros o menajes de casa. |  |  |  |
 | 9804.00 | Importaciones o exportaciones de equipajes de pasajeros o menajes de casa. |  |  |  |
@@ -22443,20 +22443,20 @@ g) las demás operaciones que en opinión de la Comisión de Comercio Exterior m
 | 9806.00 | Importaciones o exportaciones de materiales y equipos sujetos a tratamiento especial. |  |  |  |
 | 9806.00.01 | Mercancías importadas por un organismo de certificación en cantidad no mayor a 3 unidades, o el número de muestras que determine la Norma Mexicana NMX-Z12 o, en su caso, el número de muestras determinado por la Norma Oficial Mexicana correspondiente, destinadas exclusivamente a obtener la certificación del cumplimiento de una Norma Oficial Mexicana. | Pza | Ex. | Ex. |
 | 9806.00.02 | Equipos anticontaminantes y sus partes, cuando las empresas se ajusten a los lineamientos establecidos por las Secretarías de Medio Ambiente y Recursos Naturales, y de Economía. | Pza | Ex. | Ex. |
-| 9806.00.03 | Maquinaria, equipo, instrumentos, materiales, animales, plantas y demás artículos para investigación o desarrollos tecnológicos, cuando los centros públicos de investigación, universidades públicas y privadas, instituciones de investigación científica y tecnológica, personas físicas y morales, inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas, se sujeten a los lineamientos establecidos por la Secretaría de Economía y el Consejo | Kg | Ex. | Ex. |
+| 9806.00.03 | Maquinaria, equipo, instrumentos, materiales, animales, plantas y demás artículos para investigación o desarrollos tecnológicos, cuando los centros públicos de investigación, universidades públicas y privadas, instituciones de investigación científica y tecnológica, personas físicas y morales, inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas, se sujeten a los lineamientos establecidos por la | Kg | Ex. | Ex. |
 
 
-|  | Nacional de Ciencia y Tecnología. |  |  |  |
+|  | Secretaría de Economía y el Consejo Nacional de Ciencia y Tecnología. |  |  |  |
 | --- | --- | --- | --- | --- |
 | 9806.00.04 | Equipos y artículos reconocibles como destinados exclusivamente a compensar una disfunción corporal de personas con discapacidad, excepto lo comprendido en las fracciones arancelarias 8713.10.01 y 8713.90.99, y excepto los vehículos del Capítulo 87. | Pza | Ex. | Ex. |
 | 9806.00.05 | Mercancías destinadas a la reparación o mantenimiento de naves aéreas o aeropartes. | Kg | Ex. | Ex. |
 | 9806.00.06 | Mercancías, insumos, partes y componentes para el submontaje, montaje o producción de aeronaves o aeropartes destinadas a usos en materia de aviación civil, cuando las empresas cuenten con la aprobación de producción de productos aeronáuticos y sus artículos, en cualquiera de sus tipos, emitida por la Secretaría de Infraestructura, Comunicaciones y Transportes a través de la Agencia Federal de Aviación Civil. Descripción modificada DOF 18-11-2022 | Kg | Ex. | Ex. |
 | 9806.00.07 | Archivos (expedientes) conteniendo, entre otros, diagnósticos médicos, radiografías, fluorangiografías, resultados de laboratorio, electrocardiogramas. | Kg | Ex. | Ex. |
 | 9806.00.08 | Mercancías destinadas a procesos tales como reparación, reacondicionamiento o remanufactura, cuando las empresas cuenten con registro otorgado conforme a los lineamientos establecidos por la Secretaría de Economía. | Kg | Ex. | Ex. |
-| 9806.00.09 | Insumos, materias primas, materiales auxiliares, envases y empaques que no estén sujetos al cumplimiento de regulaciones y restricciones no arancelarias en materia de sanidad animal y vegetal, salud pública, medio ambiente y seguridad nacional, que se destinen al régimen de recinto fiscalizado estratégico, por parte de las personas autorizadas para operar el régimen. Las mercancías objeto de almacenaje, consolidación de carga, así como las resultantes de los procesos de elaboración, transformación o reparación en el recinto fiscalizado estratégico, cuando se extraigan del recinto deberán ser clasificadas en términos de la Tarifa de esta Ley y cumplir, en su caso, con las | Kg | Ex. | Ex. |
+| 9806.00.09 | Insumos, materias primas, materiales auxiliares, envases y empaques que no estén sujetos al cumplimiento de regulaciones y restricciones no arancelarias en materia de sanidad animal y vegetal, salud pública, medio ambiente y seguridad nacional, que se destinen al régimen de recinto fiscalizado estratégico, por parte de las personas autorizadas para operar el régimen. Las mercancías objeto de almacenaje, consolidación de carga, así como las resultantes de los procesos de elaboración, transformación o reparación en el recinto fiscalizado estratégico, cuando se extraigan del recinto deberán ser clasificadas en términos de la Tarifa | Kg | Ex. | Ex. |
 
 
-|  | regulaciones y restricciones no arancelarias que correspondan a esas mercancías, en los términos de las disposiciones que resulten aplicables. |  |  |  |
+|  | de esta Ley y cumplir, en su caso, con las regulaciones y restricciones no arancelarias que correspondan a esas mercancías, en los términos de las disposiciones que resulten aplicables. |  |  |  |
 | --- | --- | --- | --- | --- |
 | 9806.00.10 | Maquinaria y equipo, que no estén sujetas al cumplimiento de regulaciones y restricciones no arancelarias en materia de sanidad animal y vegetal, salud pública, medio ambiente y seguridad nacional, que se destinen al régimen de recinto fiscalizado estratégico, por parte de personas autorizadas para operar el régimen. Cuando las mercancías se extraigan del recinto deberán ser clasificadas en términos de la Tarifa de esta Ley y cumplir, en su caso, con las regulaciones y restricciones no arancelarias que correspondan a esas mercancías, en los términos de las disposiciones que resulten aplicables. | Kg | Ex. | Ex. |
 | 98.07 | Las demás operaciones especiales. |  |  |  |
@@ -22881,3 +22881,19 @@ Publicado en el Diario Oficial de la Federación el 23 de abril de 2026
 
 **Único.-** El presente decreto entra en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 23 de abril de 2026.Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica.
+DECRETO por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación.
+Publicado en el Diario Oficial de la Federación el 13 de octubre de 2026
+
+### Artículo Único
+Se modifica temporalmente el arancel a la importación de la fracción arancelaria de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación, publicada en el Diario Oficial de la Federación el 7 de junio de 2022 y sus modificaciones posteriores, para quedar como sigue:
+
+| CÓDIGO | DESCRIPCIÓN | UNIDAD | CUOTA (ARANCEL) |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | IMPUESTO DE IMP. | IMPUESTO DE EXP. |
+| 9803.00.01 | Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía. | Kg | Ex. | Ex. |
+
+
+## TRANSITORIO
+
+**ÚNICO.-** El presente decreto entra en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y tendrá una vigencia de cinco años contados a partir de su entrada en vigor.
+Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 09 de octubre de 2026.Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica.

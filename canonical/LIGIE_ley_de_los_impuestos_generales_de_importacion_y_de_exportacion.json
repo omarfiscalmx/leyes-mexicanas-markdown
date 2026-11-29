@@ -3,18 +3,18 @@
   "id": "LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion",
   "abbreviation": "LIGIE",
   "name": "LEY de los Impuestos Generales de Importación y de Exportación",
-  "catalog_number": "078",
+  "catalog_number": "079",
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf",
     "pdf_filename_origen": "LIGIE_2022.pdf",
     "dof_publication": "DOF07/06/2022 Nueva modificación",
-    "last_reform": "DOF 23/04/2026",
-    "captured_at": "2026-06-25T15:02:37.000024+00:00"
+    "last_reform": "DOF 13/10/2026",
+    "captured_at": "2026-11-29T04:14:12.477506+00:00"
   },
   "preamble": [
     {
       "type": "paragraph",
-      "text": "Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2022 TEXTO VIGENTE Fracciones arancelarias de la Tarifa de la Ley modificadas por Decreto DOF 23-04-2026 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República."
+      "text": "Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2022 TEXTO VIGENTE Fracciones arancelarias de la Tarifa de la Ley modificadas por Decreto DOF 13-10-2026 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República."
     },
     {
       "type": "paragraph",
@@ -157901,14 +157901,14 @@
             ],
             [
               "9803.00.01",
-              "Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía.",
+              "Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía. Arancel modificado con vigencia temporal DOF 13-10-2026 (antes Imp. 10)",
               "Kg",
-              "10",
+              "Ex.",
               "Ex."
             ],
             [
               "9803.00.02",
-              "Partes y componentes para el ensamble de camiones, autobuses integrales y tracto-camiones cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la",
+              "Partes y componentes para el ensamble de camiones, autobuses integrales y tracto-camiones cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a",
               "Kg",
               "10",
               "Ex."
@@ -157922,7 +157922,7 @@
           "title": null,
           "headers": [
             "",
-            "Secretaría de Economía.",
+            "los lineamientos que establezca la Secretaría de Economía.",
             "",
             "",
             ""
@@ -158007,7 +158007,7 @@
             ],
             [
               "9806.00.03",
-              "Maquinaria, equipo, instrumentos, materiales, animales, plantas y demás artículos para investigación o desarrollos tecnológicos, cuando los centros públicos de investigación, universidades públicas y privadas, instituciones de investigación científica y tecnológica, personas físicas y morales, inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas, se sujeten a los lineamientos establecidos por la Secretaría de Economía y el Consejo",
+              "Maquinaria, equipo, instrumentos, materiales, animales, plantas y demás artículos para investigación o desarrollos tecnológicos, cuando los centros públicos de investigación, universidades públicas y privadas, instituciones de investigación científica y tecnológica, personas físicas y morales, inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas, se sujeten a los lineamientos establecidos por la",
               "Kg",
               "Ex.",
               "Ex."
@@ -158021,7 +158021,7 @@
           "title": null,
           "headers": [
             "",
-            "Nacional de Ciencia y Tecnología.",
+            "Secretaría de Economía y el Consejo Nacional de Ciencia y Tecnología.",
             "",
             "",
             ""
@@ -158064,7 +158064,7 @@
             ],
             [
               "9806.00.09",
-              "Insumos, materias primas, materiales auxiliares, envases y empaques que no estén sujetos al cumplimiento de regulaciones y restricciones no arancelarias en materia de sanidad animal y vegetal, salud pública, medio ambiente y seguridad nacional, que se destinen al régimen de recinto fiscalizado estratégico, por parte de las personas autorizadas para operar el régimen. Las mercancías objeto de almacenaje, consolidación de carga, así como las resultantes de los procesos de elaboración, transformación o reparación en el recinto fiscalizado estratégico, cuando se extraigan del recinto deberán ser clasificadas en términos de la Tarifa de esta Ley y cumplir, en su caso, con las",
+              "Insumos, materias primas, materiales auxiliares, envases y empaques que no estén sujetos al cumplimiento de regulaciones y restricciones no arancelarias en materia de sanidad animal y vegetal, salud pública, medio ambiente y seguridad nacional, que se destinen al régimen de recinto fiscalizado estratégico, por parte de las personas autorizadas para operar el régimen. Las mercancías objeto de almacenaje, consolidación de carga, así como las resultantes de los procesos de elaboración, transformación o reparación en el recinto fiscalizado estratégico, cuando se extraigan del recinto deberán ser clasificadas en términos de la Tarifa",
               "Kg",
               "Ex.",
               "Ex."
@@ -158078,7 +158078,7 @@
           "title": null,
           "headers": [
             "",
-            "regulaciones y restricciones no arancelarias que correspondan a esas mercancías, en los términos de las disposiciones que resulten aplicables.",
+            "de esta Ley y cumplir, en su caso, con las regulaciones y restricciones no arancelarias que correspondan a esas mercancías, en los términos de las disposiciones que resulten aplicables.",
             "",
             "",
             ""
@@ -160313,6 +160313,85 @@
             {
               "type": "paragraph",
               "text": "Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 23 de abril de 2026.Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se modifica la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 13 de octubre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-unic",
+          "heading": "Artículo Único",
+          "descriptor": null,
+          "ordinal": "Artículo Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se modifica temporalmente el arancel a la importación de la fracción arancelaria de la Tarifa de la Ley de los Impuestos Generales de Importación y de Exportación, publicada en el Diario Oficial de la Federación el 7 de junio de 2022 y sus modificaciones posteriores, para quedar como sigue:"
+            },
+            {
+              "type": "table",
+              "title": null,
+              "headers": [
+                "CÓDIGO",
+                "DESCRIPCIÓN",
+                "UNIDAD",
+                "CUOTA (ARANCEL)",
+                ""
+              ],
+              "rows": [
+                [
+                  "",
+                  "",
+                  "",
+                  "IMPUESTO DE IMP.",
+                  "IMPUESTO DE EXP."
+                ],
+                [
+                  "9803.00.01",
+                  "Partes y componentes para el ensamble de automóviles cuando se trate de empresas de la industria automotriz terminal que cuenten con autorización de depósito fiscal para ensamble y fabricación de vehículos conforme a la Ley Aduanera, siempre que se ajusten a los lineamientos que establezca la Secretaría de Economía.",
+                  "Kg",
+                  "Ex.",
+                  "Ex."
+                ]
+              ],
+              "source_method": "text",
+              "source_page": 894
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "TRANSITORIO",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-unic",
+          "heading": "ÚNICO",
+          "descriptor": null,
+          "ordinal": "ÚNICO",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente decreto entra en vigor al día siguiente de su publicación en el Diario Oficial de la Federación y tendrá una vigencia de cinco años contados a partir de su entrada en vigor."
+            },
+            {
+              "type": "paragraph",
+              "text": "Dado en la residencia del Poder Ejecutivo Federal, en Ciudad de México, a 09 de octubre de 2026.Presidenta de los Estados Unidos Mexicanos, Claudia Sheinbaum Pardo.- Rúbrica.- Secretario de Hacienda y Crédito Público, Édgar Abraham Amador Zamora.- Rúbrica.- Secretario de Economía, Marcelo Luis Ebrard Casaubon.- Rúbrica."
             }
           ],
           "children": []

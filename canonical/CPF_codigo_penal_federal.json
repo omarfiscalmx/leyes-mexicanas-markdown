@@ -8,8 +8,8 @@
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
     "pdf_filename_origen": "CPF.pdf",
     "dof_publication": "DOF14/08/1931 Nueva reforma",
-    "last_reform": "DOF 13/03/2026",
-    "captured_at": "2026-06-12T02:13:07.292977+00:00"
+    "last_reform": "DOF 13/11/2026",
+    "captured_at": "2026-11-29T04:05:56.466525+00:00"
   },
   "preamble": [
     {
@@ -397,7 +397,13 @@
         {
           "type": "fraccion",
           "ordinal": "XVI",
-          "text": "En materia de derechos de autor, previsto en el artículo 424 Bis;"
+          "text": "En materia de derechos de autor, los delitos previstos en los artículos 424 Bis, 424 Ter, segundo párrafo, 424 Quáter, 425, 426, 427 Bis, 427 Ter y 427 Quáter;"
+        },
+        {
+          "type": "reform_note",
+          "text": "Fracción reformada DOF 13-11-2026",
+          "action": "reformado",
+          "dof_date": "13-11-2026"
         },
         {
           "type": "paragraph",
@@ -456,7 +462,13 @@
         {
           "type": "fraccion",
           "ordinal": "IX",
-          "text": "De la Ley de la Propiedad Industrial, los delitos previstos en el artículo 223;"
+          "text": "De la Ley Federal de Protección a la Propiedad Industrial, los delitos previstos en los artículos 402, 403 Bis y 404, segundo párrafo;"
+        },
+        {
+          "type": "reform_note",
+          "text": "Fracción reformada DOF 13-11-2026",
+          "action": "reformado",
+          "dof_date": "13-11-2026"
         },
         {
           "type": "fraccion",
@@ -12433,27 +12445,79 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ". Comete el delito de abuso sexual quien ejecute en una persona, sin su consentimiento, o la obligue a ejecutar para sí o en otra persona, actos sexuales sin el propósito de llegar a la cópula."
+                  "text": ". Comete el delito de abuso sexual quien sin el consentimiento de la víctima y sin el propósito de llegar a la cópula, realice en el ámbito público o privado, cualquier acto de naturaleza sexual, la obligue a observarlo, o la haga ejecutarlo sobre sí, para un tercero o para el propio sujeto activo."
                 },
                 {
                   "type": "paragraph",
-                  "text": "A quien cometa este delito, se le impondrá pena de seis a diez años de prisión y hasta doscientos días multa."
+                  "text": "También se considera abuso sexual cuando se obligue a la víctima a exhibir su cuerpo. Se entiende por acto sexual los tocamientos, caricias, roces corporales, exhibiciones o representaciones sexuales explícitas. Para los efectos del presente artículo no se considera consentimiento cuando la voluntad de la persona haya sido anulada o viciada por violencia, intimidación, engaño, amenaza, abuso de confianza, autoridad o situación de vulnerabilidad. El consentimiento no podrá presumirse del silencio, la pasividad o la falta de resistencia física de la víctima."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Para efectos de este artículo se entiende por actos sexuales los tocamientos o manoseos corporales obscenos, o los que representen actos explícitamente sexuales u obliguen a la víctima a representarlos."
+                  "text": "A quien cometa este delito se le impondrá una sanción de tres a siete años de prisión y multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización. Así mismo, se impondrá la obligación de acudir a talleres reeducativos con perspectiva de género y no violencia contra las mujeres y/o prestar servicio social en favor del Estado o de instituciones de beneficencia pública a fin de favorecer medidas de no repetición y promover un cambio cultural a favor de la igualdad sustantiva entre mujeres y hombres. El cumplimiento de esta obligación es de especial relevancia para la procedencia y continuidad de la suspensión condicional."
                 },
                 {
                   "type": "paragraph",
-                  "text": "También se considera abuso sexual cuando se obligue a la víctima a observar un acto sexual, o a exhibir su cuerpo sin su consentimiento."
+                  "text": "Este delito se perseguirá de oficio."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Si se hiciera uso de violencia, física o psicológica, la pena se aumentará en una mitad más en su mínimo y máximo."
+                  "text": "Las penas previstas en este artículo se aumentarán en una tercera parte cuando el delito se cometa en cualquiera de las siguientes circunstancias:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "I.- Con violencia física, psicológica o moral;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "II.- Por dos o más personas;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "III.- En un lugar despoblado, solitario o poco accesible;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "IV.- Cuando exista o haya existido entre el agresor y la víctima una relación de confianza, sentimental, de parentesco por consanguinidad o afinidad, laboral, educativa, docente, de formación deportiva, artística o religiosa;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "V.- Cuando se realice por persona que tenga a la víctima bajo su responsabilidad la custodia, guarda, tutela, cuidado o dependencia económica;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "VI.- Cuando se realice por persona servidora pública aprovechando su empleo, cargo o comisión."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "En este caso, además de la pena de prisión, la persona agresora será destituida del cargo, empleo o comisión e inhabilitada para el ejercicio de servicio público por un plazo igual al de la pena privativa de la libertad sin perjuicio de otras sanciones administrativas o civiles que correspondan;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "VII.- Cuando se realice por profesionista aprovechando su empleo, cargo o comisión. En este caso, además de la pena de prisión, la persona agresora será inhabilitada para el ejercicio de la profesión por un plazo igual al de la pena privativa de la libertad sin perjuicio de otras sanciones administrativas o civiles;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "VIII.- Cuando se realice por ministro de culto aprovechando su cargo, función o comisión;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "IX.- Cuando la víctima se encuentre bajo los efectos de alcohol, fármacos, narcóticos u otras sustancias que afecten su voluntad o discernimiento;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "X.- Cuando la víctima se encuentre en estado de embarazo o puerperio;"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "XI.- Cuando se cometa contra personas por su orientación sexual, identidad de género o expresión de género, y XII.- Cuando la víctima se encuentre en estado de indefensión."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Adicional a las sanciones establecidas en este artículo, se impondrá al sujeto activo el cumplimiento de la reparación integral del daño, que deberá incluir, entre otras medidas establecidas en la Ley General de Víctimas, la atención psicológica especializada para la víctima, hasta su total recuperación."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo reformado DOF 03-01-1989, 21-01-1991, 30-12-1997, 14-06-2012",
+                  "text": "Artículo reformado DOF 03-01-1989, 21-01-1991, 30-12-1997, 14-06-2012, 13-03-2026",
                   "action": "reformado",
                   "dof_date": "03-01-1989"
                 }
@@ -12689,7 +12753,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "Bis.- Las penas previstas para el abuso sexual y la violación se aumentarán hasta en una mitad en su mínimo y máximo, cuando:"
+                  "text": "Bis.- Las penas previstas para la violación se aumentarán hasta en una mitad en su mínimo y máximo, cuando:"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Párrafo reformado DOF 13-03-2026",
+                  "action": "reformado",
+                  "dof_date": "13-03-2026"
                 },
                 {
                   "type": "paragraph",
@@ -18589,6 +18659,16 @@
                   "text": "Título adicionado DOF 24-12-1996",
                   "action": "adicionado",
                   "dof_date": "24-12-1996"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "CAPITULO I Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Capítulo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18602,45 +18682,28 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Se impondrá prisión de seis meses a seis años y de trescientos a tres mil días multa:"
+                  "text": ".- Se impondrá prisión de tres a siete años y de mil a diez mil días multa:"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "I",
-                  "text": "Al que especule en cualquier forma con los libros de texto gratuitos que distribuye la Secretaría de Educación Pública;"
+                  "text": "A quien venda u ofrezca en venta los libros de texto gratuitos que distribuye la Secretaría de Educación Pública;"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "II",
-                  "text": "Al editor, productor o grabador que a sabiendas produzca más números de ejemplares de una obra protegida por la Ley Federal del Derecho de Autor, que los autorizados por el titular de los derechos;"
+                  "text": "Al editor, productor o grabador que produzca más ejemplares de una obra protegida por la Ley Federal del Derecho de Autor, que los autorizados por el titular de los derechos, o"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "III",
-                  "text": "A quien use en forma dolosa, con fin de lucro y sin la autorización correspondiente obras protegidas por la Ley Federal del Derecho de Autor."
+                  "text": "A quien use, a escala comercial y sin la autorización correspondiente, obras protegidas por la Ley Federal del Derecho de Autor."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción reformada DOF 19-05-1997, 17-05-1999",
-                  "action": "reformado",
+                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 19-05-1997, 17-05-1999, 13-11-2026",
+                  "action": "adicionado",
                   "dof_date": "19-05-1997"
-                },
-                {
-                  "type": "fraccion",
-                  "ordinal": "IV",
-                  "text": "Derogada."
-                },
-                {
-                  "type": "reform_note",
-                  "text": "Fracción derogada DOF 17-05-1999",
-                  "action": "derogado",
-                  "dof_date": "17-05-1999"
-                },
-                {
-                  "type": "reform_note",
-                  "text": "Artículo adicionado DOF 24-12-1996",
-                  "action": "adicionado",
-                  "dof_date": "24-12-1996"
                 }
               ],
               "children": []
@@ -18654,50 +18717,32 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "bis.- Se impondrá prisión de tres a diez años y de dos mil a veinte mil días multa:"
+                  "text": "Bis.- Se impondrá prisión de cuatro a diez años y de dos mil a veinte mil días multa:"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "I",
-                  "text": "A quien produzca, reproduzca, introduzca al país, almacene, transporte, distribuya, venda o arriende copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, en forma dolosa, con fin de especulación comercial y sin la autorización que en los términos de la citada Ley deba otorgar el titular de los derechos de autor o de los derechos conexos."
+                  "text": "A quien produzca, reproduzca, introduzca al país, exporte, almacene, transporte, distribuya, venda o arriende, a escala comercial, copias de obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, sin la autorización que en los términos de la citada Ley deba otorgar el titular del derecho de autor o de los derechos conexos."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Igual pena se impondrá a quienes, a sabiendas, aporten o provean de cualquier forma, materias primas o insumos destinados a la producción o reproducción de obras, fonogramas, videogramas o libros a que se refiere el párrafo anterior;"
-                },
-                {
-                  "type": "reform_note",
-                  "text": "Párrafo reformado DOF 01-07-2020",
-                  "action": "reformado",
-                  "dof_date": "01-07-2020"
+                  "text": "Igual pena se impondrá a quienes, a sabiendas y de cualquier forma, aporten o provean materias primas o insumos destinados a la producción o reproducción de dichas obras, o suministren recursos económicos o de cualquier especie, para financiar la realización de las conductas descritas en esta fracción;"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "II",
-                  "text": "A quien fabrique con fin de lucro un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, o"
-                },
-                {
-                  "type": "reform_note",
-                  "text": "Fracción reformada DOF 01-07-2020",
-                  "action": "reformado",
-                  "dof_date": "01-07-2020"
+                  "text": "A quien fabrique, a escala comercial, un dispositivo o sistema cuya finalidad sea desactivar los dispositivos electrónicos de protección de un programa de computación, sin perjuicio de la pena que corresponda por otros delitos, o"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "III",
-                  "text": "A quien grabe, transmita o realice una copia total o parcial de una obra cinematográfica protegida, exhibida en una sala de cine o lugares que hagan sus veces, sin la autorización del titular del derecho de autor o derechos conexos."
+                  "text": "A quien grabe, transmita o realice una copia total o parcial de una obra cinematográfica protegida, exhibida en una sala de cine o lugar que haga sus veces, sin la autorización del titular del derecho de autor o derechos conexos."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción adicionada DOF 01-07-2020",
+                  "text": "Artículo adicionado DOF 17-05-1999. Reformado DOF 01-07-2020, 13-11-2026",
                   "action": "adicionado",
                   "dof_date": "01-07-2020"
-                },
-                {
-                  "type": "reform_note",
-                  "text": "Artículo adicionado DOF 17-05-1999",
-                  "action": "adicionado",
-                  "dof_date": "17-05-1999"
                 }
               ],
               "children": []
@@ -18711,17 +18756,37 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "ter.- Se impondrá prisión de seis meses a seis años y de cinco mil a treinta mil días multa, a quien venda a cualquier consumidor final en vías o en lugares públicos, en forma dolosa, con fines de especulación comercial, copias de obras, fonogramas, videogramas o libros, a que se refiere la fracción I del artículo anterior."
+                  "text": "Ter.- Se impondrá prisión de dos a seis años y de mil a cien mil días multa, a quien venda u ofrezca en venta, a escala comercial, a cualquier consumidor final en vías o en lugares públicos copias de obras, fonogramas, videogramas o libros a que se refiere la fracción I del artículo 424 Bis de este Código."
                 },
                 {
                   "type": "paragraph",
-                  "text": "Si la venta se realiza en establecimientos comerciales, o de manera organizada o permanente, se estará a lo dispuesto en el artículo 424 Bis de este Código."
+                  "text": "Si la venta o la oferta en venta, a escala comercial, se realiza en establecimientos comerciales, locales fijos, puestos temporales o semifijos, de forma física o empleando medios electrónicos; o si dicha actividad se ejecuta de manera organizada, sistemática o reiterada, se impondrá la pena de cuatro a diez años de prisión y de dos mil a veinte mil días multa."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 17-05-1999",
+                  "text": "Artículo adicionado DOF 17-05-1999. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "17-05-1999"
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-424",
+              "heading": "Artículo 424",
+              "descriptor": null,
+              "ordinal": "424",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Quáter.- Se impondrá prisión de cuatro a diez años y de dos mil a veinte mil días multa, a quien divulgue, publique, comunique o distribuya, sin la autorización de la persona titular del derecho de autor o derecho conexo, obras, fonogramas, videogramas o libros, protegidos por la Ley Federal del Derecho de Autor, con anterioridad a su lanzamiento oficial o primera puesta a disposición autorizada en territorio nacional."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18735,13 +18800,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Se impondrá prisión de seis meses a dos años o de trescientos a tres mil días multa, al que a sabiendas y sin derecho explote con fines de lucro una interpretación o una ejecución."
+                  "text": ".- Se impondrá prisión de tres a siete años y de mil a diez mil días multa, al que explote una interpretación o una ejecución, sin derecho y a escala comercial."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 24-12-1996",
+                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "24-12-1996"
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18755,27 +18820,33 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Se impondrá prisión de seis meses a cuatro años y de trescientos a tres mil días multa, en los casos siguientes:"
+                  "text": ".- Se impondrá prisión de tres a siete años y de mil a diez mil días multa, en los casos siguientes:"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Párrafo reformado DOF 13-11-2026",
+                  "action": "reformado",
+                  "dof_date": "13-11-2026"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "I",
-                  "text": "A quien fabrique, modifique, importe, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;"
+                  "text": "A quien fabrique, modifique, introduzca al país, exporte, distribuya, venda o arriende un dispositivo o sistema para descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;"
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción reformada DOF 01-07-2020",
+                  "text": "Fracción reformada DOF 01-07-2020, 13-11-2026",
                   "action": "reformado",
                   "dof_date": "01-07-2020"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "II",
-                  "text": "A quien realice con fines de lucro cualquier acto con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;"
+                  "text": "A quien realice cualquier acto, a escala comercial, con la finalidad de descifrar una señal de satélite cifrada, portadora de programas, sin autorización del distribuidor legítimo de dicha señal;"
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción reformada DOF 01-07-2020",
+                  "text": "Fracción reformada DOF 01-07-2020, 13-11-2026",
                   "action": "reformado",
                   "dof_date": "01-07-2020"
                 },
@@ -18819,13 +18890,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Se impondrá prisión de seis meses a seis años y de trescientos a tres mil días multa, a quien publique a sabiendas una obra substituyendo el nombre del autor por otro nombre."
+                  "text": ".- Se impondrá prisión de tres a siete años y de mil a diez mil días multa, a quien publique una obra substituyendo el nombre del autor por otro nombre."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 24-12-1996",
+                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "24-12-1996"
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18839,13 +18910,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "Bis.- A quien, a sabiendas y con fines de lucro eluda sin autorización cualquier medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como autores de cualquier obra protegida por derechos de autor o derechos conexos, será sancionado con una pena de prisión de seis meses a seis años y de quinientos a mil días multa."
+                  "text": "Bis.- Se impondrá prisión de tres a siete años y de mil a diez mil días multa, a quien, a sabiendas, eluda, a escala comercial y sin autorización, cualquier medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como autores de cualquier obra protegida por derechos de autor o derechos conexos, sin perjuicio de la pena que corresponda por otros delitos."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 01-07-2020",
+                  "text": "Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "01-07-2020"
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18859,13 +18930,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "Ter.- A quien, con fines de lucro, fabrique, importe, distribuya, rente o de cualquier manera comercialice dispositivos, productos o componentes destinados a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por el derecho de autor o derecho conexo, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa."
+                  "text": "Ter.- A quien fabrique, introduzca al país, exporte, distribuya, rente o de cualquier manera comercialice, a escala comercial, dispositivos, productos o componentes destinados a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por el derecho de autor o derecho conexo, se le impondrá de tres a siete años de prisión y de mil a diez mil días multa."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 01-07-2020",
+                  "text": "Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "01-07-2020"
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18879,13 +18950,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "Quáter.- A quien, con fines de lucro, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa."
+                  "text": "Quáter.- A quien, a escala comercial, brinde u ofrezca servicios al público destinados principalmente a eludir una medida tecnológica de protección efectiva que utilicen los productores de fonogramas, artistas, intérpretes o ejecutantes, así como los autores de cualquier obra protegida por derecho de autor o derecho conexo, se le impondrá de tres a siete años de prisión y de mil a diez mil días multa."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 01-07-2020",
+                  "text": "Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "01-07-2020"
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18899,27 +18970,42 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": "Quinquies.- A quien, a sabiendas, sin autorización y con fines de lucro, suprima o altere, por sí o por medio de otro, cualquier información sobre gestión de derechos, se le impondrá de seis meses a seis años de prisión y de quinientos a mil días multa."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "La misma pena será impuesta a quien con fines de lucro:"
+                  "text": "Quinquies.- Se impondrá de tres a siete años de prisión y de mil a diez mil días multa, a quien a escala comercial y sin autorización:"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "I",
-                  "text": "Distribuya o importe para su distribución información sobre gestión de derechos, a sabiendas de que ésta ha sido suprimida o alterada sin autorización, o"
+                  "text": "Suprima o altere, a sabiendas, por sí o por medio de otro, cualquier información sobre gestión de derechos;"
                 },
                 {
                   "type": "fraccion",
                   "ordinal": "II",
-                  "text": "Distribuya, importe para su distribución, transmita, comunique o ponga a disposición del público copias de las obras, interpretaciones, ejecuciones o fonogramas, a sabiendas de que la información sobre gestión de derechos ha sido suprimida o alterada sin autorización."
+                  "text": "Distribuya o introduzca al país para su distribución, información sobre gestión de derechos, a sabiendas de que ésta ha sido suprimida o alterada sin autorización, o"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Distribuya, introduzca al país para su distribución, transmita, comunique o ponga a disposición del público copias de obras, interpretaciones, ejecuciones o fonogramas, a sabiendas de que la información sobre la gestión de derechos ha sido suprimida o alterada sin autorización."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Para efectos del presente artículo, se entenderá por información sobre la gestión de derechos lo dispuesto en la Ley Federal del Derecho de Autor."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 01-07-2020",
+                  "text": "Artículo adicionado DOF 01-07-2020. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "01-07-2020"
+                  "dof_date": "13-11-2026"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "CAPITULO II Disposiciones Generales"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Capítulo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18933,13 +19019,52 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Las sanciones pecuniarias previstas en el presente título se aplicarán sin perjuicio de la reparación del daño, cuyo monto no podrá ser menor al cuarenta por ciento del precio de venta al público de cada producto o de la prestación de servicios que impliquen violación a alguno o algunos de los derechos tutelados por la Ley Federal del Derecho de Autor."
+                  "text": ".- El monto de la reparación del daño a la que se refiere el artículo 30 de este Código, en ningún caso podrá ser inferior al cuarenta por ciento del precio de venta al público de cada producto o servicio legítimo correspondiente a aquellos que sean objeto de la conducta."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 24-12-1996",
+                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 13-11-2026",
                   "action": "adicionado",
-                  "dof_date": "24-12-1996"
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-428",
+              "heading": "Artículo 428",
+              "descriptor": null,
+              "ordinal": "428",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Bis.- Para efectos de la reparación del daño, la víctima u ofendido podrá optar por recibir una cantidad resarcitoria."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "El monto de la cantidad resarcitoria a que refiere el párrafo anterior se fijará independientemente del valor o cantidad de los productos o servicios involucrados y no podrá ser menor a trescientas cuarenta ni mayor a cincuenta mil Unidades de Medida y Actualización, considerando:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Los medios empleados y las circunstancias de modo, tiempo y lugar de la comisión de la conducta;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "El alcance de la difusión y el impacto en la explotación normal del derecho afectado, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "La magnitud del perjuicio causado o el beneficio económico probable que se pretendía obtener mediante la comisión del hecho delictuoso."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -18953,13 +19078,145 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ". Los delitos previstos en este Título se perseguirán de oficio, excepto lo previsto en los artículos 424, fracción II, 424 Bis, fracción III y 427."
+                  "text": ".- Los delitos previstos en este Título se considerarán de comisión dolosa y se perseguirán de oficio, excepto los previstos en los artículos 424, fracción II y 427."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 28-06-2010, 01-07-2020",
+                  "text": "Artículo adicionado DOF 24-12-1996. Reformado DOF 28-06-2010, 01-07-2020, 13-11-2026",
                   "action": "adicionado",
                   "dof_date": "28-06-2010"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-430",
+              "heading": "Artículo 430",
+              "descriptor": null,
+              "ordinal": "430",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ".- Para efectos de este Título, la escala comercial incluye:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Los actos de comercio o actividades que busquen un beneficio económico o ganancia financiera, cuando sean:"
+                },
+                {
+                  "type": "inciso",
+                  "ordinal": "a",
+                  "text": "Una consecuencia directa o inmediata de la explotación de las obras o derechos protegidos por la Ley Federal del Derecho de Autor, o"
+                },
+                {
+                  "type": "inciso",
+                  "ordinal": "b",
+                  "text": "Una ventaja competitiva o un valor agregado para la actividad preponderante que el agente desarrolle en un establecimiento industrial, comercial o de servicios, incluida la obtención, uso o disposición de datos personales, o"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Los actos que causen un impacto perjudicial significativo en el interés de la persona titular del derecho de autor o derechos conexos en relación con su posición en el mercado, aunque no se realicen para obtener un beneficio comercial o ganancia financiera."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Para determinar la escala comercial a que se refiere este Título se requerirá que el umbral económico de la conducta sea igual o superior a ciento setenta Unidades de Medida y Actualización, calculado conforme al precio de venta al público del producto o servicio legítimo."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "En el caso de envíos en cantidades que individualmente no superen dicho monto, su valor se acumulará cuando se realicen en un periodo de hasta noventa días naturales y exista coincidencia o vinculación entre el remitente, destinatario, domicilio de entrega o red de distribución."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-431",
+              "heading": "Artículo 431",
+              "descriptor": null,
+              "ordinal": "431",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ".- Quedarán exceptuadas de lo previsto en este Título las mercancías que formen parte del equipaje personal de los viajeros, conforme a las disposiciones fiscales."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-432",
+              "heading": "Artículo 432",
+              "descriptor": null,
+              "ordinal": "432",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ".- Lo dispuesto en el presente Título será aplicable a los objetos introducidos al país que se encuentren bajo control aduanero, incluyendo aquellos en tránsito o transbordo, las ubicadas en una zona de libre comercio o bajo el régimen de depósito fiscal en almacenes generales de depósito."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-433",
+              "heading": "Artículo 433",
+              "descriptor": null,
+              "ordinal": "433",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ".- Cuando derivado del ejercicio de las actividades inherentes de una autoridad competente, se ubiquen mercancías en establecimientos comerciales, locales fijos, puestos temporales o semifijos o en vías o lugares públicos, cuya procedencia tenga que verificarse, las diligencias se entenderán con la persona que sea encontrada en posesión de las mercancías quien fungirá como responsable de estas."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-quint.articulo-434",
+              "heading": "Artículo 434",
+              "descriptor": null,
+              "ordinal": "434",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ".- Para los efectos de los artículos 427 Bis, 427 Ter y 427 Quáter del presente Título, se entenderá por medida tecnológica de protección efectiva lo previsto por la Ley Federal del Derecho de Autor."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "No se considerará medida tecnológica de protección efectiva aquella que, en el curso ordinario de su operación, pueda ser eludida de manera accidental."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 },
                 {
                   "type": "paragraph",
@@ -19093,7 +19350,7 @@
                     ]
                   ],
                   "source_method": "text",
-                  "source_page": 147
+                  "source_page": 150
                 },
                 {
                   "type": "paragraph",
@@ -19177,7 +19434,7 @@
                     ]
                   ],
                   "source_method": "text",
-                  "source_page": 147
+                  "source_page": 150
                 },
                 {
                   "type": "paragraph",
@@ -19255,7 +19512,7 @@
                     ]
                   ],
                   "source_method": "text",
-                  "source_page": 148
+                  "source_page": 151
                 },
                 {
                   "type": "paragraph",
@@ -19345,7 +19602,7 @@
                     ]
                   ],
                   "source_method": "text",
-                  "source_page": 148
+                  "source_page": 151
                 },
                 {
                   "type": "paragraph",
@@ -30152,7 +30409,155 @@
             },
             {
               "type": "paragraph",
-              "text": "Kenia López Rabadán, Presidenta.- Sen. Simey Olvera Bautista, Secretaria.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+              "text": "Kenia López Rabadán, Presidenta.- Sen. Simey Olvera Bautista, Secretaria.- Dip. Nayeli Arlen Fernández Cruz, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica. materia de abuso sexual."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 13 de marzo de 2026 para quedar como sigue: ………"
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se derogan todas las disposiciones que se opongan al presente Decreto."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 18 de febrero de 2026.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 12 de marzo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-primer",
+          "heading": "Artículo Primero",
+          "descriptor": null,
+          "ordinal": "Artículo Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se reforman los artículos 11 Bis, apartados A, fracción XVI, y B, fracción IX; 424; 424 Bis; 424 Ter; 425; 426, párrafo primero y las fracciones I y II; 427; 427 Bis; 427 Ter; 427 Quáter; 427 Quinquies; 428, y 429; se adicionan al Título Vigésimo Sexto \"De los Delitos en Materia de Derechos de Autor\", del Libro Segundo, el Capítulo I de los \"Delitos contra los derechos de autor, derechos conexos, medidas tecnológicas de protección e información de gestión de derechos\", integrado por los artículos 424; 424 Bis; 424 Ter; 425; 426; 427; 427 Bis; 427 Ter; 427 Quáter y 427 Quinquies, así como por el adicionado 424 Quáter y, el Capítulo II de las \"Disposiciones Generales\", integrado por los artículos 428 y quedar como sigue: ……."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los procedimientos penales que se encuentren en trámite a la entrada en vigor del presente Decreto continuarán sustanciándose y se resolverán conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-tercer",
+          "heading": "Tercero",
+          "descriptor": null,
+          "ordinal": "Tercero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los procedimientos penales iniciados en contra de personas jurídicas con anterioridad a la entrada en vigor del presente Decreto, por los delitos previstos en el artículo 223 de la Ley de la Propiedad Industrial abrogada mediante el Decreto por el que se expide la Ley Federal de Protección a la Propiedad Industrial y se abroga la Ley de la Propiedad Industrial, publicado en el Diario Oficial de la Federación el 1 de julio de 2020, continuarán su trámite y se resolverán conforme a las disposiciones sustantivas y adjetivas vigentes al momento de la comisión de los hechos, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-cuart",
+          "heading": "Cuarto",
+          "descriptor": null,
+          "ordinal": "Cuarto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para las personas ejecutoras de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate y subsecuentes."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-quint",
+          "heading": "Quinto",
+          "descriptor": null,
+          "ordinal": "Quinto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se derogan todas las disposiciones legales que se opongan al presente Decreto."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 21 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []

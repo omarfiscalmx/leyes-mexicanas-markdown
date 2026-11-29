@@ -3,13 +3,13 @@
   "id": "LFD_ley_federal_de_derechos",
   "abbreviation": "LFD",
   "name": "LEY Federal de Derechos",
-  "catalog_number": "144",
+  "catalog_number": "145",
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf",
     "pdf_filename_origen": "LFD.pdf",
-    "dof_publication": "DOF31/12/1981",
-    "last_reform": "DOF 28/12/2025",
-    "captured_at": "2026-06-12T02:23:50.767914+00:00"
+    "dof_publication": "DOF31/12/1981 En actualización",
+    "last_reform": "DOF 13/11/2026",
+    "captured_at": "2026-11-29T04:07:17.532645+00:00"
   },
   "preamble": [
     {

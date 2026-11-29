@@ -3,13 +3,13 @@
   "id": "LGT_ley_general_de_turismo",
   "abbreviation": "LGT",
   "name": "LEY General de Turismo",
-  "catalog_number": "219",
+  "catalog_number": "220",
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
     "pdf_filename_origen": "LGT.pdf",
-    "dof_publication": "DOF17/06/2009",
-    "last_reform": "DOF 14/11/2025",
-    "captured_at": "2026-06-12T02:26:10.955720+00:00"
+    "dof_publication": "DOF17/06/2009 Nueva reforma",
+    "last_reform": "DOF 13/11/2026",
+    "captured_at": "2026-11-29T04:06:10.015329+00:00"
   },
   "preamble": [
     {
@@ -2433,6 +2433,26 @@
                   "text": "Cumplir con las características y requisitos exigidos, de acuerdo a su clasificación en los términos de la presente Ley;"
                 },
                 {
+                  "type": "paragraph",
+                  "text": "X Bis. Efectuar los protocolos y acciones preventivas definidas por las autoridades competentes que, priorizando el interés superior de la niñez, permitan detectar la posible comisión de delitos contra la integridad de niñas, niños y adolescentes;"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Fracción adicionada DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "X Ter. Llevar a cabo medidas de seguridad para salvaguardar la integridad y la vida de niñas, niños y adolescentes, previo a la prestación del servicio ya sea de manera física o a través de medios electrónicos. Para ello deberán requerir a los turistas que sean acompañados por menores de edad, acreditar el parentesco, la patria potestad, tutela o guarda y custodia que tengan con los menores, o en su caso, acreditar su mayoría de edad a través de documentos oficiales, de lo contrario, se les deberá negar el servicio y se dará aviso a las autoridades investigadoras correspondientes sobre la posible comisión de algún delito;"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Fracción adicionada DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                },
+                {
                   "type": "fraccion",
                   "ordinal": "XI",
                   "text": "Prestar sus servicios en español como primera lengua, lo que no impide que se puedan prestar los servicios en otros idiomas o lenguas, y"
@@ -4371,6 +4391,60 @@
             {
               "type": "paragraph",
               "text": "Ciudad de México, a 01 de octubre de 2025.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2025.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-unic",
+          "heading": "Artículo Único",
+          "descriptor": null,
+          "ordinal": "Artículo Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se adicionan las fracciones X Bis y X Ter al artículo 58 de la Ley General de Turismo, para quedar como sigue: …….."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorio",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-unic",
+          "heading": "Único",
+          "descriptor": null,
+          "ordinal": "Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 7 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen."
+            },
+            {
+              "type": "paragraph",
+              "text": "Higinio Martínez Miranda, Presidente.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Sen. Juanita Guerra Mena, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []

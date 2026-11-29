@@ -62,8 +62,8 @@ Fracción reformada DOF 03-04-2026
 IX.- Solicitar el auxilio de la fuerza pública federal, estatal o local, así como de cualquier institución civil o armada, para cumplimentar eficaz y prontamente sus determinaciones relacionadas con la observancia de derechos contenidos en las leyes, cuya aplicación le corresponde;
 X.- Designar persona perita o fungir como tal, cuando se le solicite conforme a la legislación aplicable;
 Fracción reformada DOF 03-04-2026
-XI.- Emitir los dictámenes técnicos que le sean requeridos por las personas particulares, por el Ministerio Público Federal o por cualquier otra autoridad judicial o administrativa; efectuar las diligencias y recabar las pruebas que sean necesarias para su emisión;
-Fracción reformada DOF 03-04-2026
+XI.- Emitir los dictámenes técnicos en las materias de su competencia que le sean requeridos por las personas particulares, por el Ministerio Público Federal o por cualquier otra autoridad judicial o administrativa, los cuales no prejuzgarán sobre las acciones legales que procedan; efectuar las diligencias y recabar las pruebas que sean necesarias para su emisión;
+Fracción reformada DOF 03-04-2026, 13-11-2026
 XII.- Actuar como depositario cuando se le designe conforme a esta Ley y, en su caso, poner a disposición de la autoridad competente los bienes que se hubieren asegurado;
 XIII.- Sustanciar y resolver los recursos administrativos que se interpongan contra las resoluciones que emita, conforme a la competencia de las leyes cuya aplicación le corresponde;
 XIV.- Fungir como árbitro en la resolución de controversias relacionadas con la competencia de las leyes cuya aplicación le corresponde, cuando las personas involucradas la designen expresamente como tal, de conformidad con las disposiciones contenidas en el Código de Comercio;
@@ -2751,11 +2751,14 @@ Artículo reformado DOF 14-11-2025
 
 ### Artículo 402
 .- Son delitos:
-I.- Falsificar una marca con fines de especulación comercial.
+I.- Falsificar una marca a escala comercial.
+Párrafo reformado DOF 13-11-2026
 Para efectos de esta Ley, se entenderá por falsificar, el usar una marca idéntica o de forma tal que no pueda distinguirse en sus aspectos esenciales a una previamente registrada o a una protegida por esta Ley, sin autorización de su legítima persona titular o de su licenciataria, para representar falsamente a un producto o servicio como original o auténtico.
 Párrafo reformado DOF 03-04-2026
 Para acreditar la falsificación bastará que la marca sea usada en forma idéntica o de forma tal que no pueda distinguirse en sus aspectos esenciales a como aparezca representada en el título de registro o, en su caso, en la resolución que estime o declare su notoriedad o fama;
-II.- Producir, almacenar, transportar, introducir al país, distribuir o vender con fines de especulación comercial, objetos que ostenten falsificaciones de marcas, así como aportar o proveer de cualquier forma, a sabiendas, materias primas o insumos destinados a la producción de objetos que ostenten dichas falsificaciones;
+II.- Producir, almacenar, transportar, introducir al país, exportar, distribuir o vender a escala comercial, objetos que ostenten falsificaciones de marcas.
+Igual pena se impondrá a quienes, a sabiendas y de cualquier forma, aporten o provean materias primas o insumos destinados a la producción de objetos que ostenten dichas falsificaciones, o suministren recursos económicos o de cualquier especie, para financiar la realización de las conductas descritas en esta fracción;
+Fracción reformada DOF 13-11-2026
 III.- Divulgar a una tercera persona un secreto industrial, que se conozca con motivo de su trabajo, puesto, cargo, desempeño de su profesión, relación de negocios o en virtud del otorgamiento de una licencia para su uso, sin consentimiento de la persona que ejerza su control legal o de la persona usuaria autorizada, habiendo sido prevenido de su confidencialidad, con el propósito de obtener un beneficio económico para sí o para la tercera persona o con el fin de causar un perjuicio a la persona que guarde el secreto;
 Fracción reformada DOF 03-04-2026
 IV.- Apoderarse de un secreto industrial sin derecho y sin consentimiento de la persona que ejerza su control legal o de la persona usuaria autorizada, para usarlo o revelarlo a una tercera persona, con el propósito de obtener un beneficio económico para sí o para la tercera persona o con el fin de causar un perjuicio a quien ejerce su control legal o a la persona usuaria autorizada;
@@ -2773,24 +2776,66 @@ Párrafo reformado DOF 03-04-2026
 Queda incluido en el supuesto anterior, el realizar cualquier acto de despacho aduanero relacionado con el producto, ante las autoridades competentes, para la introducción al país o salida del mismo.
 No existirá responsabilidad penal cuando no se encuentre acreditada ante el Instituto la persona responsable de emitir el certificado de cumplimiento a las reglas de uso respectivas, en términos de la legislación aplicable.
 Párrafo reformado DOF 03-04-2026
-Los delitos previstos en las fracciones I a VI de este artículo se perseguirán por querella de parte ofendida. Los delitos contemplados en las fracciones VII y VIII se perseguirán de oficio o por denuncia.
+Los delitos previstos en las fracciones III a VI del presente artículo se perseguirán por querella de parte ofendida. Los delitos contemplados en las fracciones I, II, VII y VIII se perseguirán de oficio por el Ministerio Público de la Federación.
+Párrafo reformado DOF 13-11-2026
 
 ### Artículo 403
 .- En el caso de los delitos previstos en las fracciones I, II, VII y VIII del artículo 402 de esta Ley, se impondrán de tres a diez años de prisión y multa de dos mil a quinientas mil unidades de medida y actualización, vigente al momento en que se cometa el ilícito.
 A quien cometa alguno de los delitos señalados en las fracciones III, IV, V o VI del artículo 402 de esta Ley, se le impondrá de dos a seis años de prisión y multa por el importe de mil a trescientas mil unidades de medida y actualización, vigente al momento en que se cometa el ilícito.
 
+### Artículo 403
+Bis.- Se impondrá de uno a cinco años de prisión y multa de mil a diez mil Unidades de Medida y Actualización vigente al momento en que se cometa el delito, a quien utilice, reproduzca, imite o incorpore, a escala comercial, la identidad gráfica institucional, dominios electrónicos o cualquier documento de carácter oficial, perteneciente a cualquier institución pública de los tres órdenes de gobierno, para inducir al error o engaño con la intención de cometer un ilícito sobre el origen oficial de una comunicación, documento, plataforma, servicio, sistema informático o cualquier otra actuación atribuible a una institución pública, a través de cualquier medio.
+Artículo adicionado DOF 13-11-2026
+
 ### Artículo 404
-.- Se impondrá de dos a seis años de prisión y multa de mil a cien mil unidades de medida y actualización, vigente al momento en que se cometa el delito, a la persona que venda a cualquier persona consumidora final en vías o en lugares públicos, en forma dolosa y con fin de especulación comercial, objetos que ostenten falsificaciones de marcas protegidas por esta Ley.
-Párrafo reformado DOF 03-04-2026
-Si la venta se realiza en establecimientos comerciales, o de manera organizada o permanente, se impondrán de tres a diez años de prisión y multa de dos mil a doscientas cincuenta mil unidades de medida y actualización, vigente al momento en que se cometa el ilícito.
-Los delitos a los que se refiere el presente artículo se perseguirán de oficio.
+.- Se impondrá de dos a seis años de prisión y multa de mil a cien mil Unidades de Medida y Actualización, vigente al momento en que se cometa el delito, a la persona que venda u ofrezca en venta, a escala comercial, a cualquier persona consumidora final en vías o en lugares públicos, objetos que ostenten falsificaciones de marcas protegidas por esta Ley.
+Si la venta o la oferta en venta, a escala comercial, se realiza en establecimientos comerciales, locales fijos, puestos temporales o semifijos, de forma física o empleando medios electrónicos; o si dicha actividad se ejecuta de manera organizada, sistemática o reiterada, se impondrá la pena de cuatro a diez años de prisión y multa de dos mil a doscientas cincuenta mil Unidades de Medida y Actualización, vigente al momento en que se cometa el ilícito.
+Artículo reformado DOF 03-04-2026, 13-11-2026
 
 ### Artículo 405
-.- Para que el Ministerio Público ejercite la acción penal, en los supuestos previstos en las fracciones I y II del artículo 402, se requerirá que el Instituto en un plazo que no exceda de 30 días hábiles emita un dictamen técnico en el que no se prejuzgará sobre las acciones civiles o penales que procedan.
+.- Derogado.
+Artículo derogado DOF 13-11-2026
 
 ### Artículo 406
-.- Independientemente del ejercicio de la acción penal, la persona perjudicada por cualquiera de los delitos a que esta Ley se refiere podrá demandar de la o las personas autoras de éstos, la reparación y el pago de los daños y perjuicios sufridos con motivo de dichos delitos, en los términos previstos en el artículo 396 de esta Ley.
-Artículo reformado DOF 03-04-2026
+.- El monto de la reparación del daño a la que se refiere el artículo 30 del Código Penal Federal, en ningún caso podrá ser inferior al cuarenta por ciento del precio de venta al público de cada producto o servicio legítimo correspondiente a aquellos que sean objeto de la conducta.
+Artículo reformado DOF 03-04-2026, 13-11-2026
+
+### Artículo 406
+Bis.- Para efectos de la reparación del daño, la víctima u ofendido podrá optar por recibir una cantidad resarcitoria.
+El monto de la cantidad resarcitoria a que refiere el párrafo anterior se fijará independientemente del valor o cantidad de los productos o servicios involucrados y no podrá ser menor a trescientas cuarenta ni mayor a cincuenta mil Unidades de Medida y Actualización, considerando:
+
+I. Los medios empleados y las circunstancias de modo, tiempo y lugar de la comisión de la conducta;
+
+II. El alcance de la difusión e impacto en la explotación normal del derecho afectado, y
+
+III. La magnitud del perjuicio causado o el beneficio económico probable que se pretendía obtener mediante la comisión del hecho delictuoso.
+Artículo adicionado DOF 13-11-2026
+
+### Artículo 406
+Ter.- Para efectos de este Capítulo, la escala comercial incluye:
+
+I. Los actos de comercio o actividades que busquen un beneficio económico o ganancia financiera, cuando sean:
+
+a) Una consecuencia directa o inmediata por la explotación de los derechos protegidos por esta Ley, o
+
+b) Una ventaja competitiva o un valor agregado para la actividad preponderante que el agente desarrolle en un establecimiento industrial, comercial o de servicios, incluida la obtención, uso o disposición de datos personales, o
+
+II. Los actos que causen un impacto perjudicial significativo en el interés de la persona titular del derecho en relación con su posición en el mercado, aunque no se realicen para obtener un beneficio comercial o ganancia financiera.
+Para determinar la escala comercial a que se refiere este Capítulo se requerirá que el umbral económico de la conducta sea igual o superior a ciento setenta Unidades de Medida y Actualización, calculado conforme al precio de venta al público del producto o servicio legítimo.
+En el caso de envíos en cantidades que individualmente no superen dicho monto, su valor se acumulará cuando se realicen en un periodo de hasta noventa días naturales y exista coincidencia o vinculación entre el remitente, destinatario, domicilio de entrega o red de distribución.
+Artículo adicionado DOF 13-11-2026
+
+### Artículo 406
+Quáter.- Quedarán exceptuadas de lo previsto en este Título las mercancías que formen parte del equipaje personal de los viajeros, conforme a las disposiciones fiscales.
+Artículo adicionado DOF 13-11-2026
+
+### Artículo 406
+Quinquies.- Lo dispuesto en el presente Capítulo será aplicable a las mercancías introducidas al país que se encuentren bajo control aduanero, incluyendo aquellas en tránsito o transbordo, las ubicadas en una zona de libre comercio o bajo el régimen de depósito fiscal en almacenes generales de depósito.
+Artículo adicionado DOF 13-11-2026
+
+### Artículo 406
+Sexies.- Cuando derivado del ejercicio de las actividades inherentes de una autoridad competente, se ubiquen mercancías en establecimientos comerciales, locales fijos, puestos temporales o semifijos o en vías o lugares públicos, cuya procedencia tenga que verificarse, las diligencias se entenderán con la persona que sea encontrada en posesión de las mercancías quien fungirá como responsable de estas.
+Artículo adicionado DOF 13-11-2026
 
 ## Capítulo III — De los Procedimientos Jurisdiccionales
 
@@ -2906,3 +2951,16 @@ Sin perjuicio de lo previsto en el párrafo anterior, se podrá llevar a cabo el
 **Cuarto.-** El Ejecutivo Federal realizará las adecuaciones normativas que le correspondan para la aplicación del presente Decreto. En tanto se emiten dichas adecuaciones, continuarán vigentes las emitidas con anterioridad, en lo que no se opongan las disposiciones del presente Decreto.
 **Quinto.-** La Junta de Gobierno, dentro de los treinta días siguientes contados a partir de la entrada en vigor del presente Decreto, constituirá el Comité Técnico Especializado referido en el Título Quinto Bis del presente ordenamiento, y emitirá los lineamientos para su integración, operación y funcionamiento.
 Ciudad de México, a 18 de marzo de 2026.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 31 de marzo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.
+DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026
+
+### Artículo Segundo
+Se reforman los artículos 5, fracción XI; 402, fracciones I, primer párrafo, II, y último párrafo; 404 y 406; se adicionan los artículos 403 Bis; 406 Bis; 406 Ter; 406 Quáter; 406 Quinquies y 406 Sexies, y se deroga el artículo 405 de la Ley Federal de Protección a la Propiedad Industrial, para quedar como sigue: …….
+
+## Transitorios
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+**Segundo.-** Los procedimientos penales que se encuentren en trámite a la entrada en vigor del presente Decreto continuarán sustanciándose y se resolverán conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa.
+**Tercero.-** Los procedimientos penales iniciados en contra de personas jurídicas con anterioridad a la entrada en vigor del presente Decreto, por los delitos previstos en el artículo 223 de la Ley de la Propiedad Industrial abrogada mediante el Decreto por el que se expide la Ley Federal de Protección a la Propiedad Industrial y se abroga la Ley de la Propiedad Industrial, publicado en el Diario Oficial de la Federación el 1 de julio de 2020, continuarán su trámite y se resolverán conforme a las disposiciones sustantivas y adjetivas vigentes al momento de la comisión de los hechos, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa.
+**Cuarto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para las personas ejecutoras de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate y subsecuentes.
+**Quinto.-** Se derogan todas las disposiciones legales que se opongan al presente Decreto.
+Ciudad de México, a 21 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.

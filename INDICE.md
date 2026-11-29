@@ -1,13 +1,13 @@
 # 📇 Índice de Leyes Federales Vigentes
 
 > Generado automáticamente desde el catálogo de [diputados.gob.mx](https://www.diputados.gob.mx/LeyesBiblio/index.htm).  
-> Última actualización: **25/06/2026** — **316/316** Markdown, **316/316** JSON canónico — **38,161** artículos.
+> Última actualización: **29/11/2026** — **317/317** Markdown, **317/317** JSON canónico — **38,208** artículos.
 
 ---
 
 | No. | Ley | Última Reforma | Arts. | Markdown | JSON |
 |----:|-----|---------------|------:|:--------:|:----:|
-| 001 | CONSTITUCIÓN Política de los Estados Unidos Mexicanos | DOF 02/06/2026 | 146 | [`.md`](markdown/CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos.md) | [`.json`](canonical/CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos.json) |
+| 001 | CONSTITUCIÓN Política de los Estados Unidos Mexicanos | DOF 07/10/2026 | 146 | [`.md`](markdown/CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos.md) | [`.json`](canonical/CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos.json) |
 | 002 | CÓDIGO Civil Federal | DOF 14/11/2025 | 3,115 | [`.md`](markdown/CCF_codigo_civil_federal.md) | [`.json`](canonical/CCF_codigo_civil_federal.json) |
 | 003 | CÓDIGO de Comercio | DOF 18/02/2026 | 1,642 | [`.md`](markdown/CCom_codigo_de_comercio.md) | [`.json`](canonical/CCom_codigo_de_comercio.json) |
 | 004 | CÓDIGO de Justicia Militar | DOF 16/07/2025 | 954 | [`.md`](markdown/CJM_codigo_de_justicia_militar.md) | [`.json`](canonical/CJM_codigo_de_justicia_militar.json) |
@@ -16,10 +16,10 @@
 | 007 | CÓDIGO Militar de Procedimientos Penales | DOF 14/11/2025 | 455 | [`.md`](markdown/CMPP_codigo_militar_de_procedimientos_penales.md) | [`.json`](canonical/CMPP_codigo_militar_de_procedimientos_penales.json) |
 | 008 | CÓDIGO Nacional de Procedimientos Civiles y Familiares | DOF 15/01/2026 | 1,212 | [`.md`](markdown/CNPCF_codigo_nacional_de_procedimientos_civiles_y_familiares.md) | [`.json`](canonical/CNPCF_codigo_nacional_de_procedimientos_civiles_y_familiares.json) |
 | 009 | CÓDIGO Nacional de Procedimientos Penales | DOF 28/11/2025 | 490 | [`.md`](markdown/CNPP_codigo_nacional_de_procedimientos_penales.md) | [`.json`](canonical/CNPP_codigo_nacional_de_procedimientos_penales.json) |
-| 010 | CÓDIGO Penal Federal | DOF 13/03/2026 | 555 | [`.md`](markdown/CPF_codigo_penal_federal.md) | [`.json`](canonical/CPF_codigo_penal_federal.json) |
+| 010 | CÓDIGO Penal Federal | DOF 13/11/2026 | 562 | [`.md`](markdown/CPF_codigo_penal_federal.md) | [`.json`](canonical/CPF_codigo_penal_federal.json) |
 | 011 | ESTATUTO de Gobierno del Distrito Federal | DOF 27/06/2014 | 0 | [`.md`](markdown/EGDF_estatuto_de_gobierno_del_distrito_federal.md) | [`.json`](canonical/EGDF_estatuto_de_gobierno_del_distrito_federal.json) |
 | 012 | IMPUESTO sobre Servicios Expresamente Declarados de Interés Público por Ley, en los que Intervengan Empresas Concesionarias de Bienes del Dominio Directo de la Nación (LEY que establece, reforma y adiciona las disposiciones relativas a diversos impuestos) | Sin reforma | 0 | [`.md`](markdown/ISEDIPL_impuesto_sobre_servicios_expresamente_declarados_de_interes_publico_po.md) | [`.json`](canonical/ISEDIPL_impuesto_sobre_servicios_expresamente_declarados_de_interes_publico_po.json) |
-| 013 | LEY Aduanera | DOF 27/12/2025 | 11 | [`.md`](markdown/LAdua_ley_aduanera.md) | [`.json`](canonical/LAdua_ley_aduanera.json) |
+| 013 | LEY Aduanera | DOF 23/10/2026 | 11 | [`.md`](markdown/LAdua_ley_aduanera.md) | [`.json`](canonical/LAdua_ley_aduanera.json) |
 | 014 | LEY Agraria | DOF 14/11/2025 | 201 | [`.md`](markdown/LAgra_ley_agraria.md) | [`.json`](canonical/LAgra_ley_agraria.json) |
 | 015 | LEY de Adquisiciones, Arrendamientos y Servicios del Sector Público | Sin reforma | 122 | [`.md`](markdown/LAASSP_ley_de_adquisiciones_arrendamientos_y_servicios_del_sector_publico.md) | [`.json`](canonical/LAASSP_ley_de_adquisiciones_arrendamientos_y_servicios_del_sector_publico.json) |
 | 016 | LEY de Aeropuertos | DOF 14/11/2025 | 0 | [`.md`](markdown/LAero_ley_de_aeropuertos.md) | [`.json`](canonical/LAero_ley_de_aeropuertos.json) |
@@ -66,11 +66,10 @@
 | 057 | LEY de Fondos de Inversión (Antes "Ley de Sociedades de Inversión") | DOF 14/11/2025 | 194 | [`.md`](markdown/LFI_ley_de_fondos_de_inversion_antes_ley_de_sociedades_de_inversion.md) | [`.json`](canonical/LFI_ley_de_fondos_de_inversion_antes_ley_de_sociedades_de_inversion.json) |
 | 058 | LEY de Geotermia | Sin reforma | 68 | [`.md`](markdown/LGeo_ley_de_geotermia.md) | [`.json`](canonical/LGeo_ley_de_geotermia.json) |
 | 059 | LEY de Infraestructura de la Calidad | Sin reforma | 166 | [`.md`](markdown/LICal_ley_de_infraestructura_de_la_calidad.md) | [`.json`](canonical/LICal_ley_de_infraestructura_de_la_calidad.json) |
-| 060 | LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026 | Sin reforma | 35 | [`.md`](markdown/LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2026.md) | [`.json`](canonical/LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2026.json) |
 | 061 | LEY de Ingresos sobre Hidrocarburos | DOF 28/12/2025 | 87 | [`.md`](markdown/LIH_ley_de_ingresos_sobre_hidrocarburos.md) | [`.json`](canonical/LIH_ley_de_ingresos_sobre_hidrocarburos.json) |
 | 062 | LEY de Instituciones de Crédito | DOF 14/11/2025 | 495 | [`.md`](markdown/LIC_ley_de_instituciones_de_credito.md) | [`.json`](canonical/LIC_ley_de_instituciones_de_credito.json) |
 | 063 | LEY de Instituciones de Seguros y de Fianzas | DOF 14/11/2025 | 2 | [`.md`](markdown/LISF_ley_de_instituciones_de_seguros_y_de_fianzas.md) | [`.json`](canonical/LISF_ley_de_instituciones_de_seguros_y_de_fianzas.json) |
-| 064 | LEY de Inversión Extranjera | DOF 27/05/2024 | 0 | [`.md`](markdown/LIE_ley_de_inversion_extranjera.md) | [`.json`](canonical/LIE_ley_de_inversion_extranjera.json) |
+| 065 | LEY de Inversión Extranjera | DOF 19/11/2026 | 0 | [`.md`](markdown/LIE_ley_de_inversion_extranjera.md) | [`.json`](canonical/LIE_ley_de_inversion_extranjera.json) |
 | 065 | LEY de la Agencia Nacional de Seguridad Industrial y de Protección al Medio Ambiente del Sector Hidrocarburos | DOF 11/05/2022 | 39 | [`.md`](markdown/LANSI_ley_de_la_agencia_nacional_de_seguridad_industrial_y_de_proteccion_al.md) | [`.json`](canonical/LANSI_ley_de_la_agencia_nacional_de_seguridad_industrial_y_de_proteccion_al.json) |
 | 066 | LEY de la Casa de Moneda de México | DOF 11/05/2022 | 0 | [`.md`](markdown/LCMM_ley_de_la_casa_de_moneda_de_mexico.md) | [`.json`](canonical/LCMM_ley_de_la_casa_de_moneda_de_mexico.json) |
 | 067 | LEY de la Comisión Nacional Bancaria y de Valores | DOF 11/05/2022 | 31 | [`.md`](markdown/LCNBV_ley_de_la_comision_nacional_bancaria_y_de_valores.md) | [`.json`](canonical/LCNBV_ley_de_la_comision_nacional_bancaria_y_de_valores.json) |
@@ -84,7 +83,7 @@
 | 075 | LEY de la Policía Federal | DOF 14/11/2025 | 55 | [`.md`](markdown/LPF_ley_de_la_policia_federal.md) | [`.json`](canonical/LPF_ley_de_la_policia_federal.json) |
 | 076 | LEY de los Derechos de las Personas Adultas Mayores | DOF 14/06/2024 | 52 | [`.md`](markdown/LDPAM_ley_de_los_derechos_de_las_personas_adultas_mayores.md) | [`.json`](canonical/LDPAM_ley_de_los_derechos_de_las_personas_adultas_mayores.json) |
 | 077 | LEY de los Husos Horarios en los Estados Unidos Mexicanos | DOF 29/11/2022 | 8 | [`.md`](markdown/LHHEUM_ley_de_los_husos_horarios_en_los_estados_unidos_mexicanos.md) | [`.json`](canonical/LHHEUM_ley_de_los_husos_horarios_en_los_estados_unidos_mexicanos.json) |
-| 078 | LEY de los Impuestos Generales de Importación y de Exportación | DOF 23/04/2026 | 3 | [`.md`](markdown/LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion.md) | [`.json`](canonical/LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion.json) |
+| 079 | LEY de los Impuestos Generales de Importación y de Exportación | DOF 13/10/2026 | 3 | [`.md`](markdown/LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion.md) | [`.json`](canonical/LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion.json) |
 | 079 | LEY de los Institutos Nacionales de Salud | DOF 11/05/2022 | 0 | [`.md`](markdown/LINS_ley_de_los_institutos_nacionales_de_salud.md) | [`.json`](canonical/LINS_ley_de_los_institutos_nacionales_de_salud.json) |
 | 080 | LEY de los Sistemas de Ahorro para el Retiro | DOF 14/11/2025 | 148 | [`.md`](markdown/LSAR_ley_de_los_sistemas_de_ahorro_para_el_retiro.md) | [`.json`](canonical/LSAR_ley_de_los_sistemas_de_ahorro_para_el_retiro.json) |
 | 081 | LEY de Migración | DOF 15/01/2026 | 163 | [`.md`](markdown/LMigra_ley_de_migracion.md) | [`.json`](canonical/LMigra_ley_de_migracion.json) |
@@ -120,7 +119,7 @@
 | 111 | LEY del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | DOF 18/03/2025 | 27 | [`.md`](markdown/LFMPED_ley_del_fondo_mexicano_del_petroleo_para_la_estabilizacion_y_el_desarr.md) | [`.json`](canonical/LFMPED_ley_del_fondo_mexicano_del_petroleo_para_la_estabilizacion_y_el_desarr.json) |
 | 112 | LEY del Impuesto al Valor Agregado | DOF 12/11/2021 | 80 | [`.md`](markdown/LIVA_ley_del_impuesto_al_valor_agregado.md) | [`.json`](canonical/LIVA_ley_del_impuesto_al_valor_agregado.json) |
 | 113 | LEY del Impuesto Especial sobre Producción y Servicios | DOF 22/12/2025 | 70 | [`.md`](markdown/LIEPS_ley_del_impuesto_especial_sobre_produccion_y_servicios.md) | [`.json`](canonical/LIEPS_ley_del_impuesto_especial_sobre_produccion_y_servicios.json) |
-| 114 | LEY del Impuesto sobre la Renta | DOF 01/04/2024 | 238 | [`.md`](markdown/LISR_ley_del_impuesto_sobre_la_renta.md) | [`.json`](canonical/LISR_ley_del_impuesto_sobre_la_renta.json) |
+| 115 | LEY del Impuesto sobre la Renta | DOF 13/11/2026 | 238 | [`.md`](markdown/LISR_ley_del_impuesto_sobre_la_renta.md) | [`.json`](canonical/LISR_ley_del_impuesto_sobre_la_renta.json) |
 | 115 | LEY del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas | Notificación 15/01/2026 Sentencia SCJN | 231 | [`.md`](markdown/LISSFAM_ley_del_instituto_de_seguridad_social_para_las_fuerzas_armadas_mexican.md) | [`.json`](canonical/LISSFAM_ley_del_instituto_de_seguridad_social_para_las_fuerzas_armadas_mexican.json) |
 | 116 | LEY del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado | DOF 15/01/2026 | 260 | [`.md`](markdown/LISSSTE_ley_del_instituto_de_seguridad_y_servicios_sociales_de_los_trabajadore.md) | [`.json`](canonical/LISSSTE_ley_del_instituto_de_seguridad_y_servicios_sociales_de_los_trabajadore.json) |
 | 117 | LEY del Instituto del Fondo Nacional de la Vivienda para los Trabajadores | DOF 21/02/2025 | 95 | [`.md`](markdown/LIFNVT_ley_del_instituto_del_fondo_nacional_de_la_vivienda_para_los_trabajado.md) | [`.json`](canonical/LIFNVT_ley_del_instituto_del_fondo_nacional_de_la_vivienda_para_los_trabajado.json) |
@@ -149,7 +148,7 @@
 | 141 | LEY Federal de Correduría Pública | DOF 09/04/2012 | 0 | [`.md`](markdown/LFCP_ley_federal_de_correduria_publica.md) | [`.json`](canonical/LFCP_ley_federal_de_correduria_publica.json) |
 | 142 | LEY Federal de Declaración Especial de Ausencia para Personas Desaparecidas | DOF 01/04/2024 | 34 | [`.md`](markdown/LFDEAPD_ley_federal_de_declaracion_especial_de_ausencia_para_personas_desapare.md) | [`.json`](canonical/LFDEAPD_ley_federal_de_declaracion_especial_de_ausencia_para_personas_desapare.json) |
 | 143 | LEY Federal de Defensoría Pública | DOF 01/04/2024 | 44 | [`.md`](markdown/LFDefP_ley_federal_de_defensoria_publica.md) | [`.json`](canonical/LFDefP_ley_federal_de_defensoria_publica.json) |
-| 144 | LEY Federal de Derechos | DOF 28/12/2025 | 786 | [`.md`](markdown/LFD_ley_federal_de_derechos.md) | [`.json`](canonical/LFD_ley_federal_de_derechos.json) |
+| 145 | LEY Federal de Derechos | DOF 13/11/2026 | 786 | [`.md`](markdown/LFD_ley_federal_de_derechos.md) | [`.json`](canonical/LFD_ley_federal_de_derechos.json) |
 | 145 | LEY Federal de Deuda Pública (Antes "Ley General de Deuda Pública") | DOF 30/01/2018 | 1 | [`.md`](markdown/LFDP_ley_federal_de_deuda_publica_antes_ley_general_de_deuda_publica.md) | [`.json`](canonical/LFDP_ley_federal_de_deuda_publica_antes_ley_general_de_deuda_publica.json) |
 | 146 | LEY Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil | DOF 01/04/2024 | 33 | [`.md`](markdown/LFFAOSC_ley_federal_de_fomento_a_las_actividades_realizadas_por_organizaciones.md) | [`.json`](canonical/LFFAOSC_ley_federal_de_fomento_a_las_actividades_realizadas_por_organizaciones.json) |
 | 147 | LEY Federal de Juegos y Sorteos | Sin reforma | 0 | [`.md`](markdown/LFJS_ley_federal_de_juegos_y_sorteos.md) | [`.json`](canonical/LFJS_ley_federal_de_juegos_y_sorteos.json) |
@@ -160,7 +159,7 @@
 | 152 | LEY Federal de Procedimiento Administrativo | DOF 14/11/2025 | 119 | [`.md`](markdown/LFPA_ley_federal_de_procedimiento_administrativo.md) | [`.json`](canonical/LFPA_ley_federal_de_procedimiento_administrativo.json) |
 | 153 | LEY Federal de Procedimiento Contencioso Administrativo | DOF 09/06/2026 | 1 | [`.md`](markdown/LFPCA_ley_federal_de_procedimiento_contencioso_administrativo.md) | [`.json`](canonical/LFPCA_ley_federal_de_procedimiento_contencioso_administrativo.json) |
 | 154 | LEY Federal de Producción, Certificación y Comercio de Semillas | DOF 11/05/2018 | 43 | [`.md`](markdown/LFPCCS_ley_federal_de_produccion_certificacion_y_comercio_de_semillas.md) | [`.json`](canonical/LFPCCS_ley_federal_de_produccion_certificacion_y_comercio_de_semillas.json) |
-| 155 | LEY Federal de Protección a la Propiedad Industrial | DOF 03/04/2026 | 422 | [`.md`](markdown/LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial.md) | [`.json`](canonical/LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial.json) |
+| 156 | LEY Federal de Protección a la Propiedad Industrial | DOF 13/11/2026 | 428 | [`.md`](markdown/LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial.md) | [`.json`](canonical/LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial.json) |
 | 156 | LEY Federal de Protección al Consumidor | DOF 23/12/2025 | 0 | [`.md`](markdown/LFPC_ley_federal_de_proteccion_al_consumidor.md) | [`.json`](canonical/LFPC_ley_federal_de_proteccion_al_consumidor.json) |
 | 157 | LEY Federal de Protección de Datos Personales en Posesión de los Particulares | DOF 14/11/2025 | 67 | [`.md`](markdown/LFPDPPP_ley_federal_de_proteccion_de_datos_personales_en_posesion_de_los_parti.md) | [`.json`](canonical/LFPDPPP_ley_federal_de_proteccion_de_datos_personales_en_posesion_de_los_parti.json) |
 | 158 | Ley Federal de Protección del Patrimonio Cultural de los Pueblos y Comunidades Indígenas y Afromexicanas | DOF 14/11/2025 | 75 | [`.md`](markdown/LFPPCPCIA_ley_federal_de_proteccion_del_patrimonio_cultural_de_los_pueblos_y_com.md) | [`.json`](canonical/LFPPCPCIA_ley_federal_de_proteccion_del_patrimonio_cultural_de_los_pueblos_y_com.json) |
@@ -224,7 +223,7 @@
 | 216 | LEY General de Sociedades Mercantiles | DOF 26/12/2025 | 282 | [`.md`](markdown/LGSM_ley_general_de_sociedades_mercantiles.md) | [`.json`](canonical/LGSM_ley_general_de_sociedades_mercantiles.json) |
 | 217 | LEY General de Títulos y Operaciones de Crédito | DOF 26/03/2024 | 463 | [`.md`](markdown/LGTOC_ley_general_de_titulos_y_operaciones_de_credito.md) | [`.json`](canonical/LGTOC_ley_general_de_titulos_y_operaciones_de_credito.json) |
 | 218 | LEY General de Transparencia y Acceso a la Información Pública | Sin reforma | 218 | [`.md`](markdown/LGTAIP_ley_general_de_transparencia_y_acceso_a_la_informacion_publica.md) | [`.json`](canonical/LGTAIP_ley_general_de_transparencia_y_acceso_a_la_informacion_publica.json) |
-| 219 | LEY General de Turismo | DOF 14/11/2025 | 75 | [`.md`](markdown/LGT_ley_general_de_turismo.md) | [`.json`](canonical/LGT_ley_general_de_turismo.json) |
+| 220 | LEY General de Turismo | DOF 13/11/2026 | 75 | [`.md`](markdown/LGT_ley_general_de_turismo.md) | [`.json`](canonical/LGT_ley_general_de_turismo.json) |
 | 220 | LEY General de Víctimas | DOF 01/04/2024 | 204 | [`.md`](markdown/LGV_ley_general_de_victimas.md) | [`.json`](canonical/LGV_ley_general_de_victimas.json) |
 | 221 | LEY General de Vida Silvestre | DOF 16/07/2025 | 143 | [`.md`](markdown/LGVS_ley_general_de_vida_silvestre.md) | [`.json`](canonical/LGVS_ley_general_de_vida_silvestre.json) |
 | 222 | LEY General del Equilibrio Ecológico y la Protección al Ambiente | DOF 19/01/2026 | 1 | [`.md`](markdown/LGEEPA_ley_general_del_equilibrio_ecologico_y_la_proteccion_al_ambiente.md) | [`.json`](canonical/LGEEPA_ley_general_del_equilibrio_ecologico_y_la_proteccion_al_ambiente.json) |
@@ -317,12 +316,14 @@
 | 309 | LEY sobre la Celebración de Tratados | DOF 14/11/2025 | 11 | [`.md`](markdown/LSCT_ley_sobre_la_celebracion_de_tratados.md) | [`.json`](canonical/LSCT_ley_sobre_la_celebracion_de_tratados.json) |
 | 310 | LEY sobre Refugiados, Protección Complementaria y Asilo Político (Antes "Ley sobre Refugiados y Protección Complementaria") | DOF 18/02/2022 | 79 | [`.md`](markdown/LRPCAP_ley_sobre_refugiados_proteccion_complementaria_y_asilo_politico_antes.md) | [`.json`](canonical/LRPCAP_ley_sobre_refugiados_proteccion_complementaria_y_asilo_politico_antes.json) |
 | 311 | ORDENANZA General de la Armada | DOF 19/10/2000 | 1,868 | [`.md`](markdown/OGA_ordenanza_general_de_la_armada.md) | [`.json`](canonical/OGA_ordenanza_general_de_la_armada.json) |
-| 312 | PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026 | Sin reforma | 38 | [`.md`](markdown/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.md) | [`.json`](canonical/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.json) |
+| 315A | PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026 | DOF 27/11/2026 | 38 | [`.md`](markdown/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.md) | [`.json`](canonical/PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.json) |
 | 313 | REGLAMENTO de la Cámara de Diputados | DOF 07/05/2025 | 322 | [`.md`](markdown/Reg_Diputados_reglamento_de_la_camara_de_diputados.md) | [`.json`](canonical/Reg_Diputados_reglamento_de_la_camara_de_diputados.json) |
 | 314 | REGLAMENTO del Senado de la República | DOF 06/12/2024 | 316 | [`.md`](markdown/Reg_Senado_reglamento_del_senado_de_la_republica.md) | [`.json`](canonical/Reg_Senado_reglamento_del_senado_de_la_republica.json) |
 | 315 | REGLAMENTO para el Gobierno Interior del Congreso General de los Estados Unidos Mexicanos | DOF 24/12/2010 | 216 | [`.md`](markdown/RGICGEUM_reglamento_para_el_gobierno_interior_del_congreso_general_de_los_estad.md) | [`.json`](canonical/RGICGEUM_reglamento_para_el_gobierno_interior_del_congreso_general_de_los_estad.json) |
 | 138 | LEY Federal de Cine y el Audiovisual | Sin reforma | 69 | [`.md`](markdown/LFCA_ley_federal_de_cine_y_el_audiovisual.md) | [`.json`](canonical/LFCA_ley_federal_de_cine_y_el_audiovisual.json) |
 | 275 | LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar | Sin reforma | 152 | [`.md`](markdown/LFIIEDB_ley_para_el_fomento_de_la_inversion_en_infraestructura_estrategica_par.md) | [`.json`](canonical/LFIIEDB_ley_para_el_fomento_de_la_inversion_en_infraestructura_estrategica_par.json) |
+| 046 | LEY de Economía Digital para Pagos Digitales y Electrónicos | Sin reforma | 23 | [`.md`](markdown/LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos.md) | [`.json`](canonical/LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos.json) |
+| 232 | LEY General para el Fortalecimiento y Armonización Catastral y Registral | Sin reforma | 46 | [`.md`](markdown/LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr.md) | [`.json`](canonical/LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr.json) |
 
 ---
 

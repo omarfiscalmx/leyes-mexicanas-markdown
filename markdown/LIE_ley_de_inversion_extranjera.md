@@ -263,9 +263,13 @@ TITULO SEXTO DE LA COMISION NACIONAL DE INVERSIONES EXTRANJERAS
 
 ## Capítulo I — De la Estructura de la Comisión
 
-ARTÍCULO 23.- La Comisión estará integrada por los Secretarios de Gobernación; de Relaciones Exteriores; de Hacienda y Crédito Público; de Bienestar; de Medio Ambiente y Recursos Naturales; de Energía; de Economía; de Infraestructura, Comunicaciones y Transportes; de Trabajo y Previsión Social, así como de Turismo, quienes podrán designar a un Subsecretario como suplente. Asimismo, se podrá invitar a participar en las sesiones de la Comisión a aquellas autoridades y representantes de los sectores privado y social que tengan relación con los asuntos a tratar, quienes tendrán voz, pero no voto.
-Párrafo reformado DOF 27-05-2024
+ARTÍCULO 23.- La Comisión se integra por las personas titulares de las secretarías de Gobernación; de Relaciones Exteriores; de la Defensa Nacional; de Marina; de Seguridad y Protección Ciudadana; de Hacienda y Crédito Público; de Bienestar; de Medio Ambiente y Recursos Naturales; de Energía; de Economía; de Infraestructura, Comunicaciones y Transportes; de Trabajo y Previsión Social, así como de Turismo y de la Agencia de Transformación Digital y Telecomunicaciones, quienes podrán designar a una persona suplente, la cual deberá ser titular de una Subsecretaría o su equivalente. Asimismo, se podrá invitar a participar en las sesiones de la Comisión a aquellas autoridades y personas representantes de los sectores privado y social que tengan relación con los asuntos a tratar, quienes tendrán voz, pero no voto.
+Párrafo reformado DOF 27-05-2024, 19-11-2026
 La Comisión se reunirá semestralmente, cuando menos, y decidirá sobre los asuntos de su competencia por mayoría de votos, teniendo su presidente voto de calidad, en caso de empate.
+En las sesiones que se vayan a tratar asuntos en materia de seguridad nacional, serán invitadas permanentes las personas titulares de la Fiscalía General de la República, del Centro Nacional de Inteligencia, del Servicio de Administración Tributaria y de la Unidad de Inteligencia Financiera, quienes tendrán voz, pero no voto.
+Párrafo adicionado DOF 19-11-2026
+Sin perjuicio de lo anterior, la Comisión podrá sesionar de manera extraordinaria en cualquier momento, a convocatoria de la persona titular de la Presidencia cuando los asuntos así lo requieran. Las sesiones se llevarán a cabo de forma que se garantice el cumplimiento de los plazos previstos en la Ley.
+Párrafo adicionado DOF 19-11-2026
 Artículo reformado DOF 24-12-1996
 ARTÍCULO 24.- La Comisión será presidida por el Secretario de Economía y para su funcionamiento contará con un Secretario Ejecutivo y un Comité de Representantes.
 Artículo reformado DOF 27-05-2024
@@ -283,20 +287,60 @@ ARTÍCULO 27.- Son atribuciones del Secretario Ejecutivo de la Comisión:
 I.- Representar a la Comisión;
 II.- Notificar las resoluciones de la Comisión, a través de la Secretaría;
 III.- Realizar los estudios que le encomiende la Comisión;
-IV.- Presentar al Congreso de la Unión un informe estadístico cuatrimestral sobre el comportamiento de la inversión extranjera en el país, que incluya los sectores económicos y las regiones en las que ésta se ubica; y
-Fracción reformada DOF 24-12-1996
-V.- Las demás que le correspondan conforme a esta Ley.
+IV.- Presentar al Congreso de la Unión un informe estadístico cuatrimestral sobre el comportamiento de la inversión extranjera en el país, que incluya los sectores económicos y las regiones en las que ésta se ubica;
+Fracción reformada DOF 24-12-1996, 19-11-2026
+V.- Enviar al Congreso de la Unión semestralmente un informe de la gestión de la Comisión en materia de seguridad nacional y, en su caso, comparecer ante las comisiones competentes que la convoquen, y
+Fracción adicionada DOF 19-11-2026
+VI.- Las demás que le confiera esta Ley, su Reglamento y otras disposiciones legales o administrativas.
+Fracción reformada y recorrida DOF 19-11-2026
 
 ## Capítulo III — De la Operación de la Comisión
 
-ARTÍCULO 28.- La Comisión deberá resolver las solicitudes sometidas a su consideración dentro de un plazo que no excederá de 45 días hábiles contados a partir de la fecha de presentación de la solicitud respectiva, en los términos establecidos en el Reglamento de la presente Ley.
-En caso de que la Comisión no resuelva en el plazo señalado, la solicitud se considerará aprobada en los términos presentados. A petición expresa del interesado, la Secretaría deberá expedir la autorización correspondiente.
+ARTÍCULO 28.- La Comisión deberá resolver las solicitudes sometidas a su consideración dentro de un plazo que no excederá de cuarenta y cinco días hábiles contado a partir de la fecha de presentación de la solicitud respectiva, en los términos establecidos en el Reglamento de la presente Ley. Cuando los asuntos a tratar se refieran a cuestiones de seguridad nacional, se estará a lo dispuesto en el Título Sexto Bis de esta Ley.
+En caso de que la Comisión no resuelva en el plazo señalado, la solicitud se considerará aprobada en los términos presentados. A petición expresa de la persona interesada, la Secretaría deberá expedir la autorización correspondiente. Lo previsto en el presente párrafo no será aplicable en asuntos en materia de seguridad nacional y se deberá estar a lo dispuesto en el Título Sexto Bis de esta Ley.
+Artículo reformado DOF 19-11-2026
 ARTÍCULO 29.- Para evaluar las solicitudes que se sometan a su consideración, la Comisión atenderá a los criterios siguientes:
 I.- El impacto sobre el empleo y la capacitación de los trabajadores;
 II.- La contribución tecnológica;
-III.- El cumplimiento de las disposiciones en materia ambiental contenidas en los ordenamientos ecológicos que rigen la materia; y IV.- En general, la aportación para incrementar la competitividad de la planta productiva del país.
+III.- El cumplimiento de las disposiciones en materia ambiental contenidas en los ordenamientos ecológicos que rigen la materia;
+Fracción reformada DOF 19-11-2026
+IV.- En general, la aportación para incrementar la competitividad de la planta productiva del país, y
+Fracción reformada DOF 19-11-2026
+V.- La existencia de riesgos o amenazas a la seguridad nacional para los asuntos a que se refiere el Título Sexto Bis de esta Ley.
+Fracción adicionada DOF 19-11-2026
 La Comisión, al resolver sobre la procedencia de una solicitud, sólo podrá imponer requisitos que no distorsionen el comercio internacional.
-ARTÍCULO 30.- Por razones de seguridad nacional, la Comisión podrá impedir las adquisiciones por parte de la inversión extranjera.
+ARTÍCULO 30.- (Se deroga)
+Artículo derogado DOF 19-11-2026
+TITULO SEXTO BIS DE LA SEGURIDAD NACIONAL EN LAS INVERSIONES EXTRANJERAS
+Título adicionado DOF 19-11-2026
+
+## Capítulo I
+
+Inversiones extranjeras sujetas a escrutinio de seguridad nacional
+Capítulo adicionado DOF 19-11-2026
+ARTÍCULO 30 BIS.- Por razones de seguridad nacional, se requiere resolución favorable de la Comisión para que la inversión extranjera participe, directa o indirectamente, en un porcentaje mayor al 49% del capital social de una sociedad mexicana, en la que el valor total de sus activos, al momento de someter la solicitud de adquisición, rebase el monto que determine la Comisión mediante resolución general y tenga por actividad económica alguna de las siguientes:
+I.- Infraestructuras estratégicas ya sean físicas o virtuales, en las que se incluyen aquellas vinculadas con el sector energético, transporte, sanidad, comunicaciones, minería, tratamiento o almacenamiento de datos, sistemas digitales, aeroespacial, de defensa e instalaciones sensibles, así como de terrenos e inmuebles que sean indispensables para el uso de dichas infraestructuras;
+II.- Tecnologías críticas y productos de doble uso, incluidas la inteligencia artificial, la robótica, los semiconductores, la ciberseguridad, las tecnologías aeroespaciales, de defensa, de almacenamiento de energía, cuántica y nuclear, así como las nanotecnologías y biotecnologías;
+III.- El suministro de insumos fundamentales, en particular energía o materias primas, así como seguridad alimentaria;
+IV.- El acceso a información sensible, en particular, datos personales, o la capacidad de controlar dicha información, y V.- Las demás actividades o sectores económicos análogos o de similar naturaleza que determina la Comisión mediante resolución general.
+En el caso de que el valor total de los activos de la sociedad mexicana no supere el umbral a que se refiere este artículo, pero el porcentaje de participación que se pretenda sea superior al 49% del capital social, la presentación de la solicitud ante la Comisión será voluntaria.
+Artículo adicionado DOF 19-11-2026
+
+## Capítulo II — De la solicitud de autorización y resolución de la Comisión
+
+Capítulo adicionado DOF 19-11-2026
+ARTÍCULO 30 TER.- La solicitud de autorización a que se refiere el presente Título, deberá presentarse ante la Secretaría Técnica de la Comisión, de manera conjunta por la sociedad mexicana y el inversionista extranjero, en términos de lo dispuesto en la presente Ley y su Reglamento.
+Artículo adicionado DOF 19-11-2026
+ARTÍCULO 30 QUATER.- La Comisión deberá resolver las solicitudes sometidas a su consideración dentro de un plazo de cuarenta y cinco días hábiles contado a partir de la fecha de presentación de la solicitud respectiva, en los términos establecidos en el Reglamento de la presente Ley y, comunicará a las personas interesadas el sentido de dicha resolución, a través de la Secretaría.
+A falta de disposición expresa en la presente Ley y su Reglamento, para la atención de las solicitudes, la Comisión se estará a lo dispuesto en la Ley Federal de Procedimiento Administrativo.
+Artículo adicionado DOF 19-11-2026
+ARTÍCULO 30 QUINQUIES.- La Comisión resolverá, en cualquiera de los siguientes sentidos:
+I.- Determinar la inexistencia de riesgos o amenazas a la seguridad nacional como resultado de la evaluación realizada y; por tanto, declarar viable la adquisición de la sociedad mexicana por parte de la inversión extranjera;
+II.- Sujetar el proyecto de adquisición de la sociedad mexicana de que se trate por parte de la inversión extranjera a la modificación de dicho proyecto para la mitigación del riesgo, a cargo de las partes involucradas, o III.- Impedir la adquisición de la sociedad mexicana por parte de la inversión extranjera por seguridad nacional.
+La resolución emitida conforme a las fracciones I y II, incluirá términos y condiciones específicos por cada caso, que podrán implicar el reporte periódico a cargo de las partes involucradas y la evaluación del cumplimiento del orden jurídico nacional.
+Artículo adicionado DOF 19-11-2026
+ARTÍCULO 30 SEXIES.- Las personas integrantes de la Comisión al tratar asuntos en materia de seguridad nacional no podrán abstenerse de votar en la sesión respectiva, por lo que deberán pronunciarse en sentido favorable o en contra. Los acuerdos en sesiones donde se traten temas de seguridad nacional serán tomados por la mayoría de las personas integrantes de la Comisión.
+Artículo adicionado DOF 19-11-2026
 TITULO SEPTIMO DEL REGISTRO NACIONAL DE INVERSIONES EXTRANJERAS ARTÍCULO 31.- El Registro no tendrá carácter público, y se dividirá en las secciones que establezca su reglamento, mismo que determinará su organización, así como la información que deberá proporcionarse al propio Registro.
 ARTÍCULO 32.- Deberán inscribirse en el Registro:
 I.- Las sociedades mexicanas en las que participen, incluso a través de fideicomiso:
@@ -351,16 +395,30 @@ ARTÍCULO 36.- Las autoridades federales, estatales y municipales están obligad
 TITULO OCTAVO DE LAS SANCIONES ARTÍCULO 37.- Cuando se trate de actos efectuados en contravención a las disposiciones de esta Ley, la Secretaría podrá revocar las autorizaciones otorgadas.
 Los actos, convenios o pactos sociales y estatutarios declarados nulos por la Secretaría, por ser contrarios a lo establecido en esta Ley, no surtirán efectos legales entre las partes ni se podrán hacer valer ante terceros.
 ARTÍCULO 38.- Las infracciones a lo establecido en esta Ley y sus disposiciones reglamentarias, se sancionarán de acuerdo a lo siguiente:
-I.- En caso de que la inversión extranjera lleve a cabo actividades, adquisiciones o cualquier otro acto que para su realización requiera resolución favorable de la Comisión, sin que ésta se haya obtenido previamente, se impondrá multa de mil a cinco mil salarios;
-II.- En caso de que personas morales extranjeras realicen habitualmente actos de comercio en la República Mexicana, sin haber obtenido previamente la autorización de la Secretaría, se impondrá multa de quinientos a mil salarios;
-III.- En caso de realizar actos en contravención a lo establecido en esta Ley o en sus disposiciones reglamentarias en materia de inversión neutra, se impondrá multas de cien a trescientos salarios;
-IV.- En caso de omisión, cumplimiento extemporáneo, presentación de información incompleta o incorrecta respecto de las obligaciones de inscripción, reporte o aviso al Registro por parte de los sujetos obligados, se impondrá multa de treinta a cien salarios;
-V.- En caso de simulación de actos con el propósito de permitir el goce o la disposición de bienes inmuebles en la zona restringida a personas físicas o morales extranjeras o a sociedades mexicanas que no tengan cláusula de exclusión de extranjeros, en contravención a lo dispuesto por los Títulos Segundo y Tercero de esta Ley, se sancionará al infractor con multa hasta por el importe de la operación; y VI.- En caso de las demás infracciones a esta ley o a sus disposiciones reglamentarias, se impondrá multa de cien a mil salarios.
-Para efectos del presente artículo, por salario se entiende el salario mínimo diario general, vigente en el Distrito Federal al momento de determinarse la infracción.
+I.- En caso de que la inversión extranjera lleve a cabo actividades, adquisiciones o cualquier otro acto que para su realización requiera resolución favorable de la Comisión, sin que ésta se haya obtenido previamente, conforme a los artículos 8o. y 9o. de esta Ley, se impondrá multa de mil a cinco mil veces el valor diario de la Unidad de Medida y Actualización;
+Fracción reformada DOF 19-11-2026
+II.- En caso de que personas morales extranjeras realicen habitualmente actos de comercio en la República Mexicana, sin haber obtenido previamente la autorización de la Secretaría, se impondrá multa de quinientos a mil veces el valor diario de la Unidad de Medida y Actualización;
+Fracción reformada DOF 19-11-2026
+III.- En caso de realizar actos en contravención a lo establecido en esta Ley o en sus disposiciones reglamentarias en materia de inversión neutra, se impondrá multas de cien a trescientas veces el valor diario de la Unidad de Medida y Actualización;
+Fracción reformada DOF 19-11-2026
+IV.- En caso de omisión, cumplimiento extemporáneo, presentación de información incompleta o incorrecta respecto de las obligaciones de inscripción, reporte o aviso al Registro por parte de los sujetos obligados, se impondrá multa de treinta a cien veces el valor diario de la Unidad de Medida y Actualización;
+Fracción reformada DOF 19-11-2026
+V.- En caso de simulación de actos con el propósito de permitir el goce o la disposición de bienes inmuebles en la zona restringida a personas físicas o morales extranjeras o a sociedades mexicanas que no tengan cláusula de exclusión de extranjeros, en contravención a lo dispuesto por los Títulos Segundo y Tercero de esta Ley, se sancionará al infractor con multa hasta por el importe de la operación;
+Fracción reformada DOF 19-11-2026
+VI.- En caso de que la sociedad mexicana transmita, ceda, entregue o transfiera la participación accionaria al inversionista extranjero, a pesar de haber recibido la denegación de autorización de la adquisición por parte de la Comisión o sin haber obtenido una resolución favorable de la Comisión previamente, en términos del Título Sexto Bis de esta Ley, se impondrá una multa de cinco mil a doscientas mil veces el valor diario de la Unidad de Medida y Actualización;
+Fracción adicionada DOF 19-11-2026
+VII.- En caso de incumplimiento a las acciones de mitigación del riesgo dispuestas por la Comisión, en términos del Título Sexto Bis de esta Ley, se impondrá una multa de cinco mil a doscientas mil veces el valor diario de la Unidad de Medida y Actualización, y
+Fracción adicionada DOF 19-11-2026
+VIII.- En caso de las demás infracciones a esta Ley o a sus disposiciones reglamentarias, se impondrá multa de cien a mil veces el valor diario de la Unidad de Medida y Actualización.
+Fracción reformada y recorrida DOF 19-11-2026
+Además de las sanciones previstas en el párrafo anterior, la Comisión podrá determinar la acción de desinversión, sometida al procedimiento que así se determine.
+Párrafo adicionado DOF 19-11-2026
+La Comisión otorgará un plazo de noventa días hábiles, contado a partir del día siguiente de la notificación de la sanción a que se refiere el párrafo anterior, prorrogables por un periodo igual, para que la persona inversionista extranjera desincorpore los activos adquiridos a una empresa.
+Párrafo adicionado DOF 19-11-2026
 Para la determinación e imposición de las sanciones se deberá oír previamente al interesado y, en el caso de sanciones pecuniarias, tomar en consideración la naturaleza y la gravedad de la infracción, la capacidad económica del infractor, el tiempo transcurrido entre la fecha en que se debió cumplir la obligación y su cumplimiento o regularización, y el valor total de la operación.
 Corresponderá a la Secretaría la imposición de las sanciones, excepto por lo que hace a la infracción a la que se refiere la fracción V de este artículo y las demás relacionadas con los Títulos Segundo y Tercero de esta Ley, que serán aplicadas por la Secretaría de Relaciones Exteriores.
 La imposición de las sanciones a que se refiere el presente Título, será sin perjuicio de la responsabilidad civil o penal que en su caso corresponda.
-ARTÍCULO 39.- Los fedatarios públicos relacionarán, insertarán o agregarán al archivo oficial o apéndice de los instrumentos en que intervengan, los oficios en que consten las autorizaciones que deban expedirse en los términos de esta Ley. Cuando autoricen instrumentos en los que no se relacionen tales autorizaciones se harán acreedores a las sanciones que determinen las leyes del notariado correspondientes y la Ley Federal de Correduría Pública.
+Reforma DOF 19-11-2026: Derogó del artículo el entonces párrafo segundo ARTÍCULO 39.- Los fedatarios públicos relacionarán, insertarán o agregarán al archivo oficial o apéndice de los instrumentos en que intervengan, los oficios en que consten las autorizaciones que deban expedirse en los términos de esta Ley. Cuando autoricen instrumentos en los que no se relacionen tales autorizaciones se harán acreedores a las sanciones que determinen las leyes del notariado correspondientes y la Ley Federal de Correduría Pública.
 
 ## TRANSITORIOS
 
@@ -857,3 +915,16 @@ Se reforma el artículo 23, primer párrafo y el artículo 24 de la Ley de Inver
 
 **Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
 Ciudad de México, a 10 de abril de 2024.- Dip. Marcela Guerra Castillo, Presidenta.- Sen. Ana Lilia Rivera Rivera, Presidenta.- Dip. Karina Isabel Garivo Sánchez, Secretaria.- Sen. Verónica Noemí Camino Farjat, Secretaria.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de mayo de 2024.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Luisa María Alcalde Luján.- Rúbrica.
+DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera.
+Publicado en el Diario Oficial de la Federación el 19 de noviembre de 2026
+
+### Artículo Único
+Se reforman los artículos 23, párrafo primero; 27, fracciones IV y actual V del párrafo primero; 28; 29, fracciones III y IV del párrafo primero; y 38, fracciones I, II, III, IV, V y actual VI del párrafo primero; se adicionan un tercer y cuarto párrafo al artículo 23; una fracción V recorriéndose en su orden la fracción subsecuente al párrafo primero del artículo 27; una fracción V del párrafo primero al artículo 29; un Título Sexto Bis, el cual comprende los Capítulos I, con su artículo 30 Bis, y II, con sus artículos 30 Ter, 30 Quater, 30 Quinquies y 30 Sexies; unas fracciones VI y VII recorriéndose en su orden la fracción subsecuente al párrafo primero y un segundo y tercer párrafo al artículo 38; y se derogan el artículo 30 y el actual párrafo segundo del artículo 38, de la Ley de Inversión Extranjera, para quedar como sigue: ……..
+
+## Transitorios
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+**Segundo.-** La resolución general mediante la cual la Comisión Nacional de Inversiones Extranjeras establezca el monto previsto en el artículo 30 BIS de la Ley de Inversión Extranjera, deberá ser emitida y publicada en el Diario Oficial de la Federación, en un plazo no mayor a ciento ochenta días naturales contado a partir del día siguiente a aquel en el que se publique en el Diario Oficial de la Federación el presente Decreto.
+**Tercero.-** Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán mediante movimientos compensados, conforme a las disposiciones jurídicas aplicables con cargo al presupuesto aprobado para la Secretaría de Economía para el ejercicio fiscal correspondiente, por lo que no se autorizarán ampliaciones al presupuesto de ésta para tales fines.
+**Cuarto.-** Los asuntos que se encuentren en trámite antes de la entrada en vigor del presente Decreto, se atenderán conforme a las disposiciones que se encontraban vigentes al momento de su presentación.
+Ciudad de México, a 27 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. María Martina Kantún Can, Secretaria.- Dip. Francisco Amadeo Espinosa Ramos, Secretario.- Rúbricas." En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica.

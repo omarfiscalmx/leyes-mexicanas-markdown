@@ -85,9 +85,9 @@
     "pdf_filename_origen": "CPEUM.pdf",
     "md_slug": "CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
-    "ultima_reforma_raw": "DOF 02/06/2026",
-    "pdf_sha256": "ca63a23a4b7444ebdbdad93759fbf46bd14c069e587c5878decf89fc9c12ca8e",
-    "snapshot_date": "2026-06-25"
+    "ultima_reforma_raw": "DOF 07/10/2026",
+    "pdf_sha256": "cefb525ae8dfc97a7da40597d2ee918fe254d4bfce88301ff3c9959ced9e6e65",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "cpf",
@@ -95,9 +95,9 @@
     "pdf_filename_origen": "CPF.pdf",
     "md_slug": "CPF_codigo_penal_federal",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
-    "ultima_reforma_raw": "DOF 13/03/2026",
-    "pdf_sha256": "b51791cb04d8c716bd8a037b3af5746760c4f23f2f1727891df127ad4b1aab62",
-    "snapshot_date": "2026-06-23"
+    "ultima_reforma_raw": "DOF 13/11/2026",
+    "pdf_sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "egdf",
@@ -165,9 +165,9 @@
     "pdf_filename_origen": "LAdua.pdf",
     "md_slug": "LAdua_ley_aduanera",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
-    "ultima_reforma_raw": "DOF 27/12/2025",
-    "pdf_sha256": "43927095d22ff7bc7780e78132d2160b5050b5f76026b539daec32be09d7341d",
-    "snapshot_date": "2026-06-23"
+    "ultima_reforma_raw": "DOF 23/10/2026",
+    "pdf_sha256": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "laem",
@@ -660,6 +660,16 @@
     "snapshot_date": "2026-06-23"
   },
   {
+    "key": "ledpde",
+    "ref_abbrev": "ledpde",
+    "pdf_filename_origen": "LEDPDE.pdf",
+    "md_slug": "LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEDPDE.pdf",
+    "ultima_reforma_raw": "Sin reforma",
+    "pdf_sha256": "d9ae4d785e228229d0fc7f72461ac2c6d9d75741e38023f1f667a74b8d1a113d",
+    "snapshot_date": "2026-11-29"
+  },
+  {
     "key": "lei",
     "ref_abbrev": "lei",
     "pdf_filename_origen": "36_200521.pdf",
@@ -855,9 +865,9 @@
     "pdf_filename_origen": "LFD.pdf",
     "md_slug": "LFD_ley_federal_de_derechos",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf",
-    "ultima_reforma_raw": "DOF 28/12/2025",
+    "ultima_reforma_raw": "DOF 13/11/2026",
     "pdf_sha256": "64b08a1ff8e5c71759acf550cf9c8df7eb343ea679a2c2663d0eef3db19f10df",
-    "snapshot_date": "2026-06-23"
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lfda",
@@ -1145,9 +1155,9 @@
     "pdf_filename_origen": "LFPPI.pdf",
     "md_slug": "LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
-    "ultima_reforma_raw": "DOF 03/04/2026",
-    "pdf_sha256": "8307d90da1ad1f94c2bf22b6e2da439eb468110a935554918e75de84e3cc8d20",
-    "snapshot_date": "2026-06-25"
+    "ultima_reforma_raw": "DOF 13/11/2026",
+    "pdf_sha256": "f8e1328094617a19ed8167bc10c78d7df6feadaead0c70a3e9742af7cc5ecb7f",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lfppipp",
@@ -1560,6 +1570,16 @@
     "snapshot_date": "2026-06-23"
   },
   {
+    "key": "lgfacr",
+    "ref_abbrev": "lgfacr",
+    "pdf_filename_origen": "LGFACR.pdf",
+    "md_slug": "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGFACR.pdf",
+    "ultima_reforma_raw": "Sin reforma",
+    "pdf_sha256": "782ee47c5341d70f7c07ca48480c1538b5f363eefaaa2326d88a67cb01c9bbaf",
+    "snapshot_date": "2026-11-29"
+  },
+  {
     "key": "lgimh",
     "ref_abbrev": "lgimh",
     "pdf_filename_origen": "LGISMH.pdf",
@@ -1875,9 +1895,9 @@
     "pdf_filename_origen": "LGT.pdf",
     "md_slug": "LGT_ley_general_de_turismo",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
-    "ultima_reforma_raw": "DOF 14/11/2025",
-    "pdf_sha256": "266023204bad762583d7837b0359d869c41704fcaff52b9da6bb67071cee0ef3",
-    "snapshot_date": "2026-06-23"
+    "ultima_reforma_raw": "DOF 13/11/2026",
+    "pdf_sha256": "f6f3548d24a81d3a216427bb6b273153e6324977813549bba9cde68f19aa0a68",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lgtaip",
@@ -1955,9 +1975,9 @@
     "pdf_filename_origen": "LIE.pdf",
     "md_slug": "LIE_ley_de_inversion_extranjera",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
-    "ultima_reforma_raw": "DOF 27/05/2024",
-    "pdf_sha256": "14cd17e37e96e766c8ab74950c71186d579c0ba6cc10ac9e8b06f6194af7d953",
-    "snapshot_date": "2026-06-23"
+    "ultima_reforma_raw": "DOF 19/11/2026",
+    "pdf_sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lieps",
@@ -1967,16 +1987,6 @@
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIEPS.pdf",
     "ultima_reforma_raw": "DOF 22/12/2025",
     "pdf_sha256": "32639ede8448f91e6ddde556d4b8bceaf349b904bc21631f06e1c8a7a3d416f4",
-    "snapshot_date": "2026-06-23"
-  },
-  {
-    "key": "lif",
-    "ref_abbrev": "lif_2026",
-    "pdf_filename_origen": "LIF_2026.pdf",
-    "md_slug": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2026",
-    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2026.pdf",
-    "ultima_reforma_raw": "Sin reforma",
-    "pdf_sha256": "a305ca23bba43cddf2275067af29bb0ba35def7aedbbb0d3fc4557da9067a82c",
     "snapshot_date": "2026-06-23"
   },
   {
@@ -2005,9 +2015,9 @@
     "pdf_filename_origen": "LIGIE_2022.pdf",
     "md_slug": "LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf",
-    "ultima_reforma_raw": "DOF 23/04/2026",
-    "pdf_sha256": "a7688a47c8283f327b943e06ed948782feba2f5a0e16fe796d50d8340ce40ece",
-    "snapshot_date": "2026-06-25"
+    "ultima_reforma_raw": "DOF 13/10/2026",
+    "pdf_sha256": "955510d7ea82cf42d18c72e3146f999af254c0fda5eda3f12a1fd1c10e9864ce",
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lih",
@@ -2095,9 +2105,9 @@
     "pdf_filename_origen": "LISR.pdf",
     "md_slug": "LISR_ley_del_impuesto_sobre_la_renta",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
-    "ultima_reforma_raw": "DOF 01/04/2024",
+    "ultima_reforma_raw": "DOF 13/11/2026",
     "pdf_sha256": "803c2875c09c751c1966b8eb4dca99f460b237da4ef67ee04b4fa325d8c2f786",
-    "snapshot_date": "2026-06-23"
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "lissfam",
@@ -3125,9 +3135,9 @@
     "pdf_filename_origen": "PEF_2026.pdf",
     "md_slug": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
-    "ultima_reforma_raw": "Sin reforma",
+    "ultima_reforma_raw": "DOF 27/11/2026",
     "pdf_sha256": "02bf4543bd8e99d1bb980a3c513749114a6db35ee94a9ce8ef678cf73d95165b",
-    "snapshot_date": "2026-06-23"
+    "snapshot_date": "2026-11-29"
   },
   {
     "key": "reg_diputados",

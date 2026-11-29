@@ -2,13 +2,13 @@
   {
     "numero": "001",
     "nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
-    "dof": "DOF05/02/1917 Nuevas reformas",
-    "ultima_reforma": "DOF 02/06/2026",
+    "dof": "DOF05/02/1917 Nueva reforma",
+    "ultima_reforma": "DOF 07/10/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
     "pdf_filename": "CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos.pdf",
     "pdf_filename_origen": "CPEUM.pdf",
     "md_slug": "CPEUM_constitucion_politica_de_los_estados_unidos_mexicanos",
-    "sha256": "ca63a23a4b7444ebdbdad93759fbf46bd14c069e587c5878decf89fc9c12ca8e"
+    "sha256": "cefb525ae8dfc97a7da40597d2ee918fe254d4bfce88301ff3c9959ced9e6e65"
   },
   {
     "numero": "002",
@@ -102,12 +102,12 @@
     "numero": "010",
     "nombre": "CÓDIGO Penal Federal",
     "dof": "DOF14/08/1931 Nueva reforma",
-    "ultima_reforma": "DOF 13/03/2026",
+    "ultima_reforma": "DOF 13/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPF.pdf",
     "pdf_filename": "CPF_codigo_penal_federal.pdf",
     "pdf_filename_origen": "CPF.pdf",
     "md_slug": "CPF_codigo_penal_federal",
-    "sha256": "b51791cb04d8c716bd8a037b3af5746760c4f23f2f1727891df127ad4b1aab62"
+    "sha256": "5ac5887ce9eb08e502214e4f61aba614b40bf184607449e859d58c896b229025"
   },
   {
     "numero": "011",
@@ -134,13 +134,13 @@
   {
     "numero": "013",
     "nombre": "LEY Aduanera",
-    "dof": "DOF15/12/1995",
-    "ultima_reforma": "DOF 27/12/2025",
+    "dof": "DOF15/12/1995 Nueva reforma",
+    "ultima_reforma": "DOF 23/10/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf",
     "pdf_filename": "LAdua_ley_aduanera.pdf",
     "pdf_filename_origen": "LAdua.pdf",
     "md_slug": "LAdua_ley_aduanera",
-    "sha256": "43927095d22ff7bc7780e78132d2160b5050b5f76026b539daec32be09d7341d"
+    "sha256": "c7338696813eb8b3bd875340cd97e8c37d7c5eb9e8708df4d60341b8fd4c3ac9"
   },
   {
     "numero": "014",
@@ -649,17 +649,6 @@
     "sha256": "a9f33bb2a633b8533f902808df4d75cff31a4c71e21728b12cde45b7e229be2a"
   },
   {
-    "numero": "060",
-    "nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
-    "dof": "DOF07/11/2025",
-    "ultima_reforma": "Sin reforma",
-    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2026.pdf",
-    "pdf_filename": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2026.pdf",
-    "pdf_filename_origen": "LIF_2026.pdf",
-    "md_slug": "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2026",
-    "sha256": "a305ca23bba43cddf2275067af29bb0ba35def7aedbbb0d3fc4557da9067a82c"
-  },
-  {
     "numero": "061",
     "nombre": "LEY de Ingresos sobre Hidrocarburos",
     "dof": "DOF11/08/2014",
@@ -693,15 +682,15 @@
     "sha256": "1e049d88e21ced9b995b6727c474bcffdfd4e1a0dd4d09d2bb41ce994fe08416"
   },
   {
-    "numero": "064",
+    "numero": "065",
     "nombre": "LEY de Inversión Extranjera",
-    "dof": "DOF27/12/1993",
-    "ultima_reforma": "DOF 27/05/2024",
+    "dof": "DOF27/12/1993 Nueva reforma",
+    "ultima_reforma": "DOF 19/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIE.pdf",
     "pdf_filename": "LIE_ley_de_inversion_extranjera.pdf",
     "pdf_filename_origen": "LIE.pdf",
     "md_slug": "LIE_ley_de_inversion_extranjera",
-    "sha256": "14cd17e37e96e766c8ab74950c71186d579c0ba6cc10ac9e8b06f6194af7d953"
+    "sha256": "894055609aa9c4f2f2a6ba0c14c586e233ba1701277c59f50b00863b38b56977"
   },
   {
     "numero": "065",
@@ -847,15 +836,15 @@
     "sha256": "ee7dcf952a44974e79227e9b8b8752899672827c1adfcabedc0739ceca51e49e"
   },
   {
-    "numero": "078",
+    "numero": "079",
     "nombre": "LEY de los Impuestos Generales de Importación y de Exportación",
     "dof": "DOF07/06/2022 Nueva modificación",
-    "ultima_reforma": "DOF 23/04/2026",
+    "ultima_reforma": "DOF 13/10/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIGIE_2022.pdf",
     "pdf_filename": "LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion.pdf",
     "pdf_filename_origen": "LIGIE_2022.pdf",
     "md_slug": "LIGIE_ley_de_los_impuestos_generales_de_importacion_y_de_exportacion",
-    "sha256": "a7688a47c8283f327b943e06ed948782feba2f5a0e16fe796d50d8340ce40ece"
+    "sha256": "955510d7ea82cf42d18c72e3146f999af254c0fda5eda3f12a1fd1c10e9864ce"
   },
   {
     "numero": "079",
@@ -1243,10 +1232,10 @@
     "sha256": "32639ede8448f91e6ddde556d4b8bceaf349b904bc21631f06e1c8a7a3d416f4"
   },
   {
-    "numero": "114",
+    "numero": "115",
     "nombre": "LEY del Impuesto sobre la Renta",
-    "dof": "DOF11/12/2013",
-    "ultima_reforma": "DOF 01/04/2024",
+    "dof": "DOF11/12/2013 En actualización",
+    "ultima_reforma": "DOF 13/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
     "pdf_filename": "LISR_ley_del_impuesto_sobre_la_renta.pdf",
     "pdf_filename_origen": "LISR.pdf",
@@ -1562,10 +1551,10 @@
     "sha256": "603475aa11e46fa2fcf3b7e1c1ec111d4202070c309d1b355b834f011c226262"
   },
   {
-    "numero": "144",
+    "numero": "145",
     "nombre": "LEY Federal de Derechos",
-    "dof": "DOF31/12/1981",
-    "ultima_reforma": "DOF 28/12/2025",
+    "dof": "DOF31/12/1981 En actualización",
+    "ultima_reforma": "DOF 13/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf",
     "pdf_filename": "LFD_ley_federal_de_derechos.pdf",
     "pdf_filename_origen": "LFD.pdf",
@@ -1683,15 +1672,15 @@
     "sha256": "ea99e8d1b13b36451e69f865d4aeeca08ce847fb7dcab648e77f65ca88991a8b"
   },
   {
-    "numero": "155",
+    "numero": "156",
     "nombre": "LEY Federal de Protección a la Propiedad Industrial",
     "dof": "DOF01/07/2020 Nueva reforma",
-    "ultima_reforma": "DOF 03/04/2026",
+    "ultima_reforma": "DOF 13/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
     "pdf_filename": "LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial.pdf",
     "pdf_filename_origen": "LFPPI.pdf",
     "md_slug": "LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial",
-    "sha256": "8307d90da1ad1f94c2bf22b6e2da439eb468110a935554918e75de84e3cc8d20"
+    "sha256": "f8e1328094617a19ed8167bc10c78d7df6feadaead0c70a3e9742af7cc5ecb7f"
   },
   {
     "numero": "156",
@@ -2387,15 +2376,15 @@
     "sha256": "e81e23876bd08da81cb8392af7054f6187ad043ca8f965777b455f9d12554e8b"
   },
   {
-    "numero": "219",
+    "numero": "220",
     "nombre": "LEY General de Turismo",
-    "dof": "DOF17/06/2009",
-    "ultima_reforma": "DOF 14/11/2025",
+    "dof": "DOF17/06/2009 Nueva reforma",
+    "ultima_reforma": "DOF 13/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGT.pdf",
     "pdf_filename": "LGT_ley_general_de_turismo.pdf",
     "pdf_filename_origen": "LGT.pdf",
     "md_slug": "LGT_ley_general_de_turismo",
-    "sha256": "266023204bad762583d7837b0359d869c41704fcaff52b9da6bb67071cee0ef3"
+    "sha256": "f6f3548d24a81d3a216427bb6b273153e6324977813549bba9cde68f19aa0a68"
   },
   {
     "numero": "220",
@@ -3410,10 +3399,10 @@
     "sha256": "25c0da0a39813a4ad1a8189c67a693c131b9df2fc05689881251f15d42b9fdb3"
   },
   {
-    "numero": "312",
+    "numero": "315A",
     "nombre": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2026",
-    "dof": "DOF21/11/2025",
-    "ultima_reforma": "Sin reforma",
+    "dof": "DOF21/11/2025 Presupuesto abrogado el 01/01/2027",
+    "ultima_reforma": "DOF 27/11/2026",
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
     "pdf_filename": "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2026.pdf",
     "pdf_filename_origen": "PEF_2026.pdf",
@@ -3474,5 +3463,27 @@
     "pdf_filename_origen": "LFIIEDB.pdf",
     "md_slug": "LFIIEDB_ley_para_el_fomento_de_la_inversion_en_infraestructura_estrategica_par",
     "sha256": "fe2c431f650ba0c758bcfedf67155702c18a62cc941fbeb0e3a6db9206754eaa"
+  },
+  {
+    "numero": "046",
+    "nombre": "LEY de Economía Digital para Pagos Digitales y Electrónicos",
+    "dof": "DOF04/11/2026 Nueva Ley",
+    "ultima_reforma": "Sin reforma",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LEDPDE.pdf",
+    "pdf_filename": "LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos.pdf",
+    "pdf_filename_origen": "LEDPDE.pdf",
+    "md_slug": "LEDPDE_ley_de_economia_digital_para_pagos_digitales_y_electronicos",
+    "sha256": "d9ae4d785e228229d0fc7f72461ac2c6d9d75741e38023f1f667a74b8d1a113d"
+  },
+  {
+    "numero": "232",
+    "nombre": "LEY General para el Fortalecimiento y Armonización Catastral y Registral",
+    "dof": "DOF23/10/2026 Nueva Ley",
+    "ultima_reforma": "Sin reforma",
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGFACR.pdf",
+    "pdf_filename": "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr.pdf",
+    "pdf_filename_origen": "LGFACR.pdf",
+    "md_slug": "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr",
+    "sha256": "782ee47c5341d70f7c07ca48480c1538b5f363eefaaa2326d88a67cb01c9bbaf"
   }
 ]

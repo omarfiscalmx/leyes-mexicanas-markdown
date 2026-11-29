@@ -1,0 +1,1467 @@
+{
+  "schema_version": "1.0.0",
+  "id": "LGFACR_ley_general_para_el_fortalecimiento_y_armonizacion_catastral_y_registr",
+  "abbreviation": "LGFACR",
+  "name": "LEY General para el Fortalecimiento y Armonización Catastral y Registral",
+  "catalog_number": "232",
+  "source": {
+    "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGFACR.pdf",
+    "pdf_filename_origen": "LGFACR.pdf",
+    "dof_publication": "DOF23/10/2026 Nueva Ley",
+    "last_reform": "Sin reforma",
+    "captured_at": "2026-11-29T04:06:01.686068+00:00"
+  },
+  "preamble": [
+    {
+      "type": "paragraph",
+      "text": "LEY GENERAL PARA EL FORTALECIMIENTO Y ARMONIZACIÓN CATASTRAL Y REGISTRAL TEXTO VIGENTE Nueva Ley publicada en el Diario Oficial de la Federación el 23 de octubre de 2026 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República."
+    },
+    {
+      "type": "paragraph",
+      "text": "CLAUDIA SHEINBAUM PARDO, Presidenta de los Estados Unidos Mexicanos, a sus habitantes sabed:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Que el Honorable Congreso de la Unión, se ha servido dirigirme el siguiente DECRETO \"EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:"
+    },
+    {
+      "type": "paragraph",
+      "text": "SE EXPIDE LA"
+    }
+  ],
+  "structure": [
+    {
+      "type": "articulo",
+      "id": "articulo-articulo-unic",
+      "heading": "Artículo Único",
+      "descriptor": null,
+      "ordinal": "Artículo Único",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Se expide la Ley General para el Fortalecimiento y Armonización Catastral y Registral, para quedar como sigue:"
+        }
+      ],
+      "children": []
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-primer",
+      "heading": "TÍTULO PRIMERO",
+      "descriptor": "DE LAS DISPOSICIONES GENERALES",
+      "ordinal": "PRIMERO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-primer.capitulo-i",
+          "heading": "Capítulo I",
+          "descriptor": "Del Objeto de la Ley",
+          "ordinal": "I",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-primer.capitulo-i.articulo-1",
+              "heading": "Artículo 1",
+              "descriptor": null,
+              "ordinal": "1",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La presente Ley es de orden público, interés social y observancia general en el territorio nacional, y tiene por objeto establecer las bases, principios, criterios y mecanismos de coordinación entre la Federación, las entidades federativas y los municipios, para fortalecer, modernizar, homologar, actualizar e interoperar los catastros y los registros públicos de la propiedad, a fin de dar cumplimiento al artículo 73, fracción XXIX-R, de la Constitución Política de los Estados Unidos Mexicanos."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Las disposiciones de esta Ley serán aplicables a las autoridades facultadas para realizar funciones catastrales y registrales, así como a aquellas que generen, administren o resguarden información susceptible de vincularse en esas materias."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-primer.capitulo-i.articulo-2",
+              "heading": "Artículo 2",
+              "descriptor": null,
+              "ordinal": "2",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Para los efectos de esta Ley, con independencia de su referencia en singular o plural, se entenderá por:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Agencia: La Agencia de Transformación Digital y Telecomunicaciones;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Autoridad Catastral: Las autoridades de las entidades federativas o municipales que, conforme a la legislación aplicable ejerzan funciones relacionadas con el catastro; dentro de su respectivo ámbito de competencia territorial;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Autoridad Registral: La autoridad competente en cada entidad federativa para ejercer la función registral inmobiliaria o el Instituto Registral de cada entidad federativa;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Cartografía: Conjunto de mapas, planos, archivos vectoriales y ortofotos georreferenciados de forma impresa o digital, que muestran la representación de los Predios que componen el territorio nacional, permitiendo con ello identificar con precisión su ubicación geográfica y sus características;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Catastro: El sistema de información territorial, relativo a la propiedad inmueble, cuyo propósito principal es obtener un censo analítico de las características, físicas, cualitativas, geográficas, fiscales y administrativas de los inmuebles, permitiendo con ello el uso multifinalitario de dicho sistema;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Cédula Única Catastral y Registral: El documento electrónico o físico emitido por las autoridades competentes en materia de catastro y registro, que contiene la información general de un predio, para su plena ubicación e identificación física, que vincula la información registral y catastral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VII",
+                  "text": "Clave Única Catastral: Registro único que se asigna a un predio o unidad inmobiliaria para su identificación, cuya integración estará determinada en los lineamientos técnicos emitidos por la Secretaría en conjunto con la Agencia;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VIII",
+                  "text": "Folio Real: Conjunto de asientos realizados de manera física o electrónica referidos a un predio o inmueble, ya sea electrónico o cartular;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IX",
+                  "text": "Interoperabilidad: Capacidad de los sistemas o dispositivos para comunicarse, a fin de intercambiar y consultar información entre las distintas autoridades catastrales y registrales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "X",
+                  "text": "Ley: Ley General para el Fortalecimiento y Armonización Catastral y Registral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XI",
+                  "text": "Llave MX: Mecanismo de autenticación e identificación en medios digitales asociado a la Clave Única de Registro de Población;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XII",
+                  "text": "Ley Nacional: Ley Nacional para Eliminar Trámites Burocráticos;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XIII",
+                  "text": "Modelos para la Homologación: El Modelo para la Homologación de Trámites y Servicios Catastrales y Modelo para la Homologación de Trámites y Servicios Registrales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XIV",
+                  "text": "Modelo para la Homologación de Trámites y Servicios Catastrales: Estándar para unificar criterios, requisitos, formatos y procedimientos de atención y resolución de trámites y servicios en materia catastral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XV",
+                  "text": "Modelo para la Homologación de Trámites y Servicios Registrales: Estándar para unificar criterios, requisitos, formatos y procedimientos de atención y resolución de trámites y servicios en materia registral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XVI",
+                  "text": "Planes Nacionales: Plan Nacional Catastral y Plan Nacional Registral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XVII",
+                  "text": "Plataformas: Plataforma Catastral Municipal y Plataforma de Registros Públicos de la Propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XVIII",
+                  "text": "Plataforma Catastral Municipal: Solución tecnológica que permite gestionar de manera homologada trámites catastrales, conectar la información territorial y predial de las entidades federativas y de los municipios mediante estándares comunes e interoperabilidad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XIX",
+                  "text": "Plataforma de Registros Públicos de la Propiedad: Solución tecnológica que permite gestionar de manera homologada trámites registrales con estándares comunes, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XX",
+                  "text": "Secretaría: Secretaría de Desarrollo Agrario, Territorial y Urbano."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-primer.capitulo-ii",
+          "heading": "Capítulo II",
+          "descriptor": "De los Principios",
+          "ordinal": "II",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-primer.capitulo-ii.articulo-3",
+              "heading": "Artículo 3",
+              "descriptor": null,
+              "ordinal": "3",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Para el cumplimiento de los objetivos de esta Ley se observarán los siguientes principios:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Equidad: Promover condiciones de igualdad sustantiva en el territorio a través de la aplicación de medidas recaudatorias que disuadan la discriminación, segregación o marginación de individuos o grupos en los derechos de propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Certeza jurídica: Garantizar la seguridad patrimonial sobre los derechos de propiedad de los inmuebles, así como su cumplimiento con las disposiciones de los planes o programas de Desarrollo Urbano, Ordenamiento Territorial y Ambiental, con respeto al federalismo y la autonomía municipal;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Interoperabilidad: Garantizar la comunicación y el intercambio seguro de información entre los sistemas tecnológicos de las Autoridades Catastrales y Registrales, a fin de que los datos y documentos que obren en sus archivos o registros sean consultados o integrados por dichas Autoridades para la resolución de trámites o servicios, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Trazabilidad: Las actuaciones, registros, modificaciones y trámites realizados deberán ser asentados de forma cronológica, inalterable y auditable desde su origen hasta su estado actual."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-primer.capitulo-ii.articulo-4",
+              "heading": "Artículo 4",
+              "descriptor": null,
+              "ordinal": "4",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". A falta de disposición expresa en esta Ley, se aplicarán de manera supletoria, en lo que no se oponga a este ordenamiento:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "La Ley Federal de Procedimiento Administrativo;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "El Código Nacional de Procedimientos Civiles y Familiares;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "La Ley Nacional para Eliminar Trámites Burocráticos."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-segund",
+      "heading": "TÍTULO SEGUNDO",
+      "descriptor": "DE LAS AUTORIDADES",
+      "ordinal": "SEGUNDO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-segund.capitulo-unic",
+          "heading": "Capítulo Único",
+          "descriptor": "De las Autoridades Responsables",
+          "ordinal": "Único",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-segund.capitulo-unic.articulo-5",
+              "heading": "Artículo 5",
+              "descriptor": null,
+              "ordinal": "5",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Son responsables de implementar, supervisar y vigilar el cumplimiento de las disposiciones de esta Ley, en sus respectivos ámbitos de competencias, las siguientes:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "La Secretaría;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "La Agencia;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Las Autoridades Catastrales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Las Autoridades Registrales."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Las autoridades responsables antes mencionadas podrán colaborar y coordinarse con el Instituto Nacional de Estadística y Geografía, como organismo público autónomo de carácter técnico, para el cumplimiento del objeto de la presente Ley, dentro del ámbito de sus respectivas competencias."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-segund.capitulo-unic.articulo-6",
+              "heading": "Artículo 6",
+              "descriptor": null,
+              "ordinal": "6",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Secretaría tendrá las siguientes atribuciones:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Proponer, administrar, dictaminar y asignar los recursos presupuestales federales destinados al Programa de Modernización de los Registros Públicos de la Propiedad y Catastros para las entidades federativas y municipios; sujetándose al presupuesto de Egresos de la Federación, reglas de operación, convenios y disponibilidad presupuestaria;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Supervisar las acciones de modernización registral y catastral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Emitir los lineamientos, guías y manuales necesarios para el cumplimiento de la presente Ley, en el ámbito de sus atribuciones, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Las demás atribuciones que se establezcan en esta Ley y otras disposiciones jurídicas aplicables."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-segund.capitulo-unic.articulo-7",
+              "heading": "Artículo 7",
+              "descriptor": null,
+              "ordinal": "7",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Agencia tendrá las siguientes atribuciones:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Desarrollar y emitir los Planes Nacionales, en coordinación con la Secretaría;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Habilitar las herramientas necesarias para la implementación de los Planes Nacionales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Diseñar y emitir los Modelos para la Homologación;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Desarrollar, habilitar y administrar las Plataformas; mantenerlas técnicamente actualizadas y con mecanismos de ciberseguridad para su correcto funcionamiento;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Habilitar los accesos a las Autoridades Catastrales y Registrales de las Plataformas;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Habilitar las herramientas tecnológicas para que las Autoridades Catastrales y Registrales implementen medios de pago electrónicos o digitales para sus respectivos trámites y servicios a que se refiere la presente Ley;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VII",
+                  "text": "Asesorar, capacitar y brindar acompañamiento técnico a las Autoridades Catastrales y Registrales para la implementación de los Modelos para la Homologación, la adopción de la Clave Única Catastral y de la Cédula Única Catastral y Registral, así como para la interoperabilidad con las Plataformas;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VIII",
+                  "text": "Supervisar la adopción e implementación de los Modelos para la Homologación y de las Plataformas;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IX",
+                  "text": "Habilitar una mesa de ayuda para las Autoridades Catastrales y Registrales que adopten e implementen las Plataformas;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "X",
+                  "text": "Supervisar que las Autoridades Catastrales mantengan actualizada su cartografía catastral conforme a los plazos previstos en los lineamientos que emita para tal efecto;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XI",
+                  "text": "Habilitar mecanismos tecnológicos para interoperar las Plataformas con las plataformas digitales de las Autoridades Catastrales y Registrales, siempre que cumplan con los estándares técnicos que establezca;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XII",
+                  "text": "Emitir los lineamientos, guías y manuales necesarios para el cumplimiento de la presente Ley, en el ámbito de sus atribuciones, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "XIII",
+                  "text": "Las demás atribuciones que se establezcan en esta Ley y otras disposiciones jurídicas aplicables."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-segund.capitulo-unic.articulo-8",
+              "heading": "Artículo 8",
+              "descriptor": null,
+              "ordinal": "8",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Catastrales deberán:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Adoptar e implementar el Modelo para la Homologación de Trámites y Servicios Catastrales, conforme a los términos establecidos por la Agencia;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Proporcionar la información y documentación que le requiera la Agencia respecto de la adopción e implementación de los Modelos para la Homologación de Trámites y Servicios Catastrales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Cumplir con el Plan Nacional Catastral de conformidad con lo establecido en la presente Ley;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Adoptar e implementar la Clave Única Catastral y la Cédula Única Catastral y Registral, de conformidad con los lineamientos emitidos para tal efecto por la Secretaría y la Agencia;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Adoptar e implementar la Plataforma Catastral Municipal;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Implementar la Llave MX como el mecanismo de autenticación e identificación de las personas en medios digitales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VII",
+                  "text": "Mantener actualizada su cartografía catastral, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VIII",
+                  "text": "Las demás atribuciones que se establezcan en esta Ley y otras disposiciones jurídicas aplicables."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-segund.capitulo-unic.articulo-9",
+              "heading": "Artículo 9",
+              "descriptor": null,
+              "ordinal": "9",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Registrales deberán:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Adoptar e implementar los Modelos para la Homologación de Trámites y Servicios Registrales conforme a los términos establecidos por la Agencia;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Proporcionar la información y documentación que le requiera la Agencia respecto de la adopción e implementación de los Modelos para la Homologación de Trámites y Servicios;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Cumplir con el Plan Nacional Registral de conformidad con lo establecido en la presente Ley;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Adoptar e implementar la Cédula Única Catastral y Registral, de conformidad con los lineamientos emitidos para tal efecto;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Adoptar e implementar la Plataforma de Registros Públicos de la Propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Implementar la Llave MX como el mecanismo de autenticación e identificación de las personas en medios digitales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VII",
+                  "text": "Las demás atribuciones que se establezcan en esta Ley y otras disposiciones jurídicas aplicables."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-tercer",
+      "heading": "TÍTULO TERCERO",
+      "descriptor": "DEL PLAN NACIONAL CATASTRAL",
+      "ordinal": "TERCERO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-tercer.capitulo-i",
+          "heading": "Capítulo I",
+          "descriptor": "De la Integración y Objeto del Plan Nacional Catastral",
+          "ordinal": "I",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-10",
+              "heading": "Artículo 10",
+              "descriptor": null,
+              "ordinal": "10",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Catastral es el instrumento de carácter nacional que establece las directrices, prioridades y acciones para orientar el desarrollo, fortalecimiento, modernización y coordinación de la función catastral en el territorio nacional, así como para promover la integración, actualización, homologación, interoperabilidad y aprovechamiento de la información catastral, con el propósito de contribuir a una gestión integral del territorio y a la adecuada identificación de los bienes inmuebles."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-11",
+              "heading": "Artículo 11",
+              "descriptor": null,
+              "ordinal": "11",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Catastral tendrá por objeto:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Desarrollar y fortalecer los catastros;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Homologar los procesos, requisitos, criterios técnicos, trámites y servicios catastrales, de conformidad con la Ley Nacional;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Impulsar la actualización permanente de la información catastral;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Adoptar e implementar por parte de las Autoridades Catastrales la Plataforma Catastral Municipal;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Establecer estándares, normas técnicas, modelos de datos y metodologías comunes;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Fortalecer las capacidades institucionales de las Autoridades Catastrales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VII",
+                  "text": "Establecer mecanismos de seguimiento y evaluación que permitan medir el grado de cumplimiento de sus objetivos y metas."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-12",
+              "heading": "Artículo 12",
+              "descriptor": null,
+              "ordinal": "12",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La aplicación del Plan Nacional Catastral se regirá por los principios de concurrencia, corresponsabilidad y apoyo técnico mutuo, con pleno respeto al ámbito competencial de los municipios en términos del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Los municipios podrán suscribir convenios de coordinación con los gobiernos de las entidades federativas, la Agencia y la Secretaría para fortalecer sus capacidades técnicas."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-13",
+              "heading": "Artículo 13",
+              "descriptor": null,
+              "ordinal": "13",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Agencia coordinará con la Secretaría, las entidades federativas y los municipios la implementación del Plan Nacional Catastral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-14",
+              "heading": "Artículo 14",
+              "descriptor": null,
+              "ordinal": "14",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Catastrales implementarán, en el ámbito de sus respectivas competencias, las acciones necesarias para cumplir los objetivos, metas y líneas de acción establecidas en el Plan Nacional Catastral, de conformidad con sus atribuciones y disponibilidad presupuestaria."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-i.articulo-15",
+              "heading": "Artículo 15",
+              "descriptor": null,
+              "ordinal": "15",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Catastral se integrará por las siguientes herramientas:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "La Plataforma Catastral Municipal;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "El Modelo para la Homologación de Trámites y Servicios Catastrales;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "El Modelo Nacional para la Integración de la Clave Única Catastral, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Las demás que determine la Agencia o la Secretaría."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-tercer.capitulo-ii",
+          "heading": "Capítulo II",
+          "descriptor": "De la Plataforma Catastral Municipal",
+          "ordinal": "II",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-16",
+              "heading": "Artículo 16",
+              "descriptor": null,
+              "ordinal": "16",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma Catastral Municipal constituirá un mecanismo de coordinación tecnológica entre la Federación, entidades federativas y municipios para el fortalecimiento de la función catastral y la actualización de la Cartografía."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-17",
+              "heading": "Artículo 17",
+              "descriptor": null,
+              "ordinal": "17",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma Catastral Municipal se integrará, al menos, por los siguientes elementos:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Mapa base con la Cartografía que integrará la propiedad civil, social y pública del país;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Módulo de gestión de trámites y servicios;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Módulo de gestión del impuesto predial;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Módulo para habilitar pagos digitales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Módulo de orientación e información."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-18",
+              "heading": "Artículo 18",
+              "descriptor": null,
+              "ordinal": "18",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El mecanismo de autenticación e identificación para la solicitud y gestión de trámites y servicios a través de la Plataforma Catastral Municipal será con Llave MX, en los términos de la Ley Nacional."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-19",
+              "heading": "Artículo 19",
+              "descriptor": null,
+              "ordinal": "19",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Los trámites, servicios o actuaciones que se realicen a través de la Plataforma Catastral Municipal producirán los mismos efectos jurídicos que los presenciales, y las notificaciones serán igualmente válidas, y tendrán equivalencia jurídica y probatoria que las notificaciones físicas, conforme a los lineamientos que expida para tal efecto la Agencia."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-20",
+              "heading": "Artículo 20",
+              "descriptor": null,
+              "ordinal": "20",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma Catastral Municipal deberá interoperar con la Plataforma de Registros Públicos de la Propiedad para vincular la Clave Única Catastral con el Folio Real de los Registros Públicos de la Propiedad de cada inmueble, a fin de generar la Cédula Única Catastral y Registral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-ii.articulo-21",
+              "heading": "Artículo 21",
+              "descriptor": null,
+              "ordinal": "21",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La gestión y uso de la información y datos catastrales contenidos en la Plataforma Catastral Municipal con motivo de la solicitud y resolución de trámites y servicios, así como los datos catastrales, corresponde única y exclusivamente al ámbito de competencia y responsabilidad de cada una de las Autoridades Catastrales."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-tercer.capitulo-iii",
+          "heading": "Capítulo III",
+          "descriptor": "Del Modelo para la Homologación de Trámites y Servicios Catastrales",
+          "ordinal": "III",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iii.articulo-22",
+              "heading": "Artículo 22",
+              "descriptor": null,
+              "ordinal": "22",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Modelo para la Homologación de Trámites y Servicios Catastrales, en términos de la Ley Nacional, establece los trámites o servicios, requisitos y tiempos de resolución de observancia obligatoria para las Autoridades Catastrales del país, a fin de homologar y estandarizar sus procedimientos."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iii.articulo-23",
+              "heading": "Artículo 23",
+              "descriptor": null,
+              "ordinal": "23",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Catastrales, en el respectivo ámbito de su competencia, deberán adoptar e implementar el Modelo para la Homologación de Trámites y Servicios Catastrales que emita la Agencia, en términos de la Ley Nacional y conforme a los Lineamientos para la Implementación del Modelo Nacional de Homologación de Trámites y Servicios, Compartición de Soluciones Tecnológicas y Desarrollo de Capacidades Públicas."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-tercer.capitulo-iv",
+          "heading": "Capítulo IV",
+          "descriptor": "Del Modelo Nacional para la Integración de la Clave Única Catastral",
+          "ordinal": "IV",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iv.articulo-24",
+              "heading": "Artículo 24",
+              "descriptor": null,
+              "ordinal": "24",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Clave Única Catastral se integrará conforme al estándar y criterios técnicos que emita la Secretaría, en conjunto con la Agencia, a través del Modelo Nacional para la Integración de la Clave Única Catastral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iv.articulo-25",
+              "heading": "Artículo 25",
+              "descriptor": null,
+              "ordinal": "25",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Clave Única Catastral tendrá por objeto identificar de manera inequívoca cada inmueble para facilitar la integración, actualización y consulta de la información catastral en la Plataforma Catastral Municipal; y su vinculación con el Folio Real de cada predio o unidad inmobiliaria."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iv.articulo-26",
+              "heading": "Artículo 26",
+              "descriptor": null,
+              "ordinal": "26",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Catastrales conforme a su ámbito de competencia, deberán asignar una Clave Única Catastral a cada predio o unidad inmobiliaria que se inscriba en su registro catastral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iv.articulo-27",
+              "heading": "Artículo 27",
+              "descriptor": null,
+              "ordinal": "27",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La asignación de la Clave Única Catastral se realizará con base en los estándares y procedimientos establecidos en los lineamientos que al efecto emita la Secretaría en conjunto con la Agencia."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-tercer.capitulo-iv.articulo-28",
+              "heading": "Artículo 28",
+              "descriptor": null,
+              "ordinal": "28",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La asignación de la Clave Única Catastral no constituirá, por sí misma, prueba plena de propiedad, posesión, superficie o colindancias, ni convalida actos nulos o irregulares, reconocimiento, constitución, transmisión, modificación o extinción de derechos de propiedad o posesión sobre un predio o una unidad inmobiliaria."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-cuart",
+      "heading": "TÍTULO CUARTO",
+      "descriptor": "DEL PLAN NACIONAL REGISTRAL",
+      "ordinal": "CUARTO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-cuart.capitulo-i",
+          "heading": "Capítulo I",
+          "descriptor": "De la Integración y Objeto del Plan Nacional Registral",
+          "ordinal": "I",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-29",
+              "heading": "Artículo 29",
+              "descriptor": null,
+              "ordinal": "29",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Registral es el instrumento de carácter nacional que establece las directrices, prioridades y acciones para orientar el desarrollo, fortalecimiento, modernización y coordinación de la función registral en el territorio nacional."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-30",
+              "heading": "Artículo 30",
+              "descriptor": null,
+              "ordinal": "30",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Registral tendrá por objeto:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Desarrollar y fortalecer los Registros Públicos de la Propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Homologar los procesos, requisitos, criterios técnicos, trámites y servicios registrales, de conformidad con la Ley Nacional;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Adoptar por parte de las Autoridades Registrales la implementación de la Plataforma de Registros Públicos de la Propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "IV",
+                  "text": "Establecer estándares, normas técnicas, modelos de datos y metodologías comunes;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "V",
+                  "text": "Fortalecer las capacidades institucionales de las Autoridades Registrales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "VI",
+                  "text": "Establecer mecanismos de seguimiento y evaluación que permitan medir el grado de cumplimiento de sus objetivos y metas."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-31",
+              "heading": "Artículo 31",
+              "descriptor": null,
+              "ordinal": "31",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La aplicación del Plan Nacional Registral se regirá por los principios de concurrencia, publicidad, corresponsabilidad y apoyo técnico mutuo entre la Federación y las entidades federativas, las cuales podrán suscribir convenios de coordinación con la Agencia y la Secretaría para fortalecer sus capacidades técnicas."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-32",
+              "heading": "Artículo 32",
+              "descriptor": null,
+              "ordinal": "32",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Agencia coordinará con la Secretaría y las entidades federativas la implementación del Plan Nacional Registral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-33",
+              "heading": "Artículo 33",
+              "descriptor": null,
+              "ordinal": "33",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las autoridades registrales implementarán, en el ámbito de sus respectivas competencias, las acciones necesarias para cumplir los objetivos, metas y líneas de acción establecidas en el Plan Nacional Registral, de conformidad con sus atribuciones y disponibilidad presupuestaria."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-i.articulo-34",
+              "heading": "Artículo 34",
+              "descriptor": null,
+              "ordinal": "34",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Plan Nacional Registral se integrará por las siguientes herramientas:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "La Plataforma de Registros Públicos de la Propiedad;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "El Modelo para la Homologación de Trámites y Servicios Registrales, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "Las demás que determine la Agencia o la Secretaría."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-cuart.capitulo-ii",
+          "heading": "Capítulo II",
+          "descriptor": "De la Plataforma de Registros Públicos de la Propiedad",
+          "ordinal": "II",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-35",
+              "heading": "Artículo 35",
+              "descriptor": null,
+              "ordinal": "35",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma de Registros Públicos de la Propiedad constituirá un mecanismo de coordinación tecnológica en las entidades federativas para el fortalecimiento de la función registral nacional."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-36",
+              "heading": "Artículo 36",
+              "descriptor": null,
+              "ordinal": "36",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma de Registros Públicos de la Propiedad se integrará al menos, por los siguientes elementos:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Módulo de gestión de trámites y servicios, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Módulo para habilitar pagos digitales."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-37",
+              "heading": "Artículo 37",
+              "descriptor": null,
+              "ordinal": "37",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El mecanismo de autenticación e identificación para la solicitud y gestión de trámites y servicios a través de la Plataforma de Registros Públicos de la Propiedad será con Llave MX, en los términos de la Ley Nacional."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-38",
+              "heading": "Artículo 38",
+              "descriptor": null,
+              "ordinal": "38",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Los trámites, servicios o actuaciones que se realicen a través de la Plataforma de Registros Públicos de la Propiedad producirán los mismos efectos jurídicos que los presenciales, y las notificaciones serán igualmente válidas, y tendrán equivalencia jurídica y probatoria que las notificaciones físicas, conforme a los lineamientos que expida para tal efecto la Agencia."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-39",
+              "heading": "Artículo 39",
+              "descriptor": null,
+              "ordinal": "39",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Plataforma de Registros Públicos de la Propiedad deberá interoperar con la Plataforma Catastral Municipal para vincular el Folio Real con la Clave Única Catastral de cada inmueble, a fin de generar la Cédula Única Catastral y Registral."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-ii.articulo-40",
+              "heading": "Artículo 40",
+              "descriptor": null,
+              "ordinal": "40",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La gestión y uso de la información y datos registrales contenidos en la Plataforma de Registros Públicos de la Propiedad con motivo de la solicitud y resolución de trámites y servicios, así como los datos registrales, corresponde única y exclusivamente al ámbito de competencia y responsabilidad de cada una de las Autoridades Registrales."
+                }
+              ],
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "capitulo",
+          "id": "titulo-cuart.capitulo-iii",
+          "heading": "Capítulo III",
+          "descriptor": "Del Modelo para la Homologación de Trámites",
+          "ordinal": "III",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "y Servicios Registrales"
+            }
+          ],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-iii.articulo-41",
+              "heading": "Artículo 41",
+              "descriptor": null,
+              "ordinal": "41",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El Modelo para la Homologación de Trámites y Servicios Registrales, en términos de la Ley Nacional, establece los trámites o servicios, requisitos y tiempos de resolución de observancia obligatoria para las Autoridades Registrales del país, a fin de homologar y estandarizar sus procedimientos."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-cuart.capitulo-iii.articulo-42",
+              "heading": "Artículo 42",
+              "descriptor": null,
+              "ordinal": "42",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Registrales, en el respectivo ámbito de su competencia, deberán adoptar e implementar el Modelo para la Homologación de Trámites y Servicios Registrales que emita la Agencia, en términos de la Ley Nacional y conforme a los Lineamientos para la Implementación del Modelo Nacional de Homologación de Trámites y Servicios, Compartición de Soluciones Tecnológicas y Desarrollo de Capacidades Públicas."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-quint",
+      "heading": "TÍTULO QUINTO",
+      "descriptor": "DE LA VINCULACIÓN ENTRE EL CATASTRO Y EL REGISTRO PÚBLICO DE LA PROPIEDAD",
+      "ordinal": "QUINTO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-quint.capitulo-unic",
+          "heading": "Capítulo Único",
+          "descriptor": "De la Interoperabilidad del Catastro y el Registro Público de la Propiedad",
+          "ordinal": "Único",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-quint.capitulo-unic.articulo-43",
+              "heading": "Artículo 43",
+              "descriptor": null,
+              "ordinal": "43",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". La Cédula Única Catastral y Registral es el mecanismo de vinculación entre el Catastro y el Registro Público de la Propiedad, a través de la Clave Única Catastral y el Folio Real de cada inmueble."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "La Cédula Única Catastral y Registral deberá integrar la información del predio o unidad inmobiliaria que resulte necesaria para su vinculación de conformidad con los lineamientos que para tal efecto emita la Agencia en conjunto con la Secretaría, para su integración, adopción e implementación."
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-quint.capitulo-unic.articulo-44",
+              "heading": "Artículo 44",
+              "descriptor": null,
+              "ordinal": "44",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". Las Autoridades Catastrales y Registrales, en el ámbito de sus respectivas competencias, deberán intercambiar la información necesaria para garantizar la identificación, vinculación y actualización de los bienes inmuebles en sus respectivos sistemas, así como para detectar posibles inconsistencias entre la información catastral y registral, para su corrección, en términos de la normatividad aplicable."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "El intercambio de información se realizará mediante mecanismos interoperables, conforme a las disposiciones aplicables, garantizando la protección de datos personales, archivos, transparencia, integridad, seguridad y trazabilidad de la información."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "titulo",
+      "id": "titulo-sext",
+      "heading": "TÍTULO SEXTO",
+      "descriptor": "DE LAS RESPONSABILIDADES ADMINISTRATIVAS DE LAS PERSONAS SERVIDORAS PÚBLICAS",
+      "ordinal": "SEXTO",
+      "content": [],
+      "children": [
+        {
+          "type": "capitulo",
+          "id": "titulo-sext.capitulo-unic",
+          "heading": "Capítulo Único",
+          "descriptor": "De las Personas Servidoras Públicas",
+          "ordinal": "Único",
+          "content": [],
+          "children": [
+            {
+              "type": "articulo",
+              "id": "titulo-sext.capitulo-unic.articulo-45",
+              "heading": "Artículo 45",
+              "descriptor": null,
+              "ordinal": "45",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": ". El incumplimiento de las obligaciones previstas en esta Ley, y en las disposiciones que de ella se deriven, por parte de las personas servidoras públicas, será sancionado de conformidad con la Ley General de Responsabilidades Administrativas y, en su caso, con las disposiciones locales aplicables, de acuerdo con el ámbito de competencia correspondiente."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Lo anterior será sin perjuicio de las responsabilidades civiles, penales o de cualquier otra naturaleza que resulten procedentes conforme a las disposiciones jurídicas aplicables."
+                }
+              ],
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se derogan todas aquellas disposiciones que se opongan a lo dispuesto en la presente Ley."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-tercer",
+          "heading": "Tercero",
+          "descriptor": null,
+          "ordinal": "Tercero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "En un plazo no mayor a treinta días hábiles contados a partir de la entrada en vigor del presente Decreto, la Agencia de Transformación Digital y Telecomunicaciones deberá emitir los Lineamientos para la implementación de los Planes Nacionales, los cuales serán de observancia obligatoria para las Autoridades Catastrales y Registrales."
+            },
+            {
+              "type": "paragraph",
+              "text": "En un plazo no mayor a treinta días hábiles contados a partir de la entrada en vigor del presente Decreto, la Secretaría de Desarrollo Agrario, Territorial y Urbano y la Agencia de Transformación Digital y Telecomunicaciones deberán emitir los Lineamientos para la integración, adopción e implementación de la Clave Única Catastral y la Cédula Única Catastral y Registral."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-cuart",
+          "heading": "Cuarto",
+          "descriptor": null,
+          "ordinal": "Cuarto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "La Agencia de Transformación Digital y Telecomunicaciones, en un plazo no mayor a treinta días hábiles contados a partir del día siguiente a la entrada en vigor del presente Decreto, deberá habilitar las Plataformas."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-quint",
+          "heading": "Quinto",
+          "descriptor": null,
+          "ordinal": "Quinto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las Autoridades Catastrales y Registrales adoptarán e implementarán los Modelos para la Homologación de Trámites y Servicios Catastrales y Registrales, así como las Plataformas a más tardar el 31 de diciembre de 2026, a fin de que entren en operación el 1 de enero de 2027, conforme a lo dispuesto en la Ley Nacional para Eliminar Trámites Burocráticos y los Lineamientos para la Implementación del Modelo Nacional de Homologación de Trámites y Servicios, Compartición de Soluciones Tecnológicas y Desarrollo de Capacidades Públicas; lo anterior conforme al calendario que dé a conocer la Agencia de Transformación Digital y Telecomunicaciones en el Diario Oficial de la Federación, tomando en cuenta las capacidades técnicas y operativas."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-sext",
+          "heading": "Sexto",
+          "descriptor": null,
+          "ordinal": "Sexto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los Poderes Legislativos de las Entidades Federativas deberán realizar las adecuaciones a su marco legal o emitir la legislación correspondiente con la finalidad de instrumentar el presente Decreto, a más tardar dentro de los ciento ochenta días posteriores a la entrada en vigor del mismo y prever en sus respectivos Presupuestos y leyes de Egresos, los recursos necesarios para la implementación de la presente Ley."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-septim",
+          "heading": "Séptimo",
+          "descriptor": null,
+          "ordinal": "Séptimo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Dentro del plazo de ciento ochenta días hábiles, contado a partir de la entrada en vigor del presente Decreto, las personas titulares de los Poderes Ejecutivos de las Entidades Federativas y los municipios deberán llevar a cabo las acciones necesarias para la armonización de la normatividad que resulte procedente para el cumplimiento de la presente Ley, sin perjuicio de los plazos y procedimientos previstos en la Ley Nacional para Eliminar Trámites Burocráticos y las disposiciones que de ella derivan."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-octav",
+          "heading": "Octavo",
+          "descriptor": null,
+          "ordinal": "Octavo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto autorizado a los ejecutores de gasto correspondientes, por lo que no incrementará su presupuesto regularizable de gasto de operación y de servicios personales, y no se autorizarán recursos adicionales para el ejercicio fiscal ni subsecuentes."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 14 de octubre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Sen. Juanita Guerra Mena, Secretaria.Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 23 de octubre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.Rúbrica."
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -3,13 +3,13 @@
   "id": "LFPPI_ley_federal_de_proteccion_a_la_propiedad_industrial",
   "abbreviation": "LFPPI",
   "name": "LEY Federal de Protección a la Propiedad Industrial",
-  "catalog_number": "155",
+  "catalog_number": "156",
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPPI.pdf",
     "pdf_filename_origen": "LFPPI.pdf",
     "dof_publication": "DOF01/07/2020 Nueva reforma",
-    "last_reform": "DOF 03/04/2026",
-    "captured_at": "2026-06-25T14:53:01.283998+00:00"
+    "last_reform": "DOF 13/11/2026",
+    "captured_at": "2026-11-29T04:06:09.065440+00:00"
   },
   "preamble": [
     {
@@ -261,11 +261,11 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "XI.- Emitir los dictámenes técnicos que le sean requeridos por las personas particulares, por el Ministerio Público Federal o por cualquier otra autoridad judicial o administrativa; efectuar las diligencias y recabar las pruebas que sean necesarias para su emisión;"
+                  "text": "XI.- Emitir los dictámenes técnicos en las materias de su competencia que le sean requeridos por las personas particulares, por el Ministerio Público Federal o por cualquier otra autoridad judicial o administrativa, los cuales no prejuzgarán sobre las acciones legales que procedan; efectuar las diligencias y recabar las pruebas que sean necesarias para su emisión;"
                 },
                 {
                   "type": "reform_note",
-                  "text": "Fracción reformada DOF 03-04-2026",
+                  "text": "Fracción reformada DOF 03-04-2026, 13-11-2026",
                   "action": "reformado",
                   "dof_date": "03-04-2026"
                 },
@@ -12399,7 +12399,13 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "I.- Falsificar una marca con fines de especulación comercial."
+                  "text": "I.- Falsificar una marca a escala comercial."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Párrafo reformado DOF 13-11-2026",
+                  "action": "reformado",
+                  "dof_date": "13-11-2026"
                 },
                 {
                   "type": "paragraph",
@@ -12417,7 +12423,17 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "II.- Producir, almacenar, transportar, introducir al país, distribuir o vender con fines de especulación comercial, objetos que ostenten falsificaciones de marcas, así como aportar o proveer de cualquier forma, a sabiendas, materias primas o insumos destinados a la producción de objetos que ostenten dichas falsificaciones;"
+                  "text": "II.- Producir, almacenar, transportar, introducir al país, exportar, distribuir o vender a escala comercial, objetos que ostenten falsificaciones de marcas."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Igual pena se impondrá a quienes, a sabiendas y de cualquier forma, aporten o provean materias primas o insumos destinados a la producción de objetos que ostenten dichas falsificaciones, o suministren recursos económicos o de cualquier especie, para financiar la realización de las conductas descritas en esta fracción;"
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Fracción reformada DOF 13-11-2026",
+                  "action": "reformado",
+                  "dof_date": "13-11-2026"
                 },
                 {
                   "type": "paragraph",
@@ -12503,7 +12519,13 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Los delitos previstos en las fracciones I a VI de este artículo se perseguirán por querella de parte ofendida. Los delitos contemplados en las fracciones VII y VIII se perseguirán de oficio o por denuncia."
+                  "text": "Los delitos previstos en las fracciones III a VI del presente artículo se perseguirán por querella de parte ofendida. Los delitos contemplados en las fracciones I, II, VII y VIII se perseguirán de oficio por el Ministerio Público de la Federación."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Párrafo reformado DOF 13-11-2026",
+                  "action": "reformado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -12528,6 +12550,26 @@
             },
             {
               "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-403",
+              "heading": "Artículo 403",
+              "descriptor": null,
+              "ordinal": "403",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Bis.- Se impondrá de uno a cinco años de prisión y multa de mil a diez mil Unidades de Medida y Actualización vigente al momento en que se cometa el delito, a quien utilice, reproduzca, imite o incorpore, a escala comercial, la identidad gráfica institucional, dominios electrónicos o cualquier documento de carácter oficial, perteneciente a cualquier institución pública de los tres órdenes de gobierno, para inducir al error o engaño con la intención de cometer un ilícito sobre el origen oficial de una comunicación, documento, plataforma, servicio, sistema informático o cualquier otra actuación atribuible a una institución pública, a través de cualquier medio."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
               "id": "titulo-septim.capitulo-ii.articulo-404",
               "heading": "Artículo 404",
               "descriptor": null,
@@ -12535,21 +12577,17 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Se impondrá de dos a seis años de prisión y multa de mil a cien mil unidades de medida y actualización, vigente al momento en que se cometa el delito, a la persona que venda a cualquier persona consumidora final en vías o en lugares públicos, en forma dolosa y con fin de especulación comercial, objetos que ostenten falsificaciones de marcas protegidas por esta Ley."
+                  "text": ".- Se impondrá de dos a seis años de prisión y multa de mil a cien mil Unidades de Medida y Actualización, vigente al momento en que se cometa el delito, a la persona que venda u ofrezca en venta, a escala comercial, a cualquier persona consumidora final en vías o en lugares públicos, objetos que ostenten falsificaciones de marcas protegidas por esta Ley."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Si la venta o la oferta en venta, a escala comercial, se realiza en establecimientos comerciales, locales fijos, puestos temporales o semifijos, de forma física o empleando medios electrónicos; o si dicha actividad se ejecuta de manera organizada, sistemática o reiterada, se impondrá la pena de cuatro a diez años de prisión y multa de dos mil a doscientas cincuenta mil Unidades de Medida y Actualización, vigente al momento en que se cometa el ilícito."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Párrafo reformado DOF 03-04-2026",
+                  "text": "Artículo reformado DOF 03-04-2026, 13-11-2026",
                   "action": "reformado",
                   "dof_date": "03-04-2026"
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Si la venta se realiza en establecimientos comerciales, o de manera organizada o permanente, se impondrán de tres a diez años de prisión y multa de dos mil a doscientas cincuenta mil unidades de medida y actualización, vigente al momento en que se cometa el ilícito."
-                },
-                {
-                  "type": "paragraph",
-                  "text": "Los delitos a los que se refiere el presente artículo se perseguirán de oficio."
                 }
               ],
               "children": []
@@ -12563,7 +12601,13 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Para que el Ministerio Público ejercite la acción penal, en los supuestos previstos en las fracciones I y II del artículo 402, se requerirá que el Instituto en un plazo que no exceda de 30 días hábiles emita un dictamen técnico en el que no se prejuzgará sobre las acciones civiles o penales que procedan."
+                  "text": ".- Derogado."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo derogado DOF 13-11-2026",
+                  "action": "derogado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -12577,13 +12621,160 @@
               "content": [
                 {
                   "type": "paragraph",
-                  "text": ".- Independientemente del ejercicio de la acción penal, la persona perjudicada por cualquiera de los delitos a que esta Ley se refiere podrá demandar de la o las personas autoras de éstos, la reparación y el pago de los daños y perjuicios sufridos con motivo de dichos delitos, en los términos previstos en el artículo 396 de esta Ley."
+                  "text": ".- El monto de la reparación del daño a la que se refiere el artículo 30 del Código Penal Federal, en ningún caso podrá ser inferior al cuarenta por ciento del precio de venta al público de cada producto o servicio legítimo correspondiente a aquellos que sean objeto de la conducta."
                 },
                 {
                   "type": "reform_note",
-                  "text": "Artículo reformado DOF 03-04-2026",
+                  "text": "Artículo reformado DOF 03-04-2026, 13-11-2026",
                   "action": "reformado",
                   "dof_date": "03-04-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-406",
+              "heading": "Artículo 406",
+              "descriptor": null,
+              "ordinal": "406",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Bis.- Para efectos de la reparación del daño, la víctima u ofendido podrá optar por recibir una cantidad resarcitoria."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "El monto de la cantidad resarcitoria a que refiere el párrafo anterior se fijará independientemente del valor o cantidad de los productos o servicios involucrados y no podrá ser menor a trescientas cuarenta ni mayor a cincuenta mil Unidades de Medida y Actualización, considerando:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Los medios empleados y las circunstancias de modo, tiempo y lugar de la comisión de la conducta;"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "El alcance de la difusión e impacto en la explotación normal del derecho afectado, y"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "III",
+                  "text": "La magnitud del perjuicio causado o el beneficio económico probable que se pretendía obtener mediante la comisión del hecho delictuoso."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-406",
+              "heading": "Artículo 406",
+              "descriptor": null,
+              "ordinal": "406",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Ter.- Para efectos de este Capítulo, la escala comercial incluye:"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "I",
+                  "text": "Los actos de comercio o actividades que busquen un beneficio económico o ganancia financiera, cuando sean:"
+                },
+                {
+                  "type": "inciso",
+                  "ordinal": "a",
+                  "text": "Una consecuencia directa o inmediata por la explotación de los derechos protegidos por esta Ley, o"
+                },
+                {
+                  "type": "inciso",
+                  "ordinal": "b",
+                  "text": "Una ventaja competitiva o un valor agregado para la actividad preponderante que el agente desarrolle en un establecimiento industrial, comercial o de servicios, incluida la obtención, uso o disposición de datos personales, o"
+                },
+                {
+                  "type": "fraccion",
+                  "ordinal": "II",
+                  "text": "Los actos que causen un impacto perjudicial significativo en el interés de la persona titular del derecho en relación con su posición en el mercado, aunque no se realicen para obtener un beneficio comercial o ganancia financiera."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Para determinar la escala comercial a que se refiere este Capítulo se requerirá que el umbral económico de la conducta sea igual o superior a ciento setenta Unidades de Medida y Actualización, calculado conforme al precio de venta al público del producto o servicio legítimo."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "En el caso de envíos en cantidades que individualmente no superen dicho monto, su valor se acumulará cuando se realicen en un periodo de hasta noventa días naturales y exista coincidencia o vinculación entre el remitente, destinatario, domicilio de entrega o red de distribución."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-406",
+              "heading": "Artículo 406",
+              "descriptor": null,
+              "ordinal": "406",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Quáter.- Quedarán exceptuadas de lo previsto en este Título las mercancías que formen parte del equipaje personal de los viajeros, conforme a las disposiciones fiscales."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-406",
+              "heading": "Artículo 406",
+              "descriptor": null,
+              "ordinal": "406",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Quinquies.- Lo dispuesto en el presente Capítulo será aplicable a las mercancías introducidas al país que se encuentren bajo control aduanero, incluyendo aquellas en tránsito o transbordo, las ubicadas en una zona de libre comercio o bajo el régimen de depósito fiscal en almacenes generales de depósito."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
+                }
+              ],
+              "children": []
+            },
+            {
+              "type": "articulo",
+              "id": "titulo-septim.capitulo-ii.articulo-406",
+              "heading": "Artículo 406",
+              "descriptor": null,
+              "ordinal": "406",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "text": "Sexies.- Cuando derivado del ejercicio de las actividades inherentes de una autoridad competente, se ubiquen mercancías en establecimientos comerciales, locales fijos, puestos temporales o semifijos o en vías o lugares públicos, cuya procedencia tenga que verificarse, las diligencias se entenderán con la persona que sea encontrada en posesión de las mercancías quien fungirá como responsable de estas."
+                },
+                {
+                  "type": "reform_note",
+                  "text": "Artículo adicionado DOF 13-11-2026",
+                  "action": "adicionado",
+                  "dof_date": "13-11-2026"
                 }
               ],
               "children": []
@@ -13588,6 +13779,108 @@
             {
               "type": "paragraph",
               "text": "Ciudad de México, a 18 de marzo de 2026.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Kenia López Rabadán, Presidenta.- Sen. María Martina Kantún Can, Secretaria.- Dip. Laura Iraís Ballesteros Mancilla, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 31 de marzo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-segund",
+          "heading": "Artículo Segundo",
+          "descriptor": null,
+          "ordinal": "Artículo Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se reforman los artículos 5, fracción XI; 402, fracciones I, primer párrafo, II, y último párrafo; 404 y 406; se adicionan los artículos 403 Bis; 406 Bis; 406 Ter; 406 Quáter; 406 Quinquies y 406 Sexies, y se deroga el artículo 405 de la Ley Federal de Protección a la Propiedad Industrial, para quedar como sigue: ……."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los procedimientos penales que se encuentren en trámite a la entrada en vigor del presente Decreto continuarán sustanciándose y se resolverán conforme a las disposiciones vigentes al momento de su comisión, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-tercer",
+          "heading": "Tercero",
+          "descriptor": null,
+          "ordinal": "Tercero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Los procedimientos penales iniciados en contra de personas jurídicas con anterioridad a la entrada en vigor del presente Decreto, por los delitos previstos en el artículo 223 de la Ley de la Propiedad Industrial abrogada mediante el Decreto por el que se expide la Ley Federal de Protección a la Propiedad Industrial y se abroga la Ley de la Propiedad Industrial, publicado en el Diario Oficial de la Federación el 1 de julio de 2020, continuarán su trámite y se resolverán conforme a las disposiciones sustantivas y adjetivas vigentes al momento de la comisión de los hechos, salvo que las nuevas disposiciones resulten más favorables a la persona imputada, acusada o sentenciada, en cuyo caso se aplicará la ley más beneficiosa."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-cuart",
+          "heading": "Cuarto",
+          "descriptor": null,
+          "ordinal": "Cuarto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para las personas ejecutoras de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate y subsecuentes."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-quint",
+          "heading": "Quinto",
+          "descriptor": null,
+          "ordinal": "Quinto",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se derogan todas las disposiciones legales que se opongan al presente Decreto."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 21 de octubre de 2026.- Sen. Higinio Martínez Miranda, Presidente.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen. María Martina Kantún Can, Secretaria.- Dip. Julieta Villalpando Riquelme, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de noviembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []
