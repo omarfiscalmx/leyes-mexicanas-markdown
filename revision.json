@@ -1,12 +1,13 @@
 {
- "fecha": "2026-11-29",
- "resultado": "reformas aplicadas en 2 ley(es)",
- "codigo": 10,
- "leyes": [
-  "PEF_presupuesto_de_egresos_de_la_federacion_para_el_ejercicio_fiscal_2027",
-  "LIF_ley_de_ingresos_de_la_federacion_para_el_ejercicio_fiscal_de_2027"
- ],
+ "fecha": "2026-12-01",
+ "resultado": "sin reformas nuevas",
+ "codigo": 0,
+ "leyes": [],
  "historial": [
+  {
+   "fecha": "2026-11-29",
+   "resultado": "reformas aplicadas en 2 ley(es)"
+  },
   {
    "fecha": "2026-11-29",
    "resultado": "reformas aplicadas en 12 ley(es)"
