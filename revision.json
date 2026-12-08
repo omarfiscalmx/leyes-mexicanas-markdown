@@ -1,9 +1,13 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-08",
  "resultado": "sin reformas nuevas",
  "codigo": 0,
  "leyes": [],
  "historial": [
+  {
+   "fecha": "2026-12-01",
+   "resultado": "sin reformas nuevas"
+  },
   {
    "fecha": "2026-11-29",
    "resultado": "reformas aplicadas en 2 ley(es)"
