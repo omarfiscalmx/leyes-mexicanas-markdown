@@ -1,9 +1,15 @@
 {
- "fecha": "2026-12-15",
- "resultado": "sin reformas nuevas",
- "codigo": 0,
- "leyes": [],
+ "fecha": "2026-12-21",
+ "resultado": "reformas aplicadas en 1 ley(es)",
+ "codigo": 10,
+ "leyes": [
+  "LFDA_ley_federal_del_derecho_de_autor"
+ ],
  "historial": [
+  {
+   "fecha": "2026-12-15",
+   "resultado": "sin reformas nuevas"
+  },
   {
    "fecha": "2026-12-08",
    "resultado": "sin reformas nuevas"

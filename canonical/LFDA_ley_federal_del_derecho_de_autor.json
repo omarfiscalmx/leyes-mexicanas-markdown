@@ -3,13 +3,13 @@
   "id": "LFDA_ley_federal_del_derecho_de_autor",
   "abbreviation": "LFDA",
   "name": "LEY Federal del Derecho de Autor",
-  "catalog_number": "169",
+  "catalog_number": "170",
   "source": {
     "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
     "pdf_filename_origen": "LFDA.pdf",
     "dof_publication": "DOF24/12/1996 Nueva reforma",
-    "last_reform": "DOF 14/05/2026",
-    "captured_at": "2026-06-25T14:52:28.411005+00:00"
+    "last_reform": "DOF 18/12/2026",
+    "captured_at": "2026-12-21T21:51:57.876139+00:00"
   },
   "preamble": [
     {
@@ -3041,12 +3041,35 @@
             {
               "type": "inciso",
               "ordinal": "a",
-              "text": "No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios, y"
+              "text": "No inicien la cadena de transmisión de los materiales o contenidos ni seleccionen los materiales o contenidos de la transmisión y los destinatarios;"
+            },
+            {
+              "type": "reform_note",
+              "text": "Inciso reformado DOF 18-12-2026",
+              "action": "reformado",
+              "dof_date": "18-12-2026"
             },
             {
               "type": "inciso",
               "ordinal": "b",
-              "text": "Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes."
+              "text": "Incluyan y no interfieran con medidas tecnológicas efectivas estándar, que protegen o identifican material protegido por esta Ley, que se desarrollan a través de un proceso abierto y voluntario por un amplio consenso de titulares de derecho de autor y proveedores de servicios, que están disponibles de manera razonable y no discriminatoria, y que no imponen costos sustanciales a los proveedores de servicios o cargas sustanciales en sus sistemas de redes, y"
+            },
+            {
+              "type": "reform_note",
+              "text": "Inciso reformado DOF 18-12-2026",
+              "action": "reformado",
+              "dof_date": "18-12-2026"
+            },
+            {
+              "type": "inciso",
+              "ordinal": "c",
+              "text": "Cuenten con una política para la terminación de la provisión del servicio a infractores reincidentes, la cual deberá hacerse del conocimiento público de sus usuarios mediante su publicación permanente en el sitio de Internet del proveedor, así como su incorporación a los términos y condiciones de la prestación del servicio. Dicha política deberá contener mecanismos mínimos de notificación al usuario."
+            },
+            {
+              "type": "reform_note",
+              "text": "Inciso adicionado DOF 18-12-2026",
+              "action": "adicionado",
+              "dof_date": "18-12-2026"
             },
             {
               "type": "fraccion",
@@ -3118,6 +3141,36 @@
               "text": "Artículo adicionado DOF 01-07-2020",
               "action": "adicionado",
               "dof_date": "01-07-2020"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "articulo",
+          "id": "capitulo-v.articulo-114",
+          "heading": "Artículo 114",
+          "descriptor": null,
+          "ordinal": "114",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Nonies.- El Proveedor de Servicios de Internet será responsable de las infracciones cometidas por los usuarios de sus servicios cuando incumpla con lo previsto en el artículo 114 Octies de esta Ley y, además:"
+            },
+            {
+              "type": "fraccion",
+              "ordinal": "I",
+              "text": "Contribuya, induzca o cause la conducta infractora, y tenga conocimiento de la misma, o"
+            },
+            {
+              "type": "fraccion",
+              "ordinal": "II",
+              "text": "Tenga la capacidad de controlar la conducta del usuario infractor y obtenga un beneficio financiero directamente atribuible a la actividad infractora."
+            },
+            {
+              "type": "reform_note",
+              "text": "Artículo adicionado DOF 18-12-2026",
+              "action": "adicionado",
+              "dof_date": "18-12-2026"
             },
             {
               "type": "paragraph",
@@ -6949,6 +7002,49 @@
         },
         {
           "type": "articulo",
+          "id": "capitulo-ii.articulo-232",
+          "heading": "Artículo 232",
+          "descriptor": null,
+          "ordinal": "232",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Septies.- El Proveedor de Servicios de Internet que incumpla con los requisitos previstos en el artículo 114 Octies de esta Ley, y se ubique dentro de alguno de los supuestos del artículo 114 Nonies de este ordenamiento, será responsable de las mismas infracciones cometidas por el usuario en términos del artículo 231 de la presente Ley."
+            },
+            {
+              "type": "paragraph",
+              "text": "En consecuencia, dicha infracción será sancionada por el Instituto Mexicano de la Propiedad Industrial con multa:"
+            },
+            {
+              "type": "fraccion",
+              "ordinal": "I",
+              "text": "De cinco mil hasta cuarenta mil veces la Unidad de Medida y Actualización en los casos previstos en las fracciones I, II, III, IV, V, VII, VIII y IX del artículo 231 de esta Ley;"
+            },
+            {
+              "type": "fraccion",
+              "ordinal": "II",
+              "text": "De mil hasta cinco mil veces la Unidad de Medida y Actualización en los casos previstos en la fracción VI del artículo 231 de esta Ley, y"
+            },
+            {
+              "type": "fraccion",
+              "ordinal": "III",
+              "text": "De quinientos hasta mil veces la Unidad de Medida y Actualización en los demás casos a que se refiere la fracción X del artículo 231 de esta Ley."
+            },
+            {
+              "type": "paragraph",
+              "text": "Se aplicará multa adicional de cien hasta quinientas veces la Unidad de Medida y Actualización, a quien persista en la infracción."
+            },
+            {
+              "type": "reform_note",
+              "text": "Artículo adicionado DOF 18-12-2026",
+              "action": "adicionado",
+              "dof_date": "18-12-2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "articulo",
           "id": "capitulo-ii.articulo-233",
           "heading": "Artículo 233",
           "descriptor": null,
@@ -9323,6 +9419,88 @@
             {
               "type": "paragraph",
               "text": "Ciudad de México, a 15 de abril de 2026.- Dip. Kenia López Rabadán, Presidenta.- Sen. Laura Itzel Castillo Juárez, Presidenta.- Dip. Julieta Villalpando Riquelme, Secretaria.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 11 de mayo de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
+            },
+            {
+              "type": "paragraph",
+              "text": "DECRETO por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet."
+            },
+            {
+              "type": "paragraph",
+              "text": "Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2026"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-articulo-unic",
+          "heading": "Artículo Único",
+          "descriptor": null,
+          "ordinal": "Artículo Único",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se reforman los incisos a) y b) de la fracción I del artículo 114 Octies y se adicionan un inciso c) a la fracción I del artículo 114 Octies, y los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, para quedar como sigue: …….."
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "transitorios",
+      "id": "transitorios-transitorios",
+      "heading": "Transitorios",
+      "descriptor": null,
+      "ordinal": null,
+      "content": [],
+      "children": [
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-primer",
+          "heading": "Primero",
+          "descriptor": null,
+          "ordinal": "Primero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el Diario Oficial de la Federación."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-segund",
+          "heading": "Segundo",
+          "descriptor": null,
+          "ordinal": "Segundo",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Se derogan todas las disposiciones que se opongan al presente Decreto."
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "transitorio_articulo",
+          "id": "transitorios-transitorios.transitorio_articulo-tercer",
+          "heading": "Tercero",
+          "descriptor": null,
+          "ordinal": "Tercero",
+          "content": [
+            {
+              "type": "paragraph",
+              "text": "Las erogaciones que se generen con motivo de la entrada en vigor e implementación del presente Decreto deberán efectuarse con cargo al presupuesto autorizado de los ejecutores de gasto correspondientes, por lo que no se incrementará su presupuesto regularizable de gasto de operación y de servicios personales, y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate."
+            },
+            {
+              "type": "paragraph",
+              "text": "Ciudad de México, a 3 de noviembre de 2026.- Dip. Raúl Bolaños-Cacho Cué, Presidente.- Sen."
+            },
+            {
+              "type": "paragraph",
+              "text": "Higinio Martínez Miranda, Presidente.- Dip. Felipe Miguel Delgado Carrillo, Secretario.- Sen. María Martina Kantún Can, Secretaria.- Rúbricas.\" En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 17 de diciembre de 2026.- Claudia Sheinbaum Pardo, Presidenta de los Estados Unidos Mexicanos.- Rúbrica.- Lcda. Rosa Icela Rodríguez Velázquez, Secretaria de Gobernación.- Rúbrica."
             }
           ],
           "children": []

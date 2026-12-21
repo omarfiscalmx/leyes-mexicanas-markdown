@@ -1,7 +1,7 @@
 # 📇 Índice de Leyes Federales Vigentes
 
 > Generado automáticamente desde el catálogo de [diputados.gob.mx](https://www.diputados.gob.mx/LeyesBiblio/index.htm).  
-> Última actualización: **29/11/2026** — **318/318** Markdown, **318/318** JSON canónico — **38,246** artículos.
+> Última actualización: **21/12/2026** — **318/318** Markdown, **318/318** JSON canónico — **38,248** artículos.
 
 ---
 
@@ -173,7 +173,7 @@
 | 166 | LEY Federal de Seguridad Privada | DOF 17/10/2011 | 51 | [`.md`](markdown/LFSP_ley_federal_de_seguridad_privada.md) | [`.json`](canonical/LFSP_ley_federal_de_seguridad_privada.json) |
 | 167 | LEY Federal de Variedades Vegetales | DOF 11/05/2022 | 48 | [`.md`](markdown/LFVV_ley_federal_de_variedades_vegetales.md) | [`.json`](canonical/LFVV_ley_federal_de_variedades_vegetales.json) |
 | 168 | LEY Federal de Zonas Económicas Especiales | DOF 01/04/2024 | 52 | [`.md`](markdown/LFZEE_ley_federal_de_zonas_economicas_especiales.md) | [`.json`](canonical/LFZEE_ley_federal_de_zonas_economicas_especiales.json) |
-| 169 | LEY Federal del Derecho de Autor | DOF 14/05/2026 | 256 | [`.md`](markdown/LFDA_ley_federal_del_derecho_de_autor.md) | [`.json`](canonical/LFDA_ley_federal_del_derecho_de_autor.json) |
+| 170 | LEY Federal del Derecho de Autor | DOF 18/12/2026 | 258 | [`.md`](markdown/LFDA_ley_federal_del_derecho_de_autor.md) | [`.json`](canonical/LFDA_ley_federal_del_derecho_de_autor.json) |
 | 170 | LEY Federal del Impuesto sobre Automóviles Nuevos | DOF 28/12/2025 | 73 | [`.md`](markdown/LFISAN_ley_federal_del_impuesto_sobre_automoviles_nuevos.md) | [`.json`](canonical/LFISAN_ley_federal_del_impuesto_sobre_automoviles_nuevos.json) |
 | 171 | LEY Federal del Mar | Sin reforma | 0 | [`.md`](markdown/LFM_ley_federal_del_mar.md) | [`.json`](canonical/LFM_ley_federal_del_mar.json) |
 | 172 | LEY Federal del Trabajo | DOF 14/05/2026 | 1,280 | [`.md`](markdown/LFT_ley_federal_del_trabajo.md) | [`.json`](canonical/LFT_ley_federal_del_trabajo.json) |
